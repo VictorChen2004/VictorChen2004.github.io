@@ -380,7 +380,7 @@ summary:focus-visible {
   color: var(--brown-deep);
   font-family: var(--serif);
   font-size: 1.4rem;
-  font-weight: 400;
+  font-weight: 700;
   margin: 0 0 1rem;
 }
 
@@ -397,7 +397,7 @@ summary:focus-visible {
   border-left: 2px solid var(--brown-soft);
   color: var(--ink);
   font-size: 1rem;
-  font-weight: 400;
+  font-weight: 700;
   line-height: 1.35;
   padding: 0.4rem 0 0.4rem 0.85rem;
 }

@@ -29,6 +29,8 @@ internal verification and handoff details.
   expandable contribution details, and the original research-interest
   terminology. Paper dates are not displayed; RA and other experience dates
   remain. Paper and detail actions share one row with matching plus icons.
+- The Research interests heading and all seven direction labels use bold
+  type without changing their compact sizes or grid layout.
 - Research organized by maturity into Working Papers, Work in Progress, and
   Selected Writing, with RA Experience alongside them in four compact
   color-coded expandable panels.

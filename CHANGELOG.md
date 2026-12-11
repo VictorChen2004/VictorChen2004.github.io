@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+- Restored bold type for the Research interests heading and seven direction
+  labels, keeping their sizes, spacing, and grid unchanged.
 - Refined the profile column with distinct affiliation, invitation, email, and
   action blocks; changed “for my development” to “for me,” removed the stray
   email punctuation, and aligned both buttons on one row. Enlarged the
