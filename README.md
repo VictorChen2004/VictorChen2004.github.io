@@ -7,19 +7,19 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: Materials now shares Research's 960px numbered, thin-rule
+Current release: Materials now shares Research's 960px numbered, thin-rule
 directory, without category counts or the introductory boilerplate. All 13
 material records, previews, links, and the four-file Code & Data collection
 remain; expanded entries use unboxed reading rows. Build and source-scope
 checks passed; desktop and 320/621/768/901px preview checks passed, including
-all previews and four code links. Publication verification is pending.
-The preceding live release (`fd5f705`) is unchanged until publication.
+all previews and four code links. Published on December 11, 2026 (`gh-pages`
+commit `1d60665`); the exact Pages build and live desktop/320px checks passed.
+All 36 public assets retain their previous bytes.
 The three Experience categories share Research's 960px
 numbered, thin-rule directory style, without their introductory sentences or
 quantity captions. Expanded records use an unboxed reading list; all wording,
-dates, links, 7 experience records, and 18 honors remain. Published on December 11,
-2026 (`gh-pages` commit `fd5f705`). Build, local desktop/320px/621px/768px/901px,
-and live desktop/320px checks passed. Header statistics and year-grouped honors
+dates, links, 7 experience records, and 18 honors remain unchanged from the
+previously verified `fd5f705` release. Header statistics and year-grouped honors
 retain their previous arrangement.
 The Chinese profile name/pronouns, one public CV action, relocated guide,
 two-row contact strip, and removed Research quantity captions remain unchanged.
