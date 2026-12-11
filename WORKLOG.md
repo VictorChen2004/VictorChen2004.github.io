@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex (gpt-6.1-sol) — Remove two About paragraphs
+
+- **Request:** Delete the supplied About paragraphs beginning “My long-term aspiration…” and “The content on this website…”.
+- **Done:** Removed exactly those two `<p>` blocks (16 source lines) from `app/page.tsx`; left all other copy, links, assets, styles, and data intact. Updated `README.md` and `CHANGELOG.md`. Pushed source commit `e11fd9a` to `main` and static commit `a7aef87` to `gh-pages` using the existing isolated build/deploy workspace.
+- **Results:** Lint, TypeScript, and static build passed. Exported HTML assertions confirmed the two paragraphs absent and the three remaining About paragraphs preserved. GitHub Pages reported exact commit `a7aef8750bd2dbd6b080965de3b7221e9e951da9` as `built`; the live browser confirmed both removals, three remaining paragraphs, and no horizontal overflow at desktop or 390px. No public PDF, code, or research asset changed in the deployment diff.
+- **Decisions & why:** Applied only the explicit deletion, without replacing it with new copy or changing the compact layout. The separate Materials attribution and privacy page remain unchanged.
+- **Problems & caveats:** The first live reload still served the prior release while Pages was building; rechecked after the exact build completed. Analytics remains inactive and the old public CV remains outside this task.
+- **Next steps / handoff:** Continue from this release for further copy edits; source history preserves the deleted text if restoration is requested.
+- **Cleanup:** Reused this agent's previous isolated source/build/deploy workspace, then returned `/tmp/victor-site-academic.Ud41Ff` to recoverable Trash at `~/.Trash/victor-site-academic.Ud41Ff`. No original file or public asset was deleted; no scratch file remains in the source project.
+
 ### 2026-12-11 — Codex (gpt-6.1-sol) — Compact academic layout and paper controls
 
 - **Request:** Make the entire site smaller and more academic without rewriting personal content. Victor additionally requested removing all displayed paper dates, aligning the detail and paper actions on one row, changing the paper arrow to a plus, and deleting the supplied Research and Experience boilerplate paragraphs.

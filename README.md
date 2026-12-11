@@ -7,9 +7,10 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: the compact academic layout and simplified paper controls
-were published on December 11, 2026 (`gh-pages` commit `186260d`). Desktop and
-390px mobile layouts were verified. Visitor analytics remains inactive.
+Current release: the compact academic layout, simplified paper controls, and
+shortened About copy were published on December 11, 2026 (`gh-pages` commit
+`a7aef87`). Desktop and 390px mobile layouts were verified. Visitor analytics
+remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
 
