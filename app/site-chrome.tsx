@@ -12,15 +12,21 @@ const navigation: { page: SitePage; href: string; label: string }[] = [
 export function SiteHeader({ current }: { current: SitePage }) {
   return (
     <header className="site-header">
-      <Link className="wordmark" href="/#top" aria-label="Victor Xucheng Chen — home">
+      <a className="wordmark" href={current === "home" ? "#top" : "/#top"} aria-label="Victor Xucheng Chen — home">
         <span className="wordmark-mark" aria-hidden="true">VC</span>
         <span>Victor Xucheng Chen</span>
-      </Link>
+      </a>
       <nav className="nav-links" aria-label="Primary navigation">
         {navigation.map(({ page, href, label }) => (
+          page === "home" ? (
+            <a key={page} href={current === "home" ? "#about" : href} aria-current={current === page ? "page" : undefined}>
+              {label}
+            </a>
+          ) : (
           <Link key={page} href={href} aria-current={current === page ? "page" : undefined}>
             {label}
           </Link>
+          )
         ))}
       </nav>
       <a className="header-contact" href="mailto:xuchengchen@link.cuhk.edu.cn">
