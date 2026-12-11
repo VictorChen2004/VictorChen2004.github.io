@@ -7,10 +7,10 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: the compact academic layout, simplified paper controls, and
-shortened About copy were published on December 11, 2026 (`gh-pages` commit
-`a7aef87`). Desktop and 390px mobile layouts were verified. Visitor analytics
-remains inactive.
+Current release: the compact layout, simplified paper controls, shortened About
+copy, and refreshed profile column were published on December 11, 2026
+(`gh-pages` commit `cffe69a`). Desktop and 390px mobile layouts were verified.
+Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
 
@@ -105,7 +105,7 @@ internal verification and handoff details.
   permissions, canonical URL, social-preview metadata, honor data, and an
   image-aware XML sitemap.
 - Mobile research and experience records presented as clearly separated cards,
-  with dates shown as compact labels instead of repeated horizontal dividers.
+  with experience dates shown as compact labels instead of repeated dividers.
 - A restrained typography and spacing scale across sections, accordion
   headings, statistics, cards, and material previews, while retaining readable
   wrapping on narrow screens. Desktop section titles are approximately

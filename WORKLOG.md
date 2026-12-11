@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex (gpt-6.1-sol) — Refine profile column and red opening title
+
+- **Request:** Change “for my development” to “for me,” improve the left profile layout, enlarge the portrait slightly, and make “Nice to meet you here!” slightly larger and red.
+- **Done:** Updated `app/page.tsx` and `app/globals.css`: widened the desktop profile column/portrait from 250px to 300px (phone 130px to 150px; tablet 200px), separated affiliation/invitation/email/action blocks, made the email a single-line 14px contact link, removed the isolated trailing period, put both buttons in one grid row and the CV version beneath them, and changed only the requested wording. The opening title now uses the existing terracotta red at about 47.4px on a 1280px screen, rather than 38.4px. Updated README and CHANGELOG. Source `c36c4df` and static `cffe69a` were pushed; all other copy, paper controls, CV/PDF/code assets and the original portrait bytes are unchanged.
+- **Results:** Lint, TypeScript, and static build passed using the existing isolated workspace. Local browser checks showed no horizontal overflow at 320px, 390px, 768px, and 1280px. The two desktop buttons have identical top coordinates; the email is a single line, and the invitation contains “suggestions for me.” The deployment diff contains no public PDF, code, or portrait-asset changes. GitHub Pages reported exact commit `cffe69a8046915cab1e9f46ded5739a5e28b4840` as `built`; the live browser confirmed the 300px/150px portrait, 47.36px red desktop heading, revised wording, single-line email, aligned buttons, and no overflow on desktop/390px phone.
+- **Decisions & why:** Kept the overall compact scale and warm palette, making only the portrait/opening title more prominent. Separated contact metadata from the prose to avoid splitting the email and leaving a dangling punctuation line. Preserved all other wording and the existing CV URL/version.
+- **Problems & caveats:** No functional errors in this change; the previously documented dependency advisories, inactive GA4 setup, and older public CV remain outside scope.
+- **Next steps / handoff:** Publication is live-verified. Use this source for further visual feedback; the prior 250px portrait and dark opening heading are now superseded.
+- **Cleanup:** Stopped the owned preview server and returned the reused source/build/deploy workspace to recoverable Trash at `~/.Trash/victor-site-academic.Ud41Ff`. No original, user material, public asset, or research input was deleted; no scratch file remains in the site repository.
+
 ### 2026-12-11 — Codex (gpt-6.1-sol) — Remove two About paragraphs
 
 - **Request:** Delete the supplied About paragraphs beginning “My long-term aspiration…” and “The content on this website…”.
