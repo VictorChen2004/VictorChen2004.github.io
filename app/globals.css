@@ -1089,6 +1089,15 @@ summary:focus-visible {
   top: 0;
 }
 
+.home-honors {
+  padding: 2rem 5vw;
+}
+
+.home-honors > .honors-section {
+  margin: 0 auto;
+  max-width: 1120px;
+}
+
 .honors-section {
   background: var(--cream);
   margin: 2rem 0;
@@ -1146,6 +1155,10 @@ summary:focus-visible {
   font-size: 1.05rem;
   font-weight: 700;
   margin: 0;
+}
+
+.experience-heading + .coursework-section {
+  margin-top: 2rem;
 }
 
 .coursework-section {
@@ -1948,7 +1961,8 @@ footer .footer-links {
   }
 
   .experience-section,
-  .materials-section {
+  .materials-section,
+  .home-honors {
     padding-left: 1rem;
     padding-right: 1rem;
   }

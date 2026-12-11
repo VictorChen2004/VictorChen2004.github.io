@@ -2,6 +2,15 @@
 
 ## 2026-12-11
 
+- Ordered the homepage as introduction, contact strip, Honors & Awards,
+  then Research interests, with each block rendered once.
+- Rewrote every award label as one concise name: full supplied conference
+  name once, University Excellent Student Award, and no redundant CUHK-Shenzhen
+  prefixes, parenthetical institutions, or generic recognition blurbs. Preserved paper titles, prize
+  ranks, source records, and annual grouping; matched structured award metadata.
+- Moved the complete Honors & Awards section from Experience to the homepage,
+  immediately before Research interests. Retained the annual, continuous
+  list and unified award text; removed the duplicate from Experience.
 - Expanded ongoing and multi-year honors into individual years through the
   verified 2026 record year. Combined each award and its context into one
   dark text block, without gray suffixes or repeated multi-year boilerplate.

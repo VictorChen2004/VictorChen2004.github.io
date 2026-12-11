@@ -7,16 +7,29 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: Honors & Awards now expands all three multi-year/ongoing
+Current source: the homepage flows from introduction to the contact strip,
+then Honors & Awards, then Research interests. Honors is no longer duplicated
+on Experience. A dedicated section
+retains the existing award display and aligns with the 1120px home frame.
+The awards expand all three multi-year/ongoing
 entries into each year from 2023 through the verified 2026 record year.
 The 18 distinct source records appear as 27 annual rows: 2026 (8), 2025 (12),
 2024 (4), and 2023 (3). Each row integrates its context in one dark, bold serif
 text block; no separate gray suffix remains. Repetitive annual/multi-year
 phrases are omitted from display, not removed from the source data.
+Award labels use the full supplied conference name once, without repeated
+CUHK-Shenzhen prefixes, parenthetical institutions, or generic recognition
+blurbs. Excellent Student Award is labeled University Excellent Student Award.
+Original title/context fields remain in source alongside the concise labels;
+structured award metadata uses those same display labels.
 Years flow continuously without horizontal rules or extra group spacing;
 the year labels and uniform award-row spacing supply the hierarchy.
 Lint/build, grouping/export assertions, and responsive checks passed at
-1280/901/768/621/620/320px. Publication verification is pending.
+1280/901/768/621/620/320px for the annual layout. Final homepage checks at
+1280/1100/901/768/620/320px pass: one contact strip, 27 concise award rows,
+then Research interests, with no page/text overflow. Experience has zero
+award rows and keeps all seven experience records. Publication verification
+is pending.
 
 The preceding release: desktop Research, Experience, and Materials directories expand
 to 1120px at viewport widths of 1100px and above. Expanded rows retain their
@@ -48,13 +61,13 @@ internal verification and handoff details.
 
 ## Included in the website
 
-- A responsive portrait-led homepage with personal introduction, research
+- A responsive portrait-led homepage with personal introduction, annual honors, research
   interests, CV, Contact, and a linked guide below the acknowledgement paragraph
   to three separate pages:
   [Research](https://victorchen2004.github.io/research/),
   [Experience](https://victorchen2004.github.io/experience/), and
   [Materials](https://victorchen2004.github.io/materials/). About moves directly from
-  the personal introduction to research interests; the former aspiration/site
+  the personal introduction to annual honors and research interests; the former aspiration/site
   history and general accuracy/copyright paragraphs are omitted.
 - A restrained Fall 2027 opportunity note at the beginning of the homepage,
   stating interest in North American PhD and predoctoral opportunities and
@@ -77,11 +90,12 @@ internal verification and handoff details.
   records use an aligned, unboxed reading list with the original contribution
   bullets and same-row paper/detail actions.
 - A CV-backed Experience portfolio covering teaching, academic leadership,
-  student media, debate, mentoring, campus leadership, all listed honors and
-  awards, two current paper acceptances, selected coursework, and a compact
+  student media, debate, mentoring, campus leadership, selected coursework, and a compact
   skills record. The four unchanged statistics sit to the right of Experience
   above the header divider on desktop; narrow screens stack them within that
-  same header. Honors remain visible as one unbulleted entry per row, grouped
+  same header. Homepage Honors & Awards, immediately above Research interests,
+  includes all listed honors and two current paper acceptances as one
+  unbulleted entry per row, grouped
   under 2026, 2025, 2024, and 2023. Ongoing/multi-year awards appear in each
   applicable year through the verified 2026 record year. Each row combines
   the award and its context in one uniform dark text block; there is no gray
@@ -174,7 +188,8 @@ internal verification and handoff details.
   “陈绪成（he/him/his）” line, affiliation, and one
   “Available Public CV” button with its version beneath it. Its former
   Explore Research button, invitation, and email block are omitted.
-  The compact Contact strip uses two rows on desktop: the owner's short
+  The compact Contact strip sits between the introduction and awards and
+  uses two rows on desktop: the owner's short
   invitation, then the email prompt and bold link on one row. Narrow screens
   wrap naturally. The former “future” heading, slogan, and buttons are omitted.
   Research and Experience have no introductory boilerplate paragraphs.

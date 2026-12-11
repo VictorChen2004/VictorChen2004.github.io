@@ -693,94 +693,112 @@ const honors = [
   {
     year: "2026",
     title: "GAAC 2026 Conference Acceptance",
+    displayTitle: "GBA AI Alliance Conference — Paper Acceptance for Robust Trust with Multiple Advisers",
     detail:
       "Robust Trust with Multiple Advisers · GBA AI Alliance Conference",
   },
   {
     year: "2026",
     title: "2nd Chinese Educational Year Seminar Acceptance",
+    displayTitle: "2nd Chinese Educational Year Seminar — Paper Acceptance for Factory Parents, Classroom Outcomes",
     detail:
       "Factory Parents, Classroom Outcomes · 2nd Chinese Educational Year Seminar",
   },
   {
     year: "2026",
     title: "31st Undergraduate Research Award",
+    displayTitle: "31st Undergraduate Research Award",
     detail: "CUHK-Shenzhen",
   },
   {
     year: "2026",
     title: "30th Undergraduate Research Award",
+    displayTitle: "30th Undergraduate Research Award",
     detail: "CUHK-Shenzhen",
   },
   {
     year: "2026",
     title: "Ling College Leadership Scholarships Award",
+    displayTitle: "Ling College Leadership Scholarship",
     detail: "Ling College, CUHK-Shenzhen",
   },
   {
     year: "2025",
     title: "China National Scholarship",
+    displayTitle: "China National Scholarship",
     detail: "Highest national honor for undergraduates in China",
   },
   {
     year: "2025",
     title: "Excellent Student Award",
+    displayTitle: "University Excellent Student Award",
     detail: "CUHK-Shenzhen · University Honors",
   },
   {
     year: "2025",
     title: "29th Undergraduate Research Award",
+    displayTitle: "29th Undergraduate Research Award",
     detail: "CUHK-Shenzhen",
   },
   {
     year: "2025",
     title: "Curiosity Research Award",
+    displayTitle: "Curiosity Research Award",
     detail: "CUHK-Shenzhen",
   },
   {
     year: "2025",
     title: "Best Paper — Cambridge Summer Research Programme",
+    displayTitle: "Cambridge Summer Research Programme — Best Paper for Beyond Patents: R&D, Capital, and the Productivity Puzzle",
     detail:
       "Awarded for Beyond Patents: R&D, Capital, and the Productivity Puzzle",
   },
   {
     year: "2025",
     title: "4th Best Speaker & Semifinalist in BP Debate",
+    displayTitle: "Greater Bay Area Novice Championship — 4th Best Speaker & Semifinalist (Open Group)",
     detail: "Greater Bay Area Novice Championship · Open Group",
   },
   {
     year: "2025",
     title: "Ling College Volunteer Scholarships Award",
+    displayTitle: "Ling College Volunteer Scholarship",
     detail: "Ling College, CUHK-Shenzhen",
   },
   {
     year: "2025",
     title: "SME News Annual Hot Search Award",
+    displayTitle: "SME News Annual Hot Search Award",
     detail: "CUHK-Shenzhen · Annual recognition",
   },
   {
     year: "2025",
     title: "Lakeside Magazine Person of the Year",
+    displayTitle: "Lakeside Magazine Person of the Year",
     detail: "Annual student profile recognition",
   },
   {
     year: "2024",
     title: "Second Prize in Mathematical Modeling",
+    displayTitle: "Guangdong Contemporary Undergraduate Mathematical Contest in Modeling — Second Prize",
     detail: "Guangdong Contemporary Undergraduate Mathematical Contest in Modeling",
   },
   {
     year: "2023–present",
     title: "SME Top-2% Academic Performance Scholarship",
+    displayTitle: "SME Top-2% Academic Performance Scholarship",
     detail: "CUHK-Shenzhen · Awarded every academic year",
   },
   {
     year: "2023–present",
     title: "Dean’s List for Academic Excellence",
+    displayTitle: "Dean’s List for Academic Excellence",
     detail: "CUHK-Shenzhen · Awarded every academic year",
   },
   {
     year: "2023–2026",
     title: "Ling Inspirational & Bowen II Scholarships",
+    displayTitle: "Ling College Inspirational & Bowen II Scholarships",
     detail: "Ling College · Multi-year scholarship support",
   },
 ];
@@ -881,7 +899,7 @@ const personSchema = {
     "Generative AI and Organizations",
     "Machine Learning",
   ],
-  award: honors.map((honor) => `${honor.title} (${honor.year})`),
+  award: honors.map((honor) => `${honor.displayTitle} (${honor.year})`),
   sameAs: [
     "https://github.com/VictorChen2004",
     "https://sites.google.com/view/xuchengchen/",
@@ -1016,6 +1034,12 @@ export function HomeIntroduction() {
       </div>
     </section>
 
+    </>
+  );
+}
+
+export function ResearchInterestsSection() {
+  return (
     <section className="research-interests" aria-labelledby="research-interests-title">
       <div className="research-interests-inner">
         <h2 id="research-interests-title">Research interests</h2>
@@ -1030,7 +1054,6 @@ export function HomeIntroduction() {
         </ul>
       </div>
     </section>
-    </>
   );
 }
 
@@ -1154,6 +1177,35 @@ export function ResearchSection() {
   );
 }
 
+export function HonorsSection() {
+  return (
+    <section className="honors-section" id="honors" aria-labelledby="honors-title">
+      <header className="honors-heading">
+        <p className="eyebrow">Selected recognition</p>
+        <h2 id="honors-title">Honors &amp; Awards</h2>
+      </header>
+      <div className="honors-years">
+        {honorsByYear.map((group, index) => (
+          <section
+            className="honor-year-group"
+            key={group.year}
+            aria-labelledby={`honor-year-${index}`}
+          >
+            <h3 id={`honor-year-${index}`}>{group.year}:</h3>
+            <ul className="honor-year-list">
+              {group.items.map((honor) => (
+                <li className="honor-row" key={honor.title}>
+                  <h4>{honor.displayTitle}</h4>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export function ExperienceSection() {
   return (
     <section className="experience-section" id="experience">
@@ -1170,36 +1222,6 @@ export function ExperienceSection() {
             <div><strong>3,000+</strong><span>video-lecture viewers</span></div>
           </div>
         </header>
-
-        <section className="honors-section" aria-labelledby="honors-title">
-          <header className="honors-heading">
-            <p className="eyebrow">Selected recognition</p>
-            <h2 id="honors-title">Honors & Awards</h2>
-          </header>
-          <div className="honors-years">
-            {honorsByYear.map((group, index) => (
-              <section
-                className="honor-year-group"
-                key={group.year}
-                aria-labelledby={`honor-year-${index}`}
-              >
-                <h3 id={`honor-year-${index}`}>{group.year}:</h3>
-                <ul className="honor-year-list">
-                  {group.items.map((honor) => (
-                    <li className="honor-row" key={honor.title}>
-                      <h4>
-                        {honor.title} ({honor.detail.replace(
-                          / · (Awarded every academic year|Multi-year scholarship support)$/,
-                          "",
-                        )})
-                      </h4>
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            ))}
-          </div>
-        </section>
 
         <section
           className="coursework-section"

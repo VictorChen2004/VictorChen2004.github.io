@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { ContactSection, HomeIntroduction, structuredData } from "./site-sections";
+import {
+  ContactSection,
+  HomeIntroduction,
+  HonorsSection,
+  ResearchInterestsSection,
+  structuredData,
+} from "./site-sections";
 import { SiteFooter, SiteHeader } from "./site-chrome";
 import LegacySectionRedirect from "./legacy-section-redirect";
 
@@ -23,6 +29,10 @@ export default function Home() {
       <main id="top">
         <HomeIntroduction />
         <ContactSection />
+        <div className="home-honors">
+          <HonorsSection />
+        </div>
+        <ResearchInterestsSection />
       </main>
       <SiteFooter />
     </>
