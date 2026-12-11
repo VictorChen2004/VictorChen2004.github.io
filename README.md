@@ -8,8 +8,8 @@ Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
 Current release: the compact layout, simplified paper controls, shortened About
-copy, and refreshed profile column were published on December 11, 2026
-(`gh-pages` commit `cffe69a`). Desktop and 390px mobile layouts were verified.
+copy, refreshed profile column, and bold Research interests were published on
+December 11, 2026 (`gh-pages` commit `f06688b`). Desktop and 390px mobile layouts were verified.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.

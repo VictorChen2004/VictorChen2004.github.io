@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex (gpt-6.1-sol) — Bold Research interests
+
+- **Request:** Keep the Research interests block in bold.
+- **Done:** Changed only `.research-interests h2` and `.research-interests li` font weights from 400 to 700 in `app/globals.css`; title, seven labels, sizes, layout, colors, and all other content remain unchanged. Updated README and CHANGELOG. Source commit `172dd68` and static commit `f06688b` were pushed.
+- **Results:** Lint, TypeScript, and static build passed in the reused isolated workspace; no public assets changed in the deployment diff. GitHub Pages reported exact commit `f06688b1a85d27e82cf8948017f711baccea8b09` as `built`. The live browser confirmed font weight 700 for the heading and all seven labels, with no horizontal overflow on desktop or 390px mobile.
+- **Decisions & why:** Applied bold consistently to the heading and all seven directions without increasing font sizes or altering the grid.
+- **Problems & caveats:** No new issue; inactive analytics, old public CV, and prior dependency advisories are outside this two-rule style change.
+- **Next steps / handoff:** Publication is live-verified; preserve this bold treatment in subsequent size/spacing edits.
+- **Cleanup:** The reused own build/deploy workspace is returned to recoverable Trash at `~/.Trash/victor-site-academic.Ud41Ff` after publishing. No originals or public assets are removed.
+
 ### 2026-12-11 — Codex (gpt-6.1-sol) — Refine profile column and red opening title
 
 - **Request:** Change “for my development” to “for me,” improve the left profile layout, enlarge the portrait slightly, and make “Nice to meet you here!” slightly larger and red.
