@@ -13,8 +13,10 @@ in one light, 1120px academic-profile section after the awards. The old
 Coursework and skills bands are removed from Experience; all course-specific
 marks/ranks and all toolkit/language/interest content remain. Lint/build,
 content-equality, export and 1280/1100/901/768/620/320px checks pass; final
-publication verification is pending. Course-specific exam results and ranks
-remain attached to their courses; they do not assert a GPA for every course.
+publication verification is pending. The coursework lead-in states
+“I earned a 4.0/4.0 in every course listed below.” Course-specific exam results
+and ranks remain attached to their courses; the statement is scoped to the
+listed courses, not the overall cumulative GPA.
 
 The preceding verified release: the homepage flows from introduction to the contact strip,
 then Honors & Awards, then Research interests. Honors is no longer duplicated

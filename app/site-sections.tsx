@@ -1061,6 +1061,9 @@ export function AcademicProfileSection() {
         <header className="coursework-heading">
           <p className="eyebrow">Academic preparation</p>
           <h2 id="coursework-title">Selected Coursework</h2>
+          <p className="coursework-performance">
+            I earned a <strong>4.0/4.0</strong> in every course listed below.
+          </p>
         </header>
         <div className="coursework-grid">
           {courseworkGroups.map((group) => (
