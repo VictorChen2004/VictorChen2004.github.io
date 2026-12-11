@@ -16,7 +16,9 @@ internal verification and handoff details.
 ## Included in the website
 
 - A responsive portrait-led About introduction, followed by Research,
-  Experience, Materials, CV, and Contact sections.
+  Experience, Materials, CV, and Contact sections. About moves directly from
+  the personal introduction to research interests; the former aspiration/site
+  history and general accuracy/copyright paragraphs are omitted.
 - A restrained Fall 2027 opportunity note at the beginning of the homepage,
   stating interest in North American PhD and predoctoral opportunities and
   welcoming advice, guidance, support, and conversation.

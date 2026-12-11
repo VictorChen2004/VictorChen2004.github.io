@@ -2,6 +2,9 @@
 
 ## 2026-12-11
 
+- Removed the two requested About paragraphs on the academic aspiration/site
+  history and general accuracy/copyright notice. All other About copy and the
+  compact layout are unchanged.
 - Reduced heading, portrait, panel, preview, card, and section-spacing scales
   throughout the site. Kept body text readable at 16px, adopted a consistent
   1120px content width, and used a restrained dark serif opening heading and

@@ -998,22 +998,6 @@ export default function Home() {
               </p>
               <div className="about-body">
                 <p>
-                  My long-term aspiration is to enter academia and contribute to
-                  the field of economics. This website, launched on{" "}
-                  <strong>November 26, 2025</strong>, serves as an ongoing record
-                  of my research journey, academic experiences, and materials
-                  that I find meaningful or inspiring. I hope that documenting
-                  my own development will help me reflect, grow, and better
-                  understand how my interests evolve over time.
-                </p>
-                <p>
-                  The content on this website aims to remain as accurate as
-                  possible after proper verification. All copyrights belong to
-                  their original owners. If any material inadvertently infringes
-                  on the rights of others, please contact me immediately, and I
-                  will make corrections without delay.
-                </p>
-                <p>
                   My research interests currently lie in{" "}
                   <strong>applied microeconomics</strong> and{" "}
                   <strong>applied macroeconomics</strong>, with particular
