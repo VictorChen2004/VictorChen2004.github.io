@@ -1,5 +1,16 @@
 # Change Log
 
+## 2026-12-11
+
+- Reduced heading, portrait, panel, preview, card, and section-spacing scales
+  throughout the site. Kept body text readable at 16px, adopted a consistent
+  1120px content width, and used a restrained dark serif opening heading and
+  light background while preserving the warm accent palette.
+- Removed displayed paper dates and dated paper-link captions, while retaining
+  RA, teaching, and other experience dates. Aligned detail and paper actions
+  on one row with matching plus icons; kept expandable detail lists intact.
+- Removed the requested introductory paragraphs beneath Research and Experience.
+
 ## 2026-11-13
 
 - Prepared an optional GA4 integration for aggregate visitor statistics with

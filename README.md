@@ -16,11 +16,12 @@ Google Search signals.
   welcoming advice, guidance, support, and conversation.
 - A two-row mobile header that keeps the full `Victor Xucheng Chen` identity,
   all four section links, and Contact visible on narrow screens.
-- A restrained academic research list with prominent dates, concise project
-  highlights, expandable contribution details, and the original
-  research-interest terminology.
+- A compact academic research list with concise project highlights,
+  expandable contribution details, and the original research-interest
+  terminology. Paper dates are not displayed; RA and other experience dates
+  remain. Paper and detail actions share one row with matching plus icons.
 - Research organized by maturity into Working Papers, Work in Progress, and
-  Selected Writing, with RA Experience alongside them in four large
+  Selected Writing, with RA Experience alongside them in four compact
   color-coded expandable panels.
 - A CV-backed Experience portfolio covering teaching, academic leadership,
   student media, debate, mentoring, campus leadership, all listed honors and
@@ -98,7 +99,10 @@ Google Search signals.
   with dates shown as compact labels instead of repeated horizontal dividers.
 - A restrained typography and spacing scale across sections, accordion
   headings, statistics, cards, and material previews, while retaining readable
-  wrapping on narrow screens.
+  wrapping on narrow screens. Desktop section titles are approximately
+  32–42px, regular body text is 16px, and content is capped at 1120px.
+  The introductory portrait is 250px wide on desktop and 130px on phones.
+  Research and Experience have no introductory boilerplate paragraphs.
 - Explicit color-matched point markers before every sentence in the expanded
   Research and RA detail lists. Experience and Coursework retain their own
   bulleted lists, while Honors, teaching notes, and Materials descriptions

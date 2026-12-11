@@ -43,7 +43,7 @@ const researchProjects: ResearchProject[] = [
       "Under symmetric posteriors and quadratic loss, derived the exact margin-ladder aggregation rule and arbitrary-K saddle point; built a deterministic 24-case audit with independent linear-programming cross-checks for K ≤ 3 and explicit theorem boundaries.",
     ],
     href: "/papers/robust-trust-with-multiple-advisers-v3.pdf",
-    linkLabel: "Paper v3.0 · 20 Aug 2026",
+    linkLabel: "Paper v3.0",
   },
   {
     category: "Working paper",
@@ -79,7 +79,7 @@ const researchProjects: ResearchProject[] = [
       "Independently wrote core methodology, data-construction, and empirical-results sections and developed the analytical code in Python and R for factor modeling, signal engineering, and high-frequency data cleaning.",
     ],
     href: "https://drive.google.com/file/d/1b4wtSL_Q2i9IbBTDoFE8WYkNQaI-QWYy/view",
-    linkLabel: "Paper · 26 Nov 2025",
+    linkLabel: "Paper",
   },
   {
     category: "Working paper",
@@ -115,7 +115,7 @@ const researchProjects: ResearchProject[] = [
       "Received the programme’s Best Paper award and presented the findings at its academic research conference.",
     ],
     href: "https://ssrn.com/abstract=5365829",
-    linkLabel: "SSRN preprint · 11 Aug 2025",
+    linkLabel: "SSRN preprint",
   },
   {
     category: "Work in progress",
@@ -164,7 +164,7 @@ const researchProjects: ResearchProject[] = [
       "Extended the model to competing KOLs with independent signals and pile-on complementarities, as well as dynamic reputational penalties that accumulate over time, showing how corroboration, attention competition, and forward-looking discipline reshape accusation standards and crowd behavior.",
     ],
     href: "/materials/a-bayesian-game-of-online-accusations.pdf",
-    linkLabel: "Read paper · 30 Oct 2026",
+    linkLabel: "Read paper",
   },
   {
     category: "Selected writing",
@@ -1067,15 +1067,6 @@ export default function Home() {
           <div className="research-section-inner">
             <header className="research-heading">
               <h2>Research</h2>
-              <p>
-                This section records my research projects and papers. Click a
-                category to view each project, including my work and
-                contributions. When a paper is available, use its highlighted
-                link to open the stated version. Suggestions and guidance are
-                always welcome. I retain the rights to the original content on
-                this website; please contact me if you identify any potential
-                conflict of interest.
-              </p>
             </header>
 
             <div className="research-groups">
@@ -1091,17 +1082,12 @@ export default function Home() {
                   </summary>
                   <div className="research-list">
                     {group.projects.map((project) => (
-                      <article className="research-card" key={project.title}>
-                        <div className="research-card-side">
-                          <p className="research-year">{project.year}</p>
-                          <p className="research-side-location">
-                            {project.location}
-                          </p>
-                        </div>
+                      <article className="research-card paper-card" key={project.title}>
                         <div className="research-card-copy">
                           <h4>{project.title}</h4>
                           <div className="research-meta">
                             <p className="research-role">{project.role}</p>
+                            <p className="paper-location">{project.location}</p>
                             {project.collaborators && (
                               <p className="research-advisor">
                                 {project.collaborators}
@@ -1112,30 +1098,32 @@ export default function Home() {
                             )}
                           </div>
                           <p className="research-highlight">{project.highlight}</p>
-                          <details className="project-details">
-                            <summary className="project-details-toggle">
-                              <span className="project-details-icon" aria-hidden="true" />
-                              <span>View details</span>
-                            </summary>
-                            <div className="project-details-content">
-                              <ul>
-                                {project.details.map((detail) => (
-                                  <li key={detail}>{detail}</li>
-                                ))}
-                              </ul>
-                            </div>
-                          </details>
-                          {project.href && (
-                            <a
-                              className="text-link"
-                              href={project.href}
-                              target="_blank"
-                              rel="noreferrer"
-                            >
-                              <span className="text-link-icon" aria-hidden="true">↗</span>
-                              <span className="text-link-label">{project.linkLabel}</span>
-                            </a>
-                          )}
+                          <div className="project-actions">
+                            <details className="project-details">
+                              <summary className="project-details-toggle">
+                                <span className="project-details-icon" aria-hidden="true" />
+                                <span>View details</span>
+                              </summary>
+                              <div className="project-details-content">
+                                <ul>
+                                  {project.details.map((detail) => (
+                                    <li key={detail}>{detail}</li>
+                                  ))}
+                                </ul>
+                              </div>
+                            </details>
+                            {project.href && (
+                              <a
+                                className="text-link"
+                                href={project.href}
+                                target="_blank"
+                                rel="noreferrer"
+                              >
+                                <span className="text-link-icon" aria-hidden="true">+</span>
+                                <span className="text-link-label">{project.linkLabel}</span>
+                              </a>
+                            )}
+                          </div>
                         </div>
                       </article>
                     ))}
@@ -1192,12 +1180,6 @@ export default function Home() {
                 <p className="eyebrow">Teaching · Leadership · Service</p>
                 <h2>Experience</h2>
               </div>
-              <p>
-                My work outside individual research centers on teaching,
-                academic community-building, public communication, and student
-                leadership. The figures below summarize the scale of that work;
-                the records that follow preserve the substance of my CV.
-              </p>
             </header>
 
             <div className="experience-stats" aria-label="Experience highlights">
