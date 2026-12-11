@@ -34,6 +34,10 @@ not a GA4 measurement ID.
   `code_open` (public filename), `contact_click` (email action, not address),
   and `external_link_click` (destination host and site section only). Register
   any custom parameters needed in GA4 reports as custom dimensions.
+- A page view is emitted on initial load and subsequent page navigation only
+  after consent; section observers are refreshed for the new page. When
+  activating, test navigation between all four pages and disable overlapping
+  automatic history-based page views to avoid duplicate counts.
 - The tag is not loaded before a visitor chooses “Allow analytics.” The choice
   is stored in that browser's local storage. Visitors can reopen preferences
   from the fixed button and revoke consent. No names, visitor email addresses,

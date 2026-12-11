@@ -9,10 +9,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: SITE_URL,
-      lastModified: new Date("2026-08-23"),
+      lastModified: new Date("2026-12-11"),
       changeFrequency: "monthly",
       priority: 1,
       images: [`${SITE_URL}/xucheng-chen.jpg`],
+    },
+    ...["research", "experience", "materials"].map((page) => ({
+      url: `${SITE_URL}/${page}/`,
+      lastModified: new Date("2026-12-11"),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    {
+      url: `${SITE_URL}/privacy/`,
+      changeFrequency: "yearly",
+      priority: 0.2,
     },
   ];
 }

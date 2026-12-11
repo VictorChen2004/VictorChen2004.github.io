@@ -2,6 +2,12 @@
 
 ## 2026-12-11
 
+- Split Research, Experience, and Materials into independent pages while
+  preserving all existing records, expandable details, and public assets.
+  Added a final homepage guide, shared page navigation with a current-page
+  marker, compatibility redirects for old section bookmarks, page-specific
+  metadata, and sitemap entries. The optional, inactive analytics integration
+  now follows page navigation as well as initial loads.
 - Restored bold type for the Research interests heading and seven direction
   labels, keeping their sizes, spacing, and grid unchanged.
 - Refined the profile column with distinct affiliation, invitation, email, and

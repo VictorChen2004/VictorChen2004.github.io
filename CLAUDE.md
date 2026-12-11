@@ -3,7 +3,7 @@
 Read `README.md`, `CHANGELOG.md`, `WORKLOG.md`, and the global collaboration rules before making changes. `README.md` describes the current public website; `WORKLOG.md` is the internal task record.
 
 - Preserve Victor's user-authored wording unless the request calls for a change. Verify biographical and research claims against the current source, not older website copy.
-- Edit site content in `app/page.tsx`, styles in `app/globals.css`, and public assets in `public/`. The generated `.next/` and `out/` directories are not source files.
+- Edit content and datasets in `app/site-sections.tsx`; the homepage is `app/page.tsx`, and Research, Experience, and Materials have their own `app/<page>/page.tsx`. Shared navigation/footer lives in `app/site-chrome.tsx`; `app/legacy-section-redirect.tsx` preserves old homepage section bookmarks. Edit styles in `app/globals.css` and public assets in `public/`. The generated `.next/` and `out/` directories are not source files.
 - Treat `public/` as publicly disclosed. Never copy private research data, source records, a take-home assessment package, or unreviewed personal information into it.
 - The Code & Data examples under `public/code/` use synthetic inputs. Keep their limitations visible and their output distinct from empirical findings.
 - Check `git status` and the deployed branch before publishing. Run the build and lint checks, inspect desktop and narrow-screen layout, and verify live publication separately from local success.

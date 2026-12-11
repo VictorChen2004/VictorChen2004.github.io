@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 
 const MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
 const ENABLED = /^G-[A-Z0-9]+$/.test(MEASUREMENT_ID ?? "");
@@ -56,11 +57,6 @@ function startAnalytics() {
   script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(MEASUREMENT_ID)}`;
   document.head.appendChild(script);
 
-  track("page_view", {
-    page_title: document.title,
-    page_location: `${window.location.origin}${window.location.pathname}`,
-    page_path: window.location.pathname,
-  });
 }
 
 function trackLinkClick(event: MouseEvent) {
@@ -105,6 +101,7 @@ function trackLinkClick(event: MouseEvent) {
 }
 
 export default function VisitorAnalytics() {
+  const pathname = usePathname();
   const [choice, setChoice] = useState<ConsentChoice>(null);
   const [ready, setReady] = useState(false);
 
@@ -121,6 +118,11 @@ export default function VisitorAnalytics() {
   useEffect(() => {
     if (!ENABLED || choice !== "accepted") return;
     startAnalytics();
+    track("page_view", {
+      page_title: document.title,
+      page_location: `${window.location.origin}${pathname}`,
+      page_path: pathname,
+    });
     document.addEventListener("click", trackLinkClick, true);
     const seenSections = new Set<string>();
     const observer = new IntersectionObserver(
@@ -142,7 +144,7 @@ export default function VisitorAnalytics() {
       document.removeEventListener("click", trackLinkClick, true);
       observer.disconnect();
     };
-  }, [choice]);
+  }, [choice, pathname]);
 
   if (!ENABLED || !ready) return null;
 

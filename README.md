@@ -7,24 +7,30 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: the compact layout, simplified paper controls, shortened About
-copy, refreshed profile column, and bold Research interests were published on
-December 11, 2026 (`gh-pages` commit `f06688b`). Desktop and 390px mobile layouts were verified.
+Current source: Research, Experience, and Materials have independent pages,
+with a linked guide at the end of the homepage. Local desktop and 390px mobile
+checks passed on December 11, 2026; publication verification is pending.
+The preceding live release is `gh-pages` commit `f06688b`.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
 
 ## Included in the website
 
-- A responsive portrait-led About introduction, followed by Research,
-  Experience, Materials, CV, and Contact sections. About moves directly from
+- A responsive portrait-led homepage with personal introduction, research
+  interests, CV, Contact, and a final linked guide to three separate pages:
+  [Research](https://victorchen2004.github.io/research/),
+  [Experience](https://victorchen2004.github.io/experience/), and
+  [Materials](https://victorchen2004.github.io/materials/). About moves directly from
   the personal introduction to research interests; the former aspiration/site
   history and general accuracy/copyright paragraphs are omitted.
 - A restrained Fall 2027 opportunity note at the beginning of the homepage,
   stating interest in North American PhD and predoctoral opportunities and
   welcoming advice, guidance, support, and conversation.
 - A two-row mobile header that keeps the full `Victor Xucheng Chen` identity,
-  all four section links, and Contact visible on narrow screens.
+  all four page links, and Contact visible on narrow screens. The current page
+  is highlighted; old homepage `#research`, `#experience`, and `#materials`
+  bookmarks automatically redirect to the corresponding page.
 - A compact academic research list with concise project highlights,
   expandable contribution details, and the original research-interest
   terminology. Paper dates are not displayed; RA and other experience dates
@@ -168,7 +174,12 @@ the public address `https://victorchen2004.github.io`.
 
 ## Updating information
 
-- Main text and project records: `app/page.tsx`
+- Homepage and final directory: `app/page.tsx`
+- Research, Experience, and Materials pages: `app/research/page.tsx`,
+  `app/experience/page.tsx`, and `app/materials/page.tsx`
+- Main text, datasets, and reusable content sections: `app/site-sections.tsx`
+- Shared navigation/footer: `app/site-chrome.tsx`; old hash bookmarks:
+  `app/legacy-section-redirect.tsx`
 - Colors and layout: `app/globals.css`
 - Public synthetic code examples: `public/code/`
 - Search and sharing metadata: `app/layout.tsx`
@@ -176,7 +187,7 @@ the public address `https://victorchen2004.github.io`.
   `app/privacy/page.tsx`, and `docs/analytics-setup.md`
 - Chronological project record: `CHANGELOG.md`
 
-Whenever biography, dates, paper status, or links change, update both the page
+Whenever biography, dates, paper status, or links change, update the relevant source
 and `CHANGELOG.md` so future collaborators can understand what changed.
 
 The material preview images under `public/materials` include covers from

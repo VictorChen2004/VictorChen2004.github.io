@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Separate Research, Experience, and Materials pages
+
+- **Request:** Give Research, Experience, and Materials their own pages; add a final homepage row explaining which link opens which content. Preserve the existing content and compact layout.
+- **Done:** Extracted all datasets and five reusable content sections from `app/page.tsx` into `app/site-sections.tsx`. Added `app/research/page.tsx`, `app/experience/page.tsx`, `app/materials/page.tsx`, shared `app/site-chrome.tsx`, and `app/legacy-section-redirect.tsx`. Home now contains the original introduction, interests, contact, and final directory; the three collections render only on their respective pages. Updated active navigation, h1 styling, per-page canonical/social metadata, sitemap, and optional analytics route observation. Updated README, CHANGELOG, both identical agent guides, and analytics setup instructions.
+- **Results:** Lint, TypeScript, and static export passed in the reused isolated workspace. All datasets and five section bodies matched the original after allowing only route hrefs, top heading semantics, and the internal Link wrapper. Export assertions passed for isolated content, one h1 per page, canonical URLs, active navigation, all local asset links, sitemap entries, and no analytics tag. Local desktop and 390px mobile checks passed; research detail toggles and material links work; old research/experience/materials hashes redirect correctly; no horizontal overflow was observed. Publication is pending.
+- **Decisions & why:** Use actual static routes rather than hiding sections in tabs, so each collection has a shareable URL and can load directly. Keep content centralized to avoid parallel copies drifting. Keep the final homepage prompt small and link each category directly. Preserve all existing public files and the consent-first inactive analytics boundary.
+- **Problems & caveats:** The first workspace restore command had a nonexistent working directory; reran from the source repository. Two browser selectors did not match native detail summaries; used the observed summary classes to verify them. No website defect remained. GA4 active-path reporting cannot be live-tested without a real ID; existing dependency advisories and the older public CV are unchanged.
+- **Next steps / handoff:** Publish `main` and the static `gh-pages` export, verify the exact Pages build and all live routes, then update this entry and current release status.
+- **Cleanup:** Reused own build/deploy workspace `/tmp/victor-site-academic.Ud41Ff`; return it to recoverable Trash after publication and stop the preview server. No original asset or research input was deleted.
+
 ### 2026-12-11 — Codex (gpt-6.1-sol) — Bold Research interests
 
 - **Request:** Keep the Research interests block in bold.
