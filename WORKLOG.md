@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex (gpt-6.2-sol) — Skills list bullets and alignment
+
+- **Request:** Add leading dots to the pictured toolkit, languages, and other interests; align them with the coursework above and publish promptly without repeated checks.
+- **Done:** In `app/globals.css`, shared the course list's brown bullet/indent and two equal columns with a 2rem column gap. Kept the existing skills spacing, mobile stacking, all eleven rows, and inline middle dots. No text or asset edits. Updated README and CHANGELOG.
+- **Results:** One lint and production build passed; export preserved all 5/3/3 rows and all 36 public assets. Source `2bf8dce` and static `1baaa54edc9cacc8dcb750fa6205c0b4e63edad6` pushed. Pages run `48817264667` succeeded; one live fetch confirmed the homepage serves the new bullet and alignment rules.
+- **Decisions & why:** Reused the actual coursework CSS so the columns and bullets remain aligned together. Kept verification to the build and one publication confirmation, per Victor; no responsive test sweep.
+- **Problems & caveats:** No build or deployment errors. Skipped a separate visual sweep at Victor's request.
+- **Next steps / handoff:** Live; no required follow-up.
+- **Cleanup:** Returned the reused temporary build/deploy folder to recoverable Trash at `~/.Trash/victor-site-academic.Ud41Ff`. No original or public file removed; only obsolete generated paths replaced in the deployment. AGENTS and CLAUDE unchanged.
+
 ### 2026-12-11 — Codex — Coursework and skills heading and lists
 
 - **Request:** Delete “Academic preparation”; bold the coursework title; put the grade statement beneath it without bolding 4.0 and use “in all major courses”. Subsequent instructions: one line per language, improve the toolkit layout, rename the title “Selected Coursework & Skills”, and consider the supplied interest/toolkit line arrangements. Victor then clarified these were layout proposals, not instructions to delete content or middle-dot separators.

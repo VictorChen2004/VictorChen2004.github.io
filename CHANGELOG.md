@@ -2,6 +2,10 @@
 
 ## 2026-12-11
 
+- Added coursework-style leading bullets to all toolkit, language, and
+  personal-interest rows and aligned the two skills columns with the course
+  grid above. Kept the existing text, row grouping, and middle dots.
+
 - Renamed and bolded “Selected Coursework & Skills”, removed its eyebrow,
   and changed the following regular-weight statement to “I earned a 4.0/4.0
   in all major courses.” Arranged all twelve toolkit entries in five readable

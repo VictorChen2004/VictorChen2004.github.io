@@ -7,20 +7,17 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current verified release: the coursework heading is bold “Selected Coursework & Skills”,
+Current coursework and skills layout: the heading is bold “Selected Coursework & Skills”,
 without the former Academic preparation eyebrow. The regular-weight line
 directly below reads “I earned a 4.0/4.0 in all major courses.” Research tools
 follow five readable rows, retaining middle-dot separators within each row.
 Languages use three independent entries; the original four personal interests,
-including Badminton, are preserved in three grouped rows. Toolkit sits on the
-left of the desktop footer, with languages and interests stacked on the right;
-narrow screens stack the blocks vertically.
-Lint, TypeScript, static export, content-equality and responsive checks pass.
-The title is weight 700 and the grade line weight 400. Desktop languages each
-occupy one line; 1280/1100/901/768/620/390/320px checks show no page overflow.
-All 22 courses, twelve tools, three languages, four interest facts, and 36
-public assets are preserved. Published on December 11, 2026 (`gh-pages`
-commit `62b9bb6`); the exact Pages build and live desktop/320px checks pass.
+including Badminton, are preserved in three grouped rows. All eleven rows
+use the same leading brown bullets as the course lists. The two desktop
+columns share the coursework grid's width and column spacing; narrow screens
+still stack the skills blocks vertically. All content and public assets are
+unchanged from `62b9bb6`. Lint and static build pass; the bullet and alignment
+update is live on GitHub Pages (`gh-pages` commit `1baaa54`).
 
 The preceding verified release: the homepage combines Research interests, all 22 courses in
 their original four groups, Research toolkit, Languages, and Other interests
