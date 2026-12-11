@@ -150,7 +150,7 @@ summary:focus-visible {
 .about-hero-inner {
   display: grid;
   gap: clamp(2rem, 4vw, 3.5rem);
-  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-columns: 300px minmax(0, 1fr);
   margin: 0 auto;
   max-width: 1120px;
 }
@@ -171,7 +171,7 @@ summary:focus-visible {
 .profile-name {
   color: var(--brown-deep);
   font-family: var(--serif);
-  font-size: 1.3rem;
+  font-size: 1.4rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -180,8 +180,8 @@ summary:focus-visible {
 
 .profile-summary {
   border-top: 1px solid color-mix(in srgb, var(--brown) 24%, transparent);
-  margin-top: 1.5rem;
-  padding-top: 1.25rem;
+  margin-top: 1.1rem;
+  padding-top: 1rem;
 }
 
 .profile-label {
@@ -196,9 +196,17 @@ summary:focus-visible {
 .profile-summary > p:not(.profile-label) {
   color: var(--muted);
   font-family: var(--serif);
-  font-size: 1rem;
+  font-size: 0.9375rem;
   line-height: 1.5;
   margin: 0 0 0.85rem;
+}
+
+.profile-affiliation span {
+  display: block;
+}
+
+.profile-affiliation span + span {
+  margin-top: 0.35rem;
 }
 
 .profile-summary > p.profile-invitation {
@@ -208,36 +216,41 @@ summary:focus-visible {
   margin: 1rem 0 0;
 }
 
+.profile-contact {
+  margin-top: 1rem;
+}
+
+.profile-contact p {
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  margin: 0 0 0.35rem;
+}
+
 .profile-email {
   border-bottom: 1px solid var(--brown-soft);
   color: var(--brown-deep);
   display: inline-block;
-  font-family: inherit;
-  font-size: inherit;
-  font-weight: 700;
-  overflow-wrap: anywhere;
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
   padding-bottom: 0.1rem;
 }
 
 .profile-actions {
-  align-items: flex-start;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.35rem;
-}
-
-.cv-action {
-  align-items: center;
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
+  align-items: start;
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  margin-top: 1.1rem;
 }
 
 .cv-version {
   color: var(--muted);
-  font-size: 0.62rem;
+  font-size: 0.6875rem;
   font-weight: 700;
+  grid-column: 1 / -1;
   letter-spacing: 0.08em;
   line-height: 1.2;
   text-transform: uppercase;
@@ -262,9 +275,9 @@ summary:focus-visible {
 }
 
 .about-hero h1 {
-  color: var(--ink);
+  color: var(--terracotta);
   font-family: var(--serif);
-  font-size: var(--section-title);
+  font-size: clamp(2.35rem, 3.7vw, 3.15rem);
   font-weight: 400;
   letter-spacing: -0.025em;
   line-height: 1.16;
@@ -1873,7 +1886,7 @@ footer .footer-links {
   .about-profile {
     display: grid;
     gap: 0 1.5rem;
-    grid-template-columns: 180px minmax(0, 1fr);
+    grid-template-columns: 200px minmax(0, 1fr);
   }
 
   .profile-portrait {
@@ -1970,12 +1983,12 @@ footer .footer-links {
   .about-profile {
     display: grid;
     gap: 0.75rem 1.25rem;
-    grid-template-columns: 130px minmax(0, 1fr);
+    grid-template-columns: 150px minmax(0, 1fr);
   }
 
   .profile-portrait {
     grid-row: 1 / span 2;
-    max-width: 130px;
+    max-width: 150px;
   }
 
   .profile-name {
@@ -2011,8 +2024,14 @@ footer .footer-links {
     margin-top: 0.25rem;
   }
 
+  .profile-contact {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    margin-top: 0;
+  }
+
   .about-hero h1 {
-    font-size: 2rem;
+    font-size: clamp(2.1rem, 10vw, 2.6rem);
   }
 
   .about-intro {
@@ -2022,15 +2041,6 @@ footer .footer-links {
   .about-kicker {
     align-items: flex-start;
     line-height: 1.5;
-  }
-
-  .profile-actions > .button,
-  .profile-actions .cv-action {
-    flex: 1 1 145px;
-  }
-
-  .profile-actions .cv-action .button {
-    width: 100%;
   }
 
   .research-card {

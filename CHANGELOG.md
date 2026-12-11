@@ -2,6 +2,11 @@
 
 ## 2026-12-11
 
+- Refined the profile column with distinct affiliation, invitation, email, and
+  action blocks; changed “for my development” to “for me,” removed the stray
+  email punctuation, and aligned both buttons on one row. Enlarged the
+  portrait to 300px on desktop and 150px on phones and restored a moderately
+  larger red opening heading. Other page copy and the compact layout remain.
 - Removed the two requested About paragraphs on the academic aspiration/site
   history and general accuracy/copyright notice. All other About copy and the
   compact layout are unchanged.

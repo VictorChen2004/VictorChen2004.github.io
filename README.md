@@ -110,7 +110,10 @@ internal verification and handoff details.
   headings, statistics, cards, and material previews, while retaining readable
   wrapping on narrow screens. Desktop section titles are approximately
   32–42px, regular body text is 16px, and content is capped at 1120px.
-  The introductory portrait is 250px wide on desktop and 130px on phones.
+  The introductory portrait is 300px wide on desktop and 150px on phones;
+  the red opening heading is slightly larger than other section titles.
+  Profile affiliation, invitation, email, and actions form separate aligned
+  blocks, with the email on one line and both buttons side by side.
   Research and Experience have no introductory boilerplate paragraphs.
 - Explicit color-matched point markers before every sentence in the expanded
   Research and RA detail lists. Experience and Coursework retain their own

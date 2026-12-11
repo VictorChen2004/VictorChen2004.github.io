@@ -944,41 +944,40 @@ export default function Home() {
                   alt="Portrait of Victor Xucheng Chen"
                   width="1200"
                   height="1600"
-                  sizes="(max-width: 620px) 90vw, (max-width: 900px) 42vw, 34vw"
+                  sizes="(max-width: 620px) 150px, (max-width: 900px) 200px, 300px"
                   priority
                 />
                 <p className="profile-name">Victor Xucheng Chen</p>
               </div>
               <div className="profile-summary">
                 <p className="profile-label">Economics Science</p>
-                <p>
-                  School of Management and Economics<br />
-                  The Chinese University of Hong Kong, Shenzhen
+                <p className="profile-affiliation">
+                  <span>School of Management and Economics</span>
+                  <span>The Chinese University of Hong Kong, Shenzhen</span>
                 </p>
                 <p className="profile-invitation">
-                  If you have any questions about my work or suggestions for my
-                  development, I would be delighted to hear from you. You can
-                  reach me via email at:{" "}
-                  <a className="profile-email" href="mailto:xuchengchen@link.cuhk.edu.cn">
-                    <strong>xuchengchen@link.cuhk.edu.cn</strong>
-                  </a>
-                  .
+                  If you have any questions about my work or suggestions for me,
+                  I would be delighted to hear from you.
                 </p>
+                <div className="profile-contact">
+                  <p>You can reach me via email at:</p>
+                  <a className="profile-email" href="mailto:xuchengchen@link.cuhk.edu.cn">
+                    xuchengchen@link.cuhk.edu.cn
+                  </a>
+                </div>
                 <div className="profile-actions">
                   <a className="button button-primary" href="#research">
                     Explore research
                   </a>
-                  <span className="cv-action">
-                    <a
-                      className="button button-secondary"
-                      href="/cv/xucheng-chen-cv-public-v2026-08-23.pdf"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      View CV <span aria-hidden="true">↗</span>
-                    </a>
-                    <span className="cv-version">Public CV · v2026-08-23</span>
-                  </span>
+                  <a
+                    className="button button-secondary"
+                    href="/cv/xucheng-chen-cv-public-v2026-08-23.pdf"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    View CV <span aria-hidden="true">↗</span>
+                  </a>
+                  <span className="cv-version">Public CV · v2026-08-23</span>
                 </div>
               </div>
             </aside>
