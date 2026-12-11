@@ -931,101 +931,24 @@ summary:focus-visible {
 }
 
 .experience-groups {
-  display: grid;
-  gap: 0.75rem;
+  margin: 2rem auto 0;
+  max-width: 960px;
 }
 
 .experience-group {
-  --experience-color: var(--terracotta);
-}
-
-.experience-group:nth-child(2) {
   --experience-color: var(--brown);
 }
 
-.experience-group:nth-child(3) {
-  --experience-color: #745058;
-}
-
-.experience-group-heading {
-  align-items: center;
-  background: var(--experience-color);
-  border-radius: 4px;
-  color: var(--white);
-  cursor: pointer;
-  display: grid;
-  gap: 0.75rem 1.5rem;
-  grid-template-columns: minmax(0, 1fr) auto;
-  list-style: none;
-  min-height: 80px;
-  padding: 1rem 1.25rem;
-  transition: filter 180ms ease, transform 180ms ease;
-}
-
-.experience-group-heading::-webkit-details-marker {
-  display: none;
-}
-
-.experience-group-heading:hover {
-  filter: brightness(0.96);
-  transform: translateY(-2px);
-}
-
-.experience-group-heading::after {
-  align-items: center;
-  border: 1px solid color-mix(in srgb, var(--white) 65%, transparent);
-  border-radius: 50%;
-  content: "+";
-  display: flex;
-  font-family: var(--sans);
-  font-size: 1.15rem;
-  font-weight: 400;
-  grid-column: 2;
-  grid-row: 1;
-  height: 30px;
-  justify-content: center;
-  line-height: 1;
-  width: 30px;
-}
-
-.experience-group[open] > .experience-group-heading {
-  border-radius: 4px 4px 0 0;
-}
-
-.experience-group[open] > .experience-group-heading::after {
-  content: "−";
-}
-
-.experience-group-heading h3 {
-  font-family: var(--serif);
-  font-size: var(--panel-title);
-  font-weight: 400;
-  letter-spacing: -0.015em;
-  line-height: 1.2;
-  margin: 0;
-}
-
-.experience-group-heading p {
-  color: color-mix(in srgb, var(--white) 80%, transparent);
-  font-family: var(--serif);
-  font-size: clamp(0.86rem, 0.9vw, 0.95rem);
-  line-height: 1.4;
-  margin: 0.4rem 0 0;
-  max-width: none;
-}
-
 .experience-list {
-  border: 1px solid color-mix(in srgb, var(--experience-color) 35%, var(--line));
-  border-top: 0;
-  padding: 0 1.5rem;
+  padding: 0 3.3rem 1.25rem;
 }
 
 .experience-card {
-  border-bottom: 1px solid color-mix(in srgb, var(--experience-color) 25%, var(--line));
+  border-bottom: 1px solid var(--line);
   display: grid;
   gap: 1.5rem;
-  grid-template-columns: minmax(145px, 0.36fr) minmax(0, 1.64fr);
-  padding: 1.5rem 0;
+  grid-template-columns: 140px minmax(0, 1fr);
+  padding: 1.75rem 0;
 }
 
 .experience-card:last-child {
@@ -1034,8 +957,8 @@ summary:focus-visible {
 
 .experience-card-side p {
   color: var(--experience-color);
-  font-family: var(--serif);
-  font-size: 1.05rem;
+  font-family: var(--sans);
+  font-size: 0.8125rem;
   font-weight: 700;
   line-height: 1.4;
   margin: 0;
@@ -1057,20 +980,20 @@ summary:focus-visible {
   text-transform: uppercase;
 }
 
-.experience-card h4 {
-  color: #000;
+.experience-card h3 {
+  color: var(--ink);
   font-family: var(--serif);
-  font-size: clamp(1.25rem, 1.7vw, 1.5rem);
+  font-size: clamp(1.3rem, 1.95vw, 1.55rem);
   font-weight: 400;
-  line-height: 1.15;
+  line-height: 1.35;
   margin: 0;
 }
 
 .experience-organization {
   color: var(--muted);
   font-family: var(--serif);
-  font-size: 1rem;
-  margin: 0.55rem 0 1.45rem;
+  font-size: 0.875rem;
+  margin: 0.55rem 0 1.1rem;
   padding-left: 1rem;
   position: relative;
 }
@@ -1087,10 +1010,9 @@ summary:focus-visible {
 }
 
 .teaching-materials {
-  background: color-mix(in srgb, var(--experience-color) 8%, var(--paper));
-  border-left: 4px solid var(--experience-color);
+  border-left: 2px solid var(--line);
   margin: 0 0 1.7rem;
-  padding: 1.1rem;
+  padding: 0.2rem 0 0.15rem 1.35rem;
 }
 
 .teaching-materials > p {
@@ -1103,7 +1025,7 @@ summary:focus-visible {
 .course-buttons {
   display: grid;
   gap: 0.75rem;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .course-buttons a {
@@ -1144,15 +1066,13 @@ summary:focus-visible {
 }
 
 .experience-card ul {
-  background: color-mix(in srgb, var(--experience-color) 8%, var(--paper));
-  border-left: 4px solid var(--experience-color);
-  border-radius: 0 6px 6px 0;
+  border-left: 2px solid var(--line);
   display: grid;
   gap: 0.8rem;
   line-height: 1.65;
   list-style: none;
   margin: 0;
-  padding: 1.1rem 1.2rem;
+  padding: 0.2rem 0 0.15rem 1.35rem;
 }
 
 .experience-card li {
@@ -1949,6 +1869,10 @@ footer .footer-links {
     grid-template-columns: 1fr;
   }
 
+  .course-buttons {
+    grid-template-columns: 1fr;
+  }
+
   .material-copy {
     padding: 0;
   }
@@ -2096,16 +2020,14 @@ footer .footer-links {
   }
 
   .experience-card {
-    background: color-mix(in srgb, var(--experience-color) 4%, var(--white));
-    border: 1px solid color-mix(in srgb, var(--experience-color) 30%, var(--line));
-    border-radius: 8px;
+    border-bottom: 1px solid var(--line);
     gap: 0.9rem;
-    margin-bottom: 1rem;
-    padding: 1.25rem;
+    margin-bottom: 0;
+    padding: 1.5rem 0;
   }
 
   .experience-card:last-child {
-    border-bottom: 1px solid color-mix(in srgb, var(--experience-color) 30%, var(--line));
+    border-bottom: 0;
     margin-bottom: 0;
   }
 
@@ -2119,10 +2041,7 @@ footer .footer-links {
   }
 
   .experience-card-side p {
-    background: color-mix(in srgb, var(--experience-color) 12%, var(--paper));
-    border-radius: 999px;
-    font-size: 0.9rem;
-    padding: 0.32rem 0.65rem;
+    font-size: 0.8125rem;
   }
 
   .experience-card-side span {
@@ -2143,27 +2062,19 @@ footer .footer-links {
     gap: 0.65rem;
   }
 
-  .experience-group-heading,
   .material-section-heading {
     min-height: 76px;
     padding: 1rem;
   }
 
-  .experience-group-heading h3,
   .material-section-heading h3 {
     font-size: 1.3rem;
   }
 
-  .experience-group-heading::after,
   .material-section-heading::after {
     font-size: 1.15rem;
     height: 30px;
     width: 30px;
-  }
-
-  .experience-group-heading p {
-    font-size: 0.92rem;
-    line-height: 1.45;
   }
 
   .course-buttons a {
@@ -2219,11 +2130,7 @@ footer .footer-links {
   }
 
   .experience-list {
-    padding: 1rem;
-  }
-
-  .experience-card ul {
-    padding: 1rem;
+    padding: 0 0.35rem 0.75rem;
   }
 
   .timeline {

@@ -7,12 +7,13 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: Experience statistics sit beside the page title and above its
-divider; all 18 honors are listed individually in descending year groups, with
-original multi-year labels preserved and the Recognition description removed.
-Published on December 11, 2026 (`gh-pages` commit `ba83b9c`). Build and local
-desktop/320px/768px/901px checks passed; live desktop/320px checks confirmed
-the header placement, all date groups, all honors, and no horizontal overflow.
+Current source: the three Experience categories now share Research's 960px
+numbered, thin-rule directory style, without their introductory sentences or
+quantity captions. Expanded records use an unboxed reading list; all wording,
+dates, links, 7 experience records, and 18 honors remain. Build and local
+desktop/320px/621px/768px/901px checks passed; publication verification is pending.
+The preceding live release is `gh-pages` commit `ba83b9c`. Header statistics and
+year-grouped honors retain that release's arrangement.
 The Chinese profile name/pronouns, one public CV action, relocated guide,
 two-row contact strip, and removed Research quantity captions remain unchanged.
 Research retains its centered 960px editorial directory and separate page.
@@ -58,14 +59,16 @@ internal verification and handoff details.
   same header. Honors remain visible as one unbulleted entry per row, grouped
   under 2026, 2025, 2024, and their original multi-year date labels; the former
   Recognition description is omitted. The three experience areas open from
-  compact color-coded panels;
+  numbered rows sharing Research's larger serif headings, fine dividers,
+  plain plus/minus controls, and 960px column; their introductory sentences
+  and count labels are not displayed.
   coursework follows Honors & Awards in a static four-part academic-preparation
   module transcribed from the latest CV, with one course per line and the CV's
   original four-group logic: Economics; Programming & Research Methods; Other
   Economics; and Mathematics & Statistics. Gender Study, Study of Logics, and
   Intro to Sociology are grouped under Other Economics. The research
   toolkit and languages share a separate skills band,
-  and each experience record's contributions use a matching tinted callout.
+  and each experience record's contributions use an unboxed, light-rule list.
   Experience and honor headings are written to remain informative on their own,
   while institutions and programme context stay in the supporting small text;
   every Experience supporting line begins with the same color-matched bullet.
@@ -126,14 +129,14 @@ internal verification and handoff details.
 - Linked Schema.org `WebSite`, `ProfilePage`, and `Person` data, crawl
   permissions, canonical URL, social-preview metadata, honor data, and an
   image-aware XML sitemap.
-- Mobile research records retain the same unboxed reading-list hierarchy;
-  experience records remain separated cards, with experience dates shown as
-  compact labels instead of repeated dividers.
+- Mobile research and experience records retain an unboxed reading-list
+  hierarchy, with experience dates shown as compact labels. Teaching-material
+  links use two columns on desktop and one on narrower screens.
 - A restrained typography and spacing scale across sections, accordion
   headings, statistics, cards, and material previews, while retaining readable
   wrapping on narrow screens. Desktop section titles are approximately
   32–46px, regular body text is 16px, and content is capped at 1120px
-  (Research uses a narrower 960px column).
+  (Research and the Experience category directory use a narrower 960px column).
   The introductory portrait is 300px wide on desktop and 150px on phones;
   the red opening heading is slightly larger than other section titles.
   The profile column keeps the portrait, English name with the smaller

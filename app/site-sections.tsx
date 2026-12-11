@@ -1206,14 +1206,16 @@ export function ExperienceSection() {
           </div>
         </section>
 
-        <div className="experience-groups">
-          {experienceGroups.map((group) => (
-            <details className="experience-group" key={group.title}>
-              <summary className="experience-group-heading">
-                <div>
-                  <h3>{group.title}</h3>
-                  <p>{group.intro}</p>
-                </div>
+        <div className="experience-groups research-groups">
+          {experienceGroups.map((group, index) => (
+            <details className="experience-group research-group" key={group.title}>
+              <summary className="research-group-heading">
+                <h2 className="research-group-title">
+                  <span className="research-group-index" aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span>{group.title}</span>
+                </h2>
               </summary>
               <div className="experience-list">
                 {group.items.map((item) => (
@@ -1228,7 +1230,7 @@ export function ExperienceSection() {
                     </div>
                     <div className="experience-card-copy">
                       <p className="experience-role">{item.role}</p>
-                      <h4>{item.title}</h4>
+                      <h3>{item.title}</h3>
                       <p className="experience-organization">
                         {item.organization}
                       </p>

@@ -2,6 +2,11 @@
 
 ## 2026-12-11
 
+- Removed the three Experience-category introductory sentences from display.
+  Reused Research's numbered, thin-rule expandable-row styling, without count
+  labels; simplified expanded records while preserving all content, dates,
+  contribution bullets, and links. Adjusted teaching-material button columns
+  to keep long course names readable in the narrower layout.
 - Moved the four Experience statistics into the title header, to the right of
   Experience and above its divider on desktop. Removed the requested Recognition
   description and reorganized all 18 honors into descending year groups, with

@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Research-style Experience categories
+
+- **Request:** Remove the sentences beneath the three Experience category titles and change these colored panels to match the revised Research section.
+- **Done:** In `app/site-sections.tsx`, stopped rendering the three group intro sentences, added 01–03 indices, reused `research-groups`, `research-group`, `research-group-heading`, and title/index classes, and used h2/h3 category/record semantics. In `app/globals.css`, removed unused Experience-header panel rules, capped the directory at 960px, unified accents, and simplified expanded records, dates, and contribution lists into the same unboxed style. Teaching-material links retain all four original URLs/labels, in two desktop columns and one at ≤900px. All original arrays, including unused intro values, remain unchanged. Updated README and CHANGELOG; agent guides are identical and unchanged.
+- **Results:** Lint, TypeScript, and static build passed. Exact source comparisons confirm all data, records, links, prior header/awards/coursework, other sections, and the original Research CSS unchanged except the requested category wrapper/heading semantics. Static checks show three intro-free shared-style categories, no quantity labels, all 7 experience records and all 18 honors retained. Local desktop measures the directory at 960px and titles at 33.28px. Keyboard opening, 22 contribution bullets, and four course links were checked; 1280/901/768/621/320px tests show no page overflow or course-word overflow after the final layout adjustment. Publication is pending.
+- **Decisions & why:** Reuse the actual Research classes instead of maintaining a visually similar duplicate. Preserve specific experience text and data; remove only the overview sentences from display. Do not add counts, alter the recently changed statistics/awards, or restyle Materials.
+- **Problems & caveats:** The initial narrowed four-column course layout left Microeconomics at 137px within 127px, although the page did not overflow. Changed it to two columns at >900px and one below; repeated checks pass. Existing inactive analytics, older public CV, and dependency advisories remain outside scope.
+- **Next steps / handoff:** Publish source/static export, verify the exact Pages build and live desktop/mobile category style and expansion, then finalize this record and the cross-project log.
+- **Cleanup:** Reused own `/tmp/victor-site-academic.Ud41Ff` build/deploy workspace and preview server; stop it and return the workspace to recoverable Trash after publishing. No original input or public asset was removed.
+
 ### 2026-12-11 — Codex — Experience header statistics and yearly honors
 
 - **Request:** Move the four statistics to the right of Experience, above the horizontal line. Delete “Recognition across academic performance, research and paper acceptances, debate, modeling, student media, and service.” List awards under 2026:, then 2025:, and so on, each entry on its own row.
