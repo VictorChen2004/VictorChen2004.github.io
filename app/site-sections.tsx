@@ -1059,10 +1059,9 @@ export function AcademicProfileSection() {
 
       <section className="coursework-section" aria-labelledby="coursework-title">
         <header className="coursework-heading">
-          <p className="eyebrow">Academic preparation</p>
-          <h2 id="coursework-title">Selected Coursework</h2>
+          <h2 id="coursework-title">Selected Coursework &amp; Skills</h2>
           <p className="coursework-performance">
-            I earned a <strong>4.0/4.0</strong> in every course listed below.
+            I earned a 4.0/4.0 in all major courses.
           </p>
         </header>
         <div className="coursework-grid">
@@ -1077,32 +1076,35 @@ export function AcademicProfileSection() {
             </article>
           ))}
         </div>
-      </section>
-
       <aside className="skills-band" aria-label="Research skills, languages, and interests">
-        <div>
+        <div className="toolkit-block">
           <h3>Research toolkit</h3>
-          <p>
-            Microsoft Office · Stata · Python (NumPy, Pandas, Matplotlib) ·
-            R · LaTeX · EViews · MATLAB · Jupyter · Web Scraping ·
-            Machine Learning · NLP · Speech Recognition
-          </p>
+          <ul className="toolkit-list">
+            <li>Python (NumPy, Pandas, Matplotlib)</li>
+            <li>Microsoft Office · LaTeX</li>
+            <li>Stata · R · EViews · MATLAB · Jupyter</li>
+            <li>Web Scraping · Machine Learning</li>
+            <li>NLP · Speech Recognition</li>
+          </ul>
         </div>
         <div>
           <h3>Languages</h3>
-          <p>
-            Mandarin Chinese · English (full professional proficiency) ·
-            French (working language for the Congo project)
-          </p>
+          <ul className="language-list">
+            <li>Mandarin Chinese</li>
+            <li>English (full professional proficiency)</li>
+            <li>French (working language for the Congo project)</li>
+          </ul>
         </div>
         <div>
           <h3>Other interests</h3>
-          <p>
-            Writing (city-level first prize) · English &amp; Mandarin Debate ·
-            Badminton · Feminist &amp; Existentialist Philosophy
-          </p>
+          <ul className="interest-list">
+            <li>Writing (city-level first prize)</li>
+            <li>English &amp; Mandarin Debate · Badminton</li>
+            <li>Feminist &amp; Existentialist Philosophy</li>
+          </ul>
         </div>
       </aside>
+      </section>
       </div>
     </section>
   );

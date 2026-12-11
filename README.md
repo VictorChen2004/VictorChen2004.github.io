@@ -7,7 +7,21 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: the homepage combines Research interests, all 22 courses in
+Current source: the coursework heading is bold “Selected Coursework & Skills”,
+without the former Academic preparation eyebrow. The regular-weight line
+directly below reads “I earned a 4.0/4.0 in all major courses.” Research tools
+follow five readable rows, retaining middle-dot separators within each row.
+Languages use three independent entries; the original four personal interests,
+including Badminton, are preserved in three grouped rows. Toolkit sits on the
+left of the desktop footer, with languages and interests stacked on the right;
+narrow screens stack the blocks vertically.
+Lint, TypeScript, static export, content-equality and responsive checks pass.
+The title is weight 700 and the grade line weight 400. Desktop languages each
+occupy one line; 1280/1100/901/768/620/390/320px checks show no page overflow.
+All 22 courses, twelve tools, three languages, four interest facts, and 36
+public assets are preserved. Publication and live verification are pending.
+
+The preceding verified release: the homepage combines Research interests, all 22 courses in
 their original four groups, Research toolkit, Languages, and Other interests
 in one light, 1120px academic-profile section after the awards. The old
 Coursework and skills bands are removed from Experience; all course-specific
@@ -15,10 +29,8 @@ marks/ranks and all toolkit/language/interest content remain. Lint/build,
 content-equality, export and 1280/1100/901/768/620/320px checks pass. Published
 on December 11, 2026 (`gh-pages` commit `8ec7b97`); the exact Pages build and
 live desktop/320px checks passed. All 36 public assets are unchanged.
-The coursework lead-in states
-“I earned a 4.0/4.0 in every course listed below.” Course-specific exam results
-and ranks remain attached to their courses; the statement is scoped to the
-listed courses, not the overall cumulative GPA.
+Course-specific exam results and ranks remain attached to their courses.
+The current statement refers to major courses, not overall cumulative GPA.
 
 The preceding verified release: the homepage flows from introduction to the contact strip,
 then Honors & Awards, then Research interests. Honors is no longer duplicated
@@ -123,7 +135,8 @@ internal verification and handoff details.
   original four-group logic: Economics; Programming & Research Methods; Other
   Economics; and Mathematics & Statistics. Gender Study, Study of Logics, and
   Intro to Sociology are grouped under Other Economics. The research
-  toolkit, languages, and personal interests form three concise footer columns
+  toolkit uses five grouped rows alongside separate language and personal
+  interest lists, retaining their original content and middle-dot separators
   within that same light section, rather than separate dark panels,
   and each experience record's contributions use an unboxed, light-rule list.
   Experience and honor headings are written to remain informative on their own,

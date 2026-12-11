@@ -1172,16 +1172,11 @@ summary:focus-visible {
   padding-bottom: 1.25rem;
 }
 
-.coursework-heading .eyebrow {
-  color: var(--brown);
-  margin-bottom: 0.65rem;
-}
-
 .coursework-heading h2 {
   color: var(--brown-deep);
   font-family: var(--serif);
   font-size: clamp(1.6rem, 2.3vw, 2rem);
-  font-weight: 400;
+  font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.2;
   margin: 0;
@@ -1197,6 +1192,7 @@ summary:focus-visible {
   color: var(--brown);
   font-family: var(--sans);
   font-size: 0.9375rem;
+  font-weight: 400;
   line-height: 1.6;
   margin: 0.8rem 0 0;
 }
@@ -1246,7 +1242,7 @@ summary:focus-visible {
   color: var(--ink);
   display: grid;
   gap: 1.5rem;
-  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   padding: 1.5rem 0 0;
 }
 
@@ -1265,6 +1261,29 @@ summary:focus-visible {
   font-size: 1rem;
   line-height: 1.6;
   margin: 0;
+}
+
+.toolkit-block {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+
+.toolkit-list,
+.language-list,
+.interest-list {
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.toolkit-list,
+.language-list,
+.interest-list {
+  display: grid;
+  gap: 0.35rem;
+  list-style: none;
+  padding: 0;
 }
 
 .materials-section {
@@ -1773,6 +1792,11 @@ footer .footer-links {
 
   .skills-band {
     grid-template-columns: 1fr;
+  }
+
+  .toolkit-block {
+    grid-column: auto;
+    grid-row: auto;
   }
 
   .material-feature {

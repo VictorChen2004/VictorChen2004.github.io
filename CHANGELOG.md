@@ -2,6 +2,11 @@
 
 ## 2026-12-11
 
+- Renamed and bolded “Selected Coursework & Skills”, removed its eyebrow,
+  and changed the following regular-weight statement to “I earned a 4.0/4.0
+  in all major courses.” Arranged all twelve toolkit entries in five readable
+  rows; set languages and personal interests in aligned lists, retaining
+  middle-dot separators and all original content, including Badminton.
 - Integrated Research interests, all four coursework groups, research tools,
   languages, and personal interests into one light homepage academic profile.
   Preserved all 22 courses and their existing marks/ranks, with one course per
