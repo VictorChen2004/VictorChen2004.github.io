@@ -1408,21 +1408,15 @@ export function MaterialsSection() {
 
 export function ContactSection() {
   return (
-    <section className="contact-section" id="contact">
-      <p className="eyebrow">Suggestions and conversations are welcome</p>
-      <h2>Let’s talk about the future.</h2>
-      <p>
-        If you have questions about my work, comments on a paper, or ideas
-        worth exploring together, I would be delighted to hear from you.
+    <section className="contact-section" id="contact" aria-label="Contact">
+      <p className="contact-invitation">
+        If you have any questions about my work or suggestions for me,
+        I would be delighted to hear from you.
       </p>
-      <div className="contact-actions">
-        <a
-          className="button button-light"
-          href="mailto:xuchengchen@link.cuhk.edu.cn"
-        >
-          Send me an email
-        </a>
-      </div>
+      <p className="contact-email-label">You can reach me via email at:</p>
+      <a className="contact-email" href="mailto:xuchengchen@link.cuhk.edu.cn">
+        xuchengchen@link.cuhk.edu.cn
+      </a>
     </section>
   );
 }

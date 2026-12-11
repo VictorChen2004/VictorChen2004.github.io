@@ -7,12 +7,13 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: the homepage sidebar invitation/email and Contact GitHub button
-have been removed; the three-page guide now appears beneath the acknowledgement
-paragraph. Research quantity captions are also removed. Build and local desktop/
-390px mobile checks passed; publication verification is pending. The preceding
-live release is `gh-pages` commit `ac1ffca`. Research retains its centered 960px
-editorial directory; Research, Experience, and Materials remain separate pages.
+Current source: the bottom Contact area now contains only the owner's short
+invitation, email prompt, and bold email link, without a headline, slogan, or
+buttons. The sidebar contact block remains removed; the guide sits below the
+acknowledgement paragraph; Research quantity captions remain absent. Build and
+local desktop/small-screen checks passed; publication verification is pending.
+The preceding live release is `gh-pages` commit `6854f3b`.
+Research retains its centered 960px editorial directory and separate page.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
@@ -131,7 +132,8 @@ internal verification and handoff details.
   the red opening heading is slightly larger than other section titles.
   The profile column keeps the portrait, name, affiliation, and side-by-side
   research/CV buttons; its former invitation and email block are omitted.
-  The Contact section retains its email button without the GitHub button.
+  The compact Contact section contains the owner's short invitation and bold
+  email link, without the former “future” heading, slogan, or buttons.
   Research and Experience have no introductory boilerplate paragraphs.
 - Explicit color-matched point markers before every sentence in the expanded
   Research and RA detail lists. Experience and Coursework retain their own

@@ -2,6 +2,10 @@
 
 ## 2026-12-11
 
+- Replaced the bottom Contact headline, slogan, explanatory copy, and email
+  button with the owner's supplied short invitation, email prompt, and bold
+  clickable email address. Reduced the section's spacing while retaining its
+  warm background. The sidebar contact block stays removed.
 - Removed the homepage sidebar invitation/email block and the Contact GitHub
   button. Moved the unchanged three-page guide from the bottom of the homepage
   to the space immediately below the acknowledgement paragraph. Kept the

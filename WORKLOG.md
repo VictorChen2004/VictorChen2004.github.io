@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Replace future callout with simple contact text
+
+- **Request:** Replace the bottom “Let’s talk about the future” block with Victor's supplied “If you have any questions about my work or suggestions for me, I would be delighted to hear from you. You can reach me via email at:” and bold email link; no “future” language.
+- **Done:** Replaced only `ContactSection` in `app/site-sections.tsx`: removed the eyebrow, large heading, prior explanatory paragraph, and remaining email button; inserted the exact supplied invitation/prompt and a bold mailto link. Updated Contact-only styles in `app/globals.css` for compact spacing, 17.2px invitation text, and a 16px/700-weight email. Kept the brown background, section ID, header Contact, and all preceding homepage/Research/Experience/Materials content unchanged. The already-removed sidebar contact block and GitHub button stay removed. Updated README and CHANGELOG.
+- **Results:** Exact source-prefix comparison confirms all content before ContactSection unchanged. Lint, TypeScript, and static build passed. Export assertions confirm the exact requested invitation and mailto, absent old headline/slogan/buttons, retained guide below acknowledgements, and absent Research quantity captions. Local desktop and 320px checks show the short text, bold email, and no overflow; the 320px email width is 244.09px. Publication is pending.
+- **Decisions & why:** Reuse Victor's wording verbatim and a direct email link instead of another heading or call-to-action. Keep contact information only in the bottom section rather than restoring the deleted sidebar block.
+- **Problems & caveats:** No new site issue. Browser hash scrolling was still moving during the initial screenshot; explicitly scrolled to the bottom for the actual visual checks. Existing inactive GA4, old public CV, and dependency advisories remain unchanged.
+- **Next steps / handoff:** Publish this contact revision, verify the exact Pages build and live desktop/mobile output, and finalize this and the two preceding pending records together.
+- **Cleanup:** Reused own build/deploy workspace and preview server; stop it and move the workspace back to recoverable Trash after verification. No original input or public asset was removed; agent guides remain unchanged and identical.
+
 ### 2026-12-11 — Codex — Simplify homepage contact and relocate page guide
 
 - **Request:** Delete screenshot 1's sidebar invitation/email block and screenshot 2's Contact GitHub button; move screenshot 3's three-page guide into screenshot 4's blank area below the acknowledgement paragraph. Also finish the still-pending Research count-caption removal.
