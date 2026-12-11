@@ -2,6 +2,8 @@
 
 ## 2026-12-11
 
+- Removed the four Research paper/project count captions. Category names,
+  numbering, row sizes, content, and links remain unchanged.
 - Restyled Research as a centered, 960px editorial directory. Enlarged the
   four category headings, replaced multicolored filled panels with fine
   dividers and restrained accents, added numbered rows and automatic counts,

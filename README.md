@@ -7,7 +7,10 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: Research uses a centered 960px editorial directory with
+Current source: Research category count captions have been removed, retaining
+the category names, numbering, and layout. Build checks passed; publication
+verification is pending. The preceding live release is `gh-pages` commit
+`ac1ffca`. Research uses a centered 960px editorial directory with
 larger category headings, fine separators, restrained accents, and unboxed
 paper summaries. Published on December 11, 2026 (`gh-pages` commit `ac1ffca`).
 Local desktop, phone, and tablet checks passed; the live desktop and 390px
@@ -42,7 +45,7 @@ internal verification and handoff details.
 - Research organized by maturity into Working Papers, Work in Progress, and
   Selected Writing, with RA Experience alongside them in four larger,
   numbered expandable rows. Category titles are approximately 33px at a
-  1280px desktop viewport, with automatic paper/project counts, thin dividers,
+  1280px desktop viewport, with no paper/project count captions, thin dividers,
   and plain plus/minus controls. All categories start collapsed; expanded
   records use an aligned, unboxed reading list with the original contribution
   bullets and same-row paper/detail actions.

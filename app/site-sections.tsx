@@ -1036,9 +1036,6 @@ export function ResearchSection() {
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <span>{group.title}</span>
-                  <span className="research-group-count">
-                    {group.projects.length} {group.title === "Work in Progress" ? "projects" : "papers"}
-                  </span>
                 </h2>
               </summary>
               <div className="research-list">
@@ -1096,9 +1093,6 @@ export function ResearchSection() {
               <h2 className="research-group-title">
                 <span className="research-group-index" aria-hidden="true">04</span>
                 <span>RA Experience</span>
-                <span className="research-group-count">
-                  {researchAssistantExperience.length} projects
-                </span>
               </h2>
             </summary>
             <div className="research-list research-assistant-list">

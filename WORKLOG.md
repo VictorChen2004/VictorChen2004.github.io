@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Remove Research category counts
+
+- **Request:** Remove the “5 papers / 2 projects / 4 papers / 6 projects” captions shown under the four Research categories.
+- **Done:** Removed the two count-rendering templates from `app/site-sections.tsx` and their unused CSS in `app/globals.css`. Removed the index's obsolete two-row span so category numbers remain centered beside the single-line titles. Kept category names, 01–04 numbers, 960px width, fonts, row heights, dividers, toggles, and all records/links. Updated README and CHANGELOG.
+- **Results:** Exact source comparison passed after allowing only the two caption-template removals. Lint, TypeScript, and static build passed. Export assertions show zero count captions, four category numbers, and all 17 research/RA records retained. Publication is pending.
+- **Decisions & why:** Remove only the quantity captions identified in the screenshot, not the category numbering or counts elsewhere on the website.
+- **Problems & caveats:** No new issue. Existing inactive analytics, older public CV, and dependency advisories are unchanged.
+- **Next steps / handoff:** Publish source/static export and verify the exact Pages build plus live desktop/mobile layout; then finalize this record.
+- **Cleanup:** Reused own `/tmp/victor-site-academic.Ud41Ff` workspace; return it to recoverable Trash after publishing. No original input or public asset was deleted. Agent guides are unchanged and identical.
+
 ### 2026-12-11 — Codex — Focused editorial Research design
 
 - **Request:** After splitting the site into pages, make the four Research categories slightly larger and improve the unfocused, immature-looking design, taking established faculty pages as a reference. Preserve existing content.

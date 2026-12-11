@@ -570,25 +570,14 @@ summary:focus-visible {
   margin: 0;
 }
 
-.research-group-index,
-.research-group-count {
+.research-group-index {
+  align-self: center;
   color: var(--muted);
   font-family: var(--sans);
   font-size: 0.6875rem;
   font-weight: 400;
   letter-spacing: 0.09em;
   line-height: 1.5;
-}
-
-.research-group-index {
-  align-self: center;
-  grid-row: 1 / span 2;
-}
-
-.research-group-count {
-  grid-column: 2;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
 }
 
 .research-list {
