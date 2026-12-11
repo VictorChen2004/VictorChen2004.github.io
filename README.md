@@ -7,11 +7,12 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: Research now uses a centered 960px editorial directory with
+Current release: Research uses a centered 960px editorial directory with
 larger category headings, fine separators, restrained accents, and unboxed
-paper summaries. Local desktop, phone, and tablet checks passed on December 11,
-2026; publication verification is pending. The preceding live release is
-`gh-pages` commit `e4290a7`. Research, Experience, and Materials remain separate pages.
+paper summaries. Published on December 11, 2026 (`gh-pages` commit `ac1ffca`).
+Local desktop, phone, and tablet checks passed; the live desktop and 390px
+mobile layout, keyboard toggles, contribution bullets, and aligned paper
+actions were verified. Research, Experience, and Materials remain separate pages.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
