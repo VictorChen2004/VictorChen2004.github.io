@@ -2,6 +2,9 @@
 
 ## 2026-12-11
 
+- Replaced the profile's two-button row with a single “Available Public CV”
+  button. Removed Explore Research while retaining the existing public PDF,
+  new-tab behavior, and version label.
 - Replaced the bottom Contact headline, slogan, explanatory copy, and email
   button with the owner's supplied short invitation, email prompt, and bold
   clickable email address. Reduced the section's spacing while retaining its

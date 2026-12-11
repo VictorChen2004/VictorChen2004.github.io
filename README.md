@@ -7,12 +7,13 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: the bottom Contact area now contains only the owner's short
-invitation, email prompt, and bold email link, without a headline, slogan, or
-buttons. The sidebar contact block remains removed; the guide sits below the
-acknowledgement paragraph; Research quantity captions remain absent. Build and
-local desktop/small-screen checks passed; publication verification is pending.
-The preceding live release is `gh-pages` commit `6854f3b`.
+Current source: the profile has one “Available Public CV” button with the
+unchanged PDF/version, and no Explore Research button. The bottom Contact area
+uses the owner's short invitation and bold email link. The sidebar contact
+block stays removed, the guide sits below acknowledgements, and Research
+quantity captions remain absent. Build and local desktop/small-screen checks
+passed; publication verification is pending. The preceding static release is
+`gh-pages` commit `154d93a`.
 Research retains its centered 960px editorial directory and separate page.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
@@ -130,8 +131,9 @@ internal verification and handoff details.
   (Research uses a narrower 960px column).
   The introductory portrait is 300px wide on desktop and 150px on phones;
   the red opening heading is slightly larger than other section titles.
-  The profile column keeps the portrait, name, affiliation, and side-by-side
-  research/CV buttons; its former invitation and email block are omitted.
+  The profile column keeps the portrait, name, affiliation, and one
+  “Available Public CV” button with its version beneath it. Its former
+  Explore Research button, invitation, and email block are omitted.
   The compact Contact section contains the owner's short invitation and bold
   email link, without the former “future” heading, slogan, or buttons.
   Research and Experience have no introductory boilerplate paragraphs.

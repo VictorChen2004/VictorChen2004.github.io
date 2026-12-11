@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Single Available Public CV button
+
+- **Request:** Use “Available public CV” rather than the Research action in the profile.
+- **Done:** Removed the Explore Research link and changed the retained CV action to “Available Public CV” in `app/site-sections.tsx`, with the existing primary-button style. Changed `profile-actions` to a compact vertical flex layout and removed the now-inapplicable child grid-column declaration in `app/globals.css`. Kept the PDF URL, target/rel, arrow, and `Public CV · v2026-08-23` note unchanged. Header Research and the relocated three-page guide remain available. Updated README and CHANGELOG.
+- **Results:** Exact source comparison passed after allowing only the removed Research button and CV caption/style change. Lint, TypeScript, static build, and assertions for the unchanged CV URL/version and all preceding requested edits passed. Local desktop and 320px checks show one action, “Available Public CV ↗”; the 320px button width is 194.68px, with no horizontal overflow. Publication is pending.
+- **Decisions & why:** Interpret the request as one clear CV action rather than a second CV label beside a Research button. Corrected the supplied “Avaliable” spelling to “Available”; did not replace or regenerate the CV.
+- **Problems & caveats:** No new issue. The PDF is still the explicitly versioned August public edition; no content update was requested. Prior inactive analytics and dependency advisories are unchanged.
+- **Next steps / handoff:** Publish and verify the final combined source/static release; finalize this and the three preceding pending task records.
+- **Cleanup:** Reused own build/deploy workspace and preview server; stop it and return the workspace to recoverable Trash after live verification. No original input or public asset was removed. Agent guides are unchanged and identical.
+
 ### 2026-12-11 — Codex — Replace future callout with simple contact text
 
 - **Request:** Replace the bottom “Let’s talk about the future” block with Victor's supplied “If you have any questions about my work or suggestions for me, I would be delighted to hear from you. You can reach me via email at:” and bold email link; no “future” language.

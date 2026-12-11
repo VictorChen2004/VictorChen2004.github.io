@@ -923,16 +923,13 @@ export function HomeIntroduction() {
               <span>The Chinese University of Hong Kong, Shenzhen</span>
             </p>
             <div className="profile-actions">
-              <Link className="button button-primary" href="/research/">
-                Explore research
-              </Link>
               <a
-                className="button button-secondary"
+                className="button button-primary"
                 href="/cv/xucheng-chen-cv-public-v2026-08-23.pdf"
                 target="_blank"
                 rel="noreferrer"
               >
-                View CV <span aria-hidden="true">↗</span>
+                Available Public CV <span aria-hidden="true">↗</span>
               </a>
               <span className="cv-version">Public CV · v2026-08-23</span>
             </div>
