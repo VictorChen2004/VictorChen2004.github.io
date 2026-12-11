@@ -2,6 +2,10 @@
 
 ## 2026-12-11
 
+- Unified Materials with the Research directory: numbered headings, thin
+  dividers, plain plus/minus controls, and a 960px reading column. Removed
+  category counts and introductory boilerplate; retained every material,
+  preview, file link, and the synthetic coding examples' scope statement.
 - Removed the three Experience-category introductory sentences from display.
   Reused Research's numbered, thin-rule expandable-row styling, without count
   labels; simplified expanded records while preserving all content, dates,

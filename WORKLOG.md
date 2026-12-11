@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Research-style Materials directory
+
+- **Request:** “materials也改掉” — apply the Research/Experience directory treatment to Materials as well.
+- **Done:** In `app/site-sections.tsx`, reused Research's header, numbered category rows, and plus/minus controls for all four collections. Removed displayed collection counts and the general introductory paragraph/eyebrow; used h1/h2/h3 hierarchy. In `app/globals.css`, capped Materials at 960px, removed obsolete colored heading/quantity CSS, and replaced tinted enclosing cards with thin-rule, unboxed material rows. All data, detailed descriptions, images, URLs, code files, and coding-task scope restrictions are unchanged. Updated README and CHANGELOG; agent guides remain identical and unchanged.
+- **Results:** Lint, TypeScript, and static build passed in the isolated clone. Exact comparisons confirm every dataset and non-Materials section, original Research CSS, and Materials URL/image/accessibility attributes are unchanged. Export contains four categories and 13 material records plus the Code & Data collection; no count labels or general intro. Local 1280px checks show a 960px directory, 33.28px titles, transparent heading fills, and initially collapsed categories. Keyboard expansion shows a minus and all previews load; all four groups and four file links work. 1280/901/768/621/320px checks show no page or material-element overflow. Desktop and phone screenshots reviewed. Live publication checks pending.
+- **Decisions & why:** Reuse the actual shared Research classes rather than a duplicate design, preserving document previews and download/file-directory behavior. Remove general introductory boilerplate, but retain the coding examples' data/source limitations and all specific document descriptions.
+- **Problems & caveats:** Canonical-folder lint and a background folder sync were slow; canceled those owned processes, compared the exact two code files in the isolated clone, and ran lint/build there. The first build/preview had raced the initial sync and still showed old markup; the export assertion caught it. Rebuilt after source equality checks, reloaded, and repeated export/visual tests successfully. Inactive analytics, old public CV, and dependency advisories are outside scope.
+- **Next steps / handoff:** Publish source/static output, confirm the exact Pages build, and check the live site; update this record with commits and results.
+- **Cleanup:** Recovered the owned `/tmp/victor-site-academic.Ud41Ff` build/deploy directory from Trash for reuse. Stop the preview server and return it to recoverable Trash after verification. No original input or public asset is changed.
+
 ### 2026-12-11 — Codex — Research-style Experience categories
 
 - **Request:** Remove the sentences beneath the three Experience category titles and change these colored panels to match the revised Research section.

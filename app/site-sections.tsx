@@ -1291,31 +1291,20 @@ export function MaterialsSection() {
   return (
     <section className="materials-section" id="materials">
       <div className="materials-inner">
-        <header className="materials-heading">
-          <div>
-            <p className="eyebrow">Reading · Talks · Teaching · Code</p>
-            <h1>Materials</h1>
-          </div>
-          <p>
-            This section brings together paper readings, talks, course
-            reviews, and selected code examples. The collection may be
-            incomplete and will be updated over time.
-            Please do not redistribute or cite my original slides or notes
-            without permission; copyright in cited papers and other
-            third-party works remains with their original owners. Comments,
-            suggestions, and notices of possible conflicts of interest are
-            always welcome.
-          </p>
+        <header className="research-heading">
+          <h1>Materials</h1>
         </header>
 
-        <div className="material-sections">
-          {materialSections.map((section) => (
-            <details className="material-section" key={section.title}>
-              <summary className="material-section-heading">
-                <h3>{section.title}</h3>
-                <span className="material-section-count">
-                  {section.items.length} materials
-                </span>
+        <div className="material-sections research-groups">
+          {materialSections.map((section, index) => (
+            <details className="material-section research-group" key={section.title}>
+              <summary className="research-group-heading">
+                <h2 className="research-group-title">
+                  <span className="research-group-index" aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span>{section.title}</span>
+                </h2>
               </summary>
               <div className="material-features">
                 {section.items.map((material) => (
@@ -1338,7 +1327,7 @@ export function MaterialsSection() {
                     </a>
                     <div className="material-copy">
                       <p className="material-label">{material.label}</p>
-                      <h4>{material.title}</h4>
+                      <h3>{material.title}</h3>
                       <p>{material.description}</p>
                       <div className="material-links">
                         {(material.links ?? [{ label: "Open material", href: material.href }]).map((link) => (
@@ -1359,12 +1348,12 @@ export function MaterialsSection() {
               </div>
             </details>
           ))}
-          <details className="material-section">
-            <summary className="material-section-heading">
-              <h3>Code &amp; Data</h3>
-              <span className="material-section-count">
-                1 collection · {codeSamples.length} files
-              </span>
+          <details className="material-section research-group">
+            <summary className="research-group-heading">
+              <h2 className="research-group-title">
+                <span className="research-group-index" aria-hidden="true">04</span>
+                <span>Code &amp; Data</span>
+              </h2>
             </summary>
             <div className="material-features">
               <article className="material-feature code-feature">
@@ -1382,7 +1371,7 @@ export function MaterialsSection() {
                 </a>
                 <div className="material-copy code-collection-copy">
                   <p className="material-label">2026 · UC Berkeley</p>
-                  <h4>Predoc Coding Task: Selected Examples</h4>
+                  <h3>Predoc Coding Task: Selected Examples</h3>
                   <p>
                     Adapted from the data task for Prof. Ulrike Malmendier’s
                     Junior/Assistant Specialist application. I share these

@@ -7,7 +7,14 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: the three Experience categories share Research's 960px
+Current source: Materials now shares Research's 960px numbered, thin-rule
+directory, without category counts or the introductory boilerplate. All 13
+material records, previews, links, and the four-file Code & Data collection
+remain; expanded entries use unboxed reading rows. Build and source-scope
+checks passed; desktop and 320/621/768/901px preview checks passed, including
+all previews and four code links. Publication verification is pending.
+The preceding live release (`fd5f705`) is unchanged until publication.
+The three Experience categories share Research's 960px
 numbered, thin-rule directory style, without their introductory sentences or
 quantity captions. Expanded records use an unboxed reading list; all wording,
 dates, links, 7 experience records, and 18 honors remain. Published on December 11,
@@ -74,8 +81,10 @@ internal verification and handoff details.
   every Experience supporting line begins with the same color-matched bullet.
 - Four compact Materials collections: Paper Reading & Learning,
   Presentations & Talks, Course Reviews & Lecture Notes, and Code & Data.
-  Thirteen material previews and descriptions are available in expandable
-  panels; related PDF editions appear as compact links within one entry.
+  The four categories share Research's numbered, thin-rule directory and
+  plain plus/minus controls, without counts or an introductory paragraph.
+  Thirteen material previews and descriptions are available in unboxed
+  expandable reading rows; related PDF editions appear as compact links within one entry.
   Code & Data presents four files within one application-task collection.
 - An October 2026 ECO2011 microeconomics midterm-review presentation and
   completed-slide reading edition. The public teaching copies omit the
@@ -136,7 +145,7 @@ internal verification and handoff details.
   headings, statistics, cards, and material previews, while retaining readable
   wrapping on narrow screens. Desktop section titles are approximately
   32–46px, regular body text is 16px, and content is capped at 1120px
-  (Research and the Experience category directory use a narrower 960px column).
+  (Research, the Experience category directory, and Materials use a narrower 960px column).
   The introductory portrait is 300px wide on desktop and 150px on phones;
   the red opening heading is slightly larger than other section titles.
   The profile column keeps the portrait, English name with the smaller
