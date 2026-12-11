@@ -7,12 +7,12 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: the English profile name now has “陈绪成（he/him/his）” beneath it.
+Current release: the English profile name has “陈绪成（he/him/his）” beneath it.
 The bottom Contact area is a narrow two-row strip on desktop, with the invitation
 above an inline email prompt/link. The single public CV action, relocated guide,
-and removed sidebar/Research quantity captions remain. Build and local desktop/
-small-screen checks passed; publication verification is pending. The preceding
-static release is `gh-pages` commit `f1ebf6b`.
+and removed sidebar/Research quantity captions remain. Published on December 11,
+2026 (`gh-pages` commit `fdd3c82`); build, local desktop/small-screen, and live
+desktop/320px checks passed. All 17 research/RA records and public files remain.
 Research retains its centered 960px editorial directory and separate page.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
