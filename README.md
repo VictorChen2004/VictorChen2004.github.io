@@ -7,7 +7,7 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: the homepage flows from introduction to the contact strip,
+Current release: the homepage flows from introduction to the contact strip,
 then Honors & Awards, then Research interests. Honors is no longer duplicated
 on Experience. A dedicated section
 retains the existing award display and aligns with the 1120px home frame.
@@ -28,8 +28,9 @@ Lint/build, grouping/export assertions, and responsive checks passed at
 1280/901/768/621/620/320px for the annual layout. Final homepage checks at
 1280/1100/901/768/620/320px pass: one contact strip, 27 concise award rows,
 then Research interests, with no page/text overflow. Experience has zero
-award rows and keeps all seven experience records. Publication verification
-is pending.
+award rows and keeps all seven experience records. Published on December 11,
+2026 (`gh-pages` commit `cb720b1`); the exact Pages build and live desktop/320px
+checks passed. All 36 public assets retain their previous bytes.
 
 The preceding release: desktop Research, Experience, and Materials directories expand
 to 1120px at viewport widths of 1100px and above. Expanded rows retain their

@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Completed homepage honors release
+
+- **Request:** Complete the combined annual-award, concise-name, homepage-move, and contact-before-awards requests recorded in the four entries below. This entry closes their implementation-time pending checks.
+- **Done:** Published source `3d56445` and static `cb720b14ca65ba7aaae97b9f40fe1e38003cbf45`. Home order is introduction → unchanged contact strip → concise annual honors → Research interests. All 18 original award records remain in source; display has 27 annual rows, no gray suffixes, no year dividers, no repeated CUHK prefixes, and University Excellent Student Award. Experience has no awards and retains its seven records/three categories. README/CHANGELOG updated; AGENTS/CLAUDE identical.
+- **Results:** Pages reports the exact static commit built. Live desktop verifies one contact/honors/interests section, correct order, years 2026/2025/2024/2023 with 8/12/4/3 rows, full supplied conference name once, clean labels, zero suffix spans/dividers, and no overflow. Live 320px confirms 27 rows and zero page/text overflow. Live Experience confirms zero awards, seven experience records, three groups, and 32px header/Coursework spacing. All 36 public assets are byte-identical; lint, TypeScript, build, export and six-width local checks passed.
+- **Decisions & why:** Latest feedback supersedes earlier institution-prefix wording and placement within the introduction. Original title/detail/year fields preserve provenance; annual expansion stops at the verified 2026 record year, not the visitor's clock.
+- **Problems & caveats:** The desktop update interrupted the intermediate `c132a12` publication; recovered it, then superseded it with this final release. Browser startup timed out and cleared tabs; checking its empty tab list and opening a new hidden tab recovered testing. All final live checks succeeded. Annual recurrence follows Victor's requested range interpretation, not new certificate-by-certificate verification.
+- **Next steps / handoff:** These four requests are complete; use `cb720b1` as their verified baseline. Victor's new coursework/toolkit/interest integration request begins next. Do not infer a blanket 4.0 GPA statement without confirmation.
+- **Cleanup:** No originals/public assets were deleted. Retained `/tmp/victor-site-academic.Ud41Ff` and its owned preview server for the immediate new coursework task; stop the server and return the folder to recoverable Trash when that task is verified. No scratch file is in the source repository.
+
 ### 2026-12-11 — Codex — Homepage contact before honors and interests
 
 - **Request:** Show the supplied brown contact strip first, then awards, then Research interests, below the personal introduction.
