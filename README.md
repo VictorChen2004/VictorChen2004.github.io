@@ -7,7 +7,18 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: desktop Research, Experience, and Materials directories expand
+Current source: Honors & Awards now expands all three multi-year/ongoing
+entries into each year from 2023 through the verified 2026 record year.
+The 18 distinct source records appear as 27 annual rows: 2026 (8), 2025 (12),
+2024 (4), and 2023 (3). Each row integrates its context in one dark, bold serif
+text block; no separate gray suffix remains. Repetitive annual/multi-year
+phrases are omitted from display, not removed from the source data.
+Years flow continuously without horizontal rules or extra group spacing;
+the year labels and uniform award-row spacing supply the hierarchy.
+Lint/build, grouping/export assertions, and responsive checks passed at
+1280/901/768/621/620/320px. Publication verification is pending.
+
+The preceding release: desktop Research, Experience, and Materials directories expand
 to 1120px at viewport widths of 1100px and above. Expanded rows retain their
 left alignment with a smaller right inset; paper titles use 24px type and can
 use the full row, while paragraph lengths stay constrained for reading.
@@ -26,9 +37,8 @@ links, and synthetic-data restrictions remain unchanged.
 The three Experience categories share Research's
 numbered, thin-rule directory style, without their introductory sentences or
 quantity captions. Expanded records use an unboxed reading list; all wording,
-dates, links, 7 experience records, and 18 honors remain unchanged from the
-previously verified `fd5f705` release. Header statistics and year-grouped honors
-retain their previous arrangement.
+dates, links, and 7 experience records remain unchanged. Header statistics
+retain their previous arrangement; awards use the annual display described above.
 The Chinese profile name/pronouns, one public CV action, relocated guide,
 two-row contact strip, and removed Research quantity captions remain unchanged.
 Research retains its centered editorial directory and separate page.
@@ -72,7 +82,10 @@ internal verification and handoff details.
   skills record. The four unchanged statistics sit to the right of Experience
   above the header divider on desktop; narrow screens stack them within that
   same header. Honors remain visible as one unbulleted entry per row, grouped
-  under 2026, 2025, 2024, and their original multi-year date labels; the former
+  under 2026, 2025, 2024, and 2023. Ongoing/multi-year awards appear in each
+  applicable year through the verified 2026 record year. Each row combines
+  the award and its context in one uniform dark text block; there is no gray
+  suffix. Year groups have no separating rules or extra gaps. The former
   Recognition description is omitted. The three experience areas open from
   numbered rows sharing Research's larger serif headings, fine dividers,
   plain plus/minus controls, and shared reading column; their introductory sentences

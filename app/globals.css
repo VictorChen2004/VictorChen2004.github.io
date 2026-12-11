@@ -1114,15 +1114,9 @@ summary:focus-visible {
 }
 
 .honor-year-group {
-  border-top: 1px solid var(--line);
   display: grid;
-  gap: 1.5rem;
+  gap: 0 1.5rem;
   grid-template-columns: 115px minmax(0, 1fr);
-  padding: 1.15rem 0;
-}
-
-.honor-year-group:last-child {
-  padding-bottom: 0;
 }
 
 .honor-year-group > h3 {
@@ -1132,6 +1126,7 @@ summary:focus-visible {
   font-weight: 700;
   line-height: 1.5;
   margin: 0;
+  padding: 0.65rem 0;
 }
 
 .honor-year-list {
@@ -1145,25 +1140,12 @@ summary:focus-visible {
   padding: 0.65rem 0;
 }
 
-.honor-row:first-child {
-  padding-top: 0;
-}
-
-.honor-row:last-child {
-  padding-bottom: 0;
-}
-
 .honor-row h4 {
-  display: inline;
+  color: var(--ink);
   font-family: var(--serif);
   font-size: 1.05rem;
   font-weight: 700;
   margin: 0;
-}
-
-.honor-row span {
-  color: var(--muted);
-  font-size: 0.875rem;
 }
 
 .coursework-section {
@@ -1958,7 +1940,7 @@ footer .footer-links {
   }
 
   .honor-year-group {
-    gap: 0.65rem;
+    gap: 0;
   }
 
   .course-buttons a {

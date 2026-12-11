@@ -785,11 +785,24 @@ const honors = [
   },
 ];
 
-const honorsByYear = [...new Set(honors.map((honor) => honor.year))]
-  .sort((a, b) => Number(b.slice(0, 4)) - Number(a.slice(0, 4)))
+// Bound ongoing entries to the verified record year, not the visitor's date.
+const honorsRecordYear = 2026;
+const yearlyHonors = honors.flatMap((honor) => {
+  const [start, end = start] = honor.year.split("–");
+  const firstYear = Number(start);
+  const lastYear = end === "present" ? honorsRecordYear : Number(end);
+
+  return Array.from({ length: lastYear - firstYear + 1 }, (_, index) => ({
+    ...honor,
+    year: String(firstYear + index),
+  }));
+});
+
+const honorsByYear = [...new Set(yearlyHonors.map((honor) => honor.year))]
+  .sort((a, b) => Number(b) - Number(a))
   .map((year) => ({
     year,
-    items: honors.filter((honor) => honor.year === year),
+    items: yearlyHonors.filter((honor) => honor.year === year),
   }));
 
 const courseworkGroups = [
@@ -1174,8 +1187,12 @@ export function ExperienceSection() {
                 <ul className="honor-year-list">
                   {group.items.map((honor) => (
                     <li className="honor-row" key={honor.title}>
-                      <h4>{honor.title}</h4>
-                      <span> — {honor.detail}</span>
+                      <h4>
+                        {honor.title} ({honor.detail.replace(
+                          / · (Awarded every academic year|Multi-year scholarship support)$/,
+                          "",
+                        )})
+                      </h4>
                     </li>
                   ))}
                 </ul>

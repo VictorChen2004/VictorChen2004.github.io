@@ -2,6 +2,11 @@
 
 ## 2026-12-11
 
+- Expanded ongoing and multi-year honors into individual years through the
+  verified 2026 record year. Combined each award and its context into one
+  dark text block, without gray suffixes or repeated multi-year boilerplate.
+  Preserved all 18 original records and displayed 27 year-specific entries.
+  Removed year-group dividers and extra gaps, keeping continuous row spacing.
 - Widened desktop Research, Experience, and Materials directories to 1120px
   at viewport widths of 1100px and above. Reduced the expanded rows' right
   inset and set paper titles to 24px with full-row width, keeping paragraph
