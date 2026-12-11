@@ -7,11 +7,12 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: Experience statistics sit beside the page title and above its
+Current release: Experience statistics sit beside the page title and above its
 divider; all 18 honors are listed individually in descending year groups, with
 original multi-year labels preserved and the Recognition description removed.
-Build and local desktop/320px/768px/901px checks passed; publication verification
-is pending. The preceding live release is `gh-pages` commit `fdd3c82`.
+Published on December 11, 2026 (`gh-pages` commit `ba83b9c`). Build and local
+desktop/320px/768px/901px checks passed; live desktop/320px checks confirmed
+the header placement, all date groups, all honors, and no horizontal overflow.
 The Chinese profile name/pronouns, one public CV action, relocated guide,
 two-row contact strip, and removed Research quantity captions remain unchanged.
 Research retains its centered 960px editorial directory and separate page.
