@@ -2,6 +2,11 @@
 
 ## 2026-12-11
 
+- Integrated Research interests, all four coursework groups, research tools,
+  languages, and personal interests into one light homepage academic profile.
+  Preserved all 22 courses and their existing marks/ranks, with one course per
+  list item; removed the two separate dark panels from Experience.
+  Course-specific exam results and ranks remain attached to their courses.
 - Ordered the homepage as introduction, contact strip, Honors & Awards,
   then Research interests, with each block rendered once.
 - Rewrote every award label as one concise name: full supplied conference

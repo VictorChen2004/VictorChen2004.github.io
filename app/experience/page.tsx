@@ -4,11 +4,11 @@ import { SiteFooter, SiteHeader } from "../site-chrome";
 
 export const metadata: Metadata = {
   title: "Experience",
-  description: "Teaching, academic leadership, student service, coursework, and skills of Victor Xucheng Chen.",
+  description: "Teaching, academic leadership, and student service of Victor Xucheng Chen.",
   alternates: { canonical: "/experience/" },
   openGraph: {
     title: "Experience | Victor Xucheng Chen",
-    description: "Teaching, academic leadership, student service, coursework, and skills of Victor Xucheng Chen.",
+    description: "Teaching, academic leadership, and student service of Victor Xucheng Chen.",
     url: "/experience/",
   },
 };

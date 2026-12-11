@@ -1038,10 +1038,12 @@ export function HomeIntroduction() {
   );
 }
 
-export function ResearchInterestsSection() {
+export function AcademicProfileSection() {
   return (
-    <section className="research-interests" aria-labelledby="research-interests-title">
-      <div className="research-interests-inner">
+    <section className="academic-profile" id="academic-profile" aria-label="Research interests and academic preparation">
+      <div className="academic-profile-inner">
+      <section className="research-interests" aria-labelledby="research-interests-title">
+        <div className="research-interests-inner">
         <h2 id="research-interests-title">Research interests</h2>
         <ul>
           <li>Applied Microeconomics</li>
@@ -1052,6 +1054,52 @@ export function ResearchInterestsSection() {
           <li>Educational Economics</li>
           <li>Financial Economics</li>
         </ul>
+        </div>
+      </section>
+
+      <section className="coursework-section" aria-labelledby="coursework-title">
+        <header className="coursework-heading">
+          <p className="eyebrow">Academic preparation</p>
+          <h2 id="coursework-title">Selected Coursework</h2>
+        </header>
+        <div className="coursework-grid">
+          {courseworkGroups.map((group) => (
+            <article className="coursework-card" key={group.title}>
+              <h3>{group.title}</h3>
+              <ul>
+                {group.courses.map((course) => (
+                  <li key={course}>{course}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <aside className="skills-band" aria-label="Research skills, languages, and interests">
+        <div>
+          <h3>Research toolkit</h3>
+          <p>
+            Microsoft Office · Stata · Python (NumPy, Pandas, Matplotlib) ·
+            R · LaTeX · EViews · MATLAB · Jupyter · Web Scraping ·
+            Machine Learning · NLP · Speech Recognition
+          </p>
+        </div>
+        <div>
+          <h3>Languages</h3>
+          <p>
+            Mandarin Chinese · English (full professional proficiency) ·
+            French (working language for the Congo project)
+          </p>
+        </div>
+        <div>
+          <h3>Other interests</h3>
+          <p>
+            Writing (city-level first prize) · English &amp; Mandarin Debate ·
+            Badminton · Feminist &amp; Existentialist Philosophy
+          </p>
+        </div>
+      </aside>
       </div>
     </section>
   );
@@ -1223,28 +1271,6 @@ export function ExperienceSection() {
           </div>
         </header>
 
-        <section
-          className="coursework-section"
-          aria-labelledby="coursework-title"
-        >
-          <header className="coursework-heading">
-            <p className="eyebrow">Academic preparation</p>
-            <h3 id="coursework-title">Selected Coursework</h3>
-          </header>
-          <div className="coursework-grid">
-            {courseworkGroups.map((group) => (
-              <article className="coursework-card" key={group.title}>
-                <h4>{group.title}</h4>
-                <ul>
-                  {group.courses.map((course) => (
-                    <li key={course}>{course}</li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </section>
-
         <div className="experience-groups research-groups">
           {experienceGroups.map((group, index) => (
             <details className="experience-group research-group" key={group.title}>
@@ -1299,28 +1325,6 @@ export function ExperienceSection() {
           ))}
         </div>
 
-        <aside
-          className="skills-band"
-          aria-label="Research skills, languages, and interests"
-        >
-          <div>
-            <p>Research toolkit</p>
-            <span>
-              Microsoft Office · Stata · Python (NumPy, Pandas, Matplotlib) ·
-              R · LaTeX · EViews · MATLAB · Jupyter · Web Scraping ·
-              Machine Learning · NLP · Speech Recognition
-            </span>
-          </div>
-          <div>
-            <p>Languages & interests</p>
-            <span>
-              Mandarin Chinese · English (full professional proficiency) ·
-              French (working language for the Congo project) · Writing
-              (city-level first prize) · English &amp; Mandarin Debate ·
-              Badminton · Feminist &amp; Existentialist Philosophy
-            </span>
-          </div>
-        </aside>
       </div>
     </section>
   );

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import {
+  AcademicProfileSection,
   ContactSection,
   HomeIntroduction,
   HonorsSection,
-  ResearchInterestsSection,
   structuredData,
 } from "./site-sections";
 import { SiteFooter, SiteHeader } from "./site-chrome";
@@ -32,7 +32,7 @@ export default function Home() {
         <div className="home-honors">
           <HonorsSection />
         </div>
-        <ResearchInterestsSection />
+        <AcademicProfileSection />
       </main>
       <SiteFooter />
     </>

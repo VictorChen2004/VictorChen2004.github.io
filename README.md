@@ -7,7 +7,16 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: the homepage flows from introduction to the contact strip,
+Current source: the homepage combines Research interests, all 22 courses in
+their original four groups, Research toolkit, Languages, and Other interests
+in one light, 1120px academic-profile section after the awards. The old
+Coursework and skills bands are removed from Experience; all course-specific
+marks/ranks and all toolkit/language/interest content remain. Lint/build,
+content-equality, export and 1280/1100/901/768/620/320px checks pass; final
+publication verification is pending. Course-specific exam results and ranks
+remain attached to their courses; they do not assert a GPA for every course.
+
+The preceding verified release: the homepage flows from introduction to the contact strip,
 then Honors & Awards, then Research interests. Honors is no longer duplicated
 on Experience. A dedicated section
 retains the existing award display and aligns with the 1120px home frame.
@@ -91,8 +100,7 @@ internal verification and handoff details.
   records use an aligned, unboxed reading list with the original contribution
   bullets and same-row paper/detail actions.
 - A CV-backed Experience portfolio covering teaching, academic leadership,
-  student media, debate, mentoring, campus leadership, selected coursework, and a compact
-  skills record. The four unchanged statistics sit to the right of Experience
+  student media, debate, mentoring, and campus leadership. The four unchanged statistics sit to the right of Experience
   above the header divider on desktop; narrow screens stack them within that
   same header. Homepage Honors & Awards, immediately above Research interests,
   includes all listed honors and two current paper acceptances as one
@@ -105,12 +113,14 @@ internal verification and handoff details.
   numbered rows sharing Research's larger serif headings, fine dividers,
   plain plus/minus controls, and shared reading column; their introductory sentences
   and count labels are not displayed.
-  coursework follows Honors & Awards in a static four-part academic-preparation
+  The homepage academic-profile section follows Honors & Awards and combines
+  Research interests with a static four-part academic-preparation
   module transcribed from the latest CV, with one course per line and the CV's
   original four-group logic: Economics; Programming & Research Methods; Other
   Economics; and Mathematics & Statistics. Gender Study, Study of Logics, and
   Intro to Sociology are grouped under Other Economics. The research
-  toolkit and languages share a separate skills band,
+  toolkit, languages, and personal interests form three concise footer columns
+  within that same light section, rather than separate dark panels,
   and each experience record's contributions use an unboxed, light-rule list.
   Experience and honor headings are written to remain informative on their own,
   while institutions and programme context stay in the supporting small text;

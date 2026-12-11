@@ -371,17 +371,23 @@ summary:focus-visible {
   text-transform: uppercase;
 }
 
-.research-interests {
+.academic-profile {
   background: var(--paper);
-  border-bottom: 1px solid var(--line);
   border-top: 1px solid var(--line);
-  padding: 0 5vw;
+  padding: 2.5rem 5vw 3rem;
+}
+
+.academic-profile-inner {
+  margin: 0 auto;
+  max-width: 1120px;
+}
+
+.research-interests {
+  border-bottom: 1px solid var(--line);
 }
 
 .research-interests-inner {
-  margin: 0 auto;
-  max-width: 1120px;
-  padding: 1.75rem 0;
+  padding: 0 0 1.75rem;
 }
 
 .research-interests h2 {
@@ -1157,30 +1163,27 @@ summary:focus-visible {
   margin: 0;
 }
 
-.experience-heading + .coursework-section {
-  margin-top: 2rem;
+.coursework-section {
+  color: var(--ink);
+  margin: 2rem 0 0;
 }
 
-.coursework-section {
-  background: var(--brown-deep);
-  color: var(--white);
-  display: grid;
-  gap: 2rem;
-  grid-template-columns: minmax(190px, 0.5fr) minmax(0, 1.5fr);
-  margin: 0 0 2rem;
-  padding: 1.5rem;
+.coursework-heading {
+  padding-bottom: 1.25rem;
 }
 
 .coursework-heading .eyebrow {
-  color: #e1c5b5;
+  color: var(--brown);
+  margin-bottom: 0.65rem;
 }
 
-.coursework-heading h3 {
+.coursework-heading h2 {
+  color: var(--brown-deep);
   font-family: var(--serif);
   font-size: clamp(1.6rem, 2.3vw, 2rem);
   font-weight: 400;
-  letter-spacing: -0.04em;
-  line-height: 1.15;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
   margin: 0;
 }
 
@@ -1191,17 +1194,18 @@ summary:focus-visible {
 }
 
 .coursework-card {
-  border-top: 1px solid color-mix(in srgb, var(--white) 38%, transparent);
+  border-top: 1px solid var(--line);
   padding: 1.25rem 0 1.6rem;
 }
 
-.coursework-card h4 {
-  color: #e1c5b5;
+.coursework-card h3 {
+  color: var(--brown);
+  font-family: var(--sans);
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.11em;
   line-height: 1.45;
-  margin: 0 0 0.6rem;
+  margin: 0 0 0.8rem;
   text-transform: uppercase;
 }
 
@@ -1222,7 +1226,7 @@ summary:focus-visible {
 }
 
 .coursework-card li::before {
-  color: #e1c5b5;
+  color: var(--brown);
   content: "•";
   left: 0;
   position: absolute;
@@ -1230,17 +1234,17 @@ summary:focus-visible {
 }
 
 .skills-band {
-  background: var(--brown-deep);
-  color: var(--white);
+  border-top: 1px solid var(--line);
+  color: var(--ink);
   display: grid;
   gap: 1.5rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin-top: 1.5rem;
-  padding: 1.5rem;
+  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  padding: 1.5rem 0 0;
 }
 
-.skills-band p {
-  color: #e1c5b5;
+.skills-band h3 {
+  color: var(--brown);
+  font-family: var(--sans);
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -1248,10 +1252,11 @@ summary:focus-visible {
   text-transform: uppercase;
 }
 
-.skills-band span {
+.skills-band p {
   font-family: var(--serif);
   font-size: 1rem;
   line-height: 1.6;
+  margin: 0;
 }
 
 .materials-section {
@@ -1754,8 +1759,11 @@ footer .footer-links {
     max-width: 520px;
   }
 
-  .experience-heading,
-  .coursework-section {
+  .experience-heading {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-band {
     grid-template-columns: 1fr;
   }
 
@@ -1962,7 +1970,8 @@ footer .footer-links {
 
   .experience-section,
   .materials-section,
-  .home-honors {
+  .home-honors,
+  .academic-profile {
     padding-left: 1rem;
     padding-right: 1rem;
   }
