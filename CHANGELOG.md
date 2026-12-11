@@ -2,6 +2,10 @@
 
 ## 2026-12-11
 
+- Added “陈绪成（he/him/his）” directly below the English profile name.
+- Compressed the bottom Contact area into a two-row desktop strip, keeping the
+  invitation on one line and the email prompt/link together on the next.
+  Smaller screens wrap naturally without changing the wording.
 - Replaced the profile's two-button row with a single “Available Public CV”
   button. Removed Explore Research while retaining the existing public PDF,
   new-tab behavior, and version label.

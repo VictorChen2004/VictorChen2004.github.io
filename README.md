@@ -7,13 +7,12 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: the profile has one “Available Public CV” button with the
-unchanged PDF/version, and no Explore Research button. The bottom Contact area
-uses the owner's short invitation and bold email link. The sidebar contact
-block stays removed, the guide sits below acknowledgements, and Research
-quantity captions remain absent. Build and local desktop/small-screen checks
-passed; publication verification is pending. The preceding static release is
-`gh-pages` commit `154d93a`.
+Current source: the English profile name now has “陈绪成（he/him/his）” beneath it.
+The bottom Contact area is a narrow two-row strip on desktop, with the invitation
+above an inline email prompt/link. The single public CV action, relocated guide,
+and removed sidebar/Research quantity captions remain. Build and local desktop/
+small-screen checks passed; publication verification is pending. The preceding
+static release is `gh-pages` commit `f1ebf6b`.
 Research retains its centered 960px editorial directory and separate page.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
@@ -131,11 +130,13 @@ internal verification and handoff details.
   (Research uses a narrower 960px column).
   The introductory portrait is 300px wide on desktop and 150px on phones;
   the red opening heading is slightly larger than other section titles.
-  The profile column keeps the portrait, name, affiliation, and one
+  The profile column keeps the portrait, English name with the smaller
+  “陈绪成（he/him/his）” line, affiliation, and one
   “Available Public CV” button with its version beneath it. Its former
   Explore Research button, invitation, and email block are omitted.
-  The compact Contact section contains the owner's short invitation and bold
-  email link, without the former “future” heading, slogan, or buttons.
+  The compact Contact strip uses two rows on desktop: the owner's short
+  invitation, then the email prompt and bold link on one row. Narrow screens
+  wrap naturally. The former “future” heading, slogan, and buttons are omitted.
   Research and Experience have no introductory boilerplate paragraphs.
 - Explicit color-matched point markers before every sentence in the expanded
   Research and RA detail lists. Experience and Coursework retain their own

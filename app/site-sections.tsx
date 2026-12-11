@@ -915,6 +915,9 @@ export function HomeIntroduction() {
               priority
             />
             <p className="profile-name">Victor Xucheng Chen</p>
+            <p className="profile-name-detail">
+              <span lang="zh-Hans">陈绪成</span>（he/him/his）
+            </p>
           </div>
           <div className="profile-summary">
             <p className="profile-label">Economics Science</p>
@@ -1410,10 +1413,12 @@ export function ContactSection() {
         If you have any questions about my work or suggestions for me,
         I would be delighted to hear from you.
       </p>
-      <p className="contact-email-label">You can reach me via email at:</p>
-      <a className="contact-email" href="mailto:xuchengchen@link.cuhk.edu.cn">
-        xuchengchen@link.cuhk.edu.cn
-      </a>
+      <p className="contact-email-line">
+        <span>You can reach me via email at:</span>
+        <a className="contact-email" href="mailto:xuchengchen@link.cuhk.edu.cn">
+          xuchengchen@link.cuhk.edu.cn
+        </a>
+      </p>
     </section>
   );
 }

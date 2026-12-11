@@ -1,5 +1,25 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Chinese profile name and pronouns
+
+- **Request:** Add Chinese “陈绪成 (He/his/him)” or similar directly below the English profile name.
+- **Done:** Added `profile-name-detail` below Victor Xucheng Chen in `app/site-sections.tsx`, displaying `陈绪成（he/him/his）` with a Chinese-language span; styled it at 14px in muted text in `app/globals.css`. Kept the English name, photo, affiliation, and one public CV action unchanged. Updated README and CHANGELOG.
+- **Results:** Exact source comparison allows only this new name/pronoun line and the separately requested Contact-row wrapper. Lint, TypeScript, and build passed. Local DOM/visual checks confirm the line sits below the English name; at 320px it occupies one 21px line and causes no horizontal overflow. Publication is pending.
+- **Decisions & why:** Use the conventional `he/him/his` order and a quieter secondary line, as announced to Victor, rather than enlarging or replacing the English name.
+- **Problems & caveats:** No new issue. The contact-strip change in the next entry was implemented alongside this line; all other source text/links match the preceding commit.
+- **Next steps / handoff:** Publish, verify live desktop/mobile placement, then finalize this and all preceding pending task entries.
+- **Cleanup:** Reused own build/deploy workspace and preview server; stop it and return the workspace to recoverable Trash after final verification. No original input or public asset was removed. Agent guides are unchanged and identical.
+
+### 2026-12-11 — Codex — Two-row bottom contact strip
+
+- **Request:** Make the bottom contact text one or two rows and place it at the bottom, instead of the tall callout.
+- **Done:** Kept the Contact section below Research interests and above the footer, reduced padding to 20px top/bottom, expanded the invitation measure to 1120px at 16px type, and put the unchanged email prompt and bold email link in one wrapping flex row in `app/site-sections.tsx` and `app/globals.css`. Kept all wording, the brown background, mailto, and header contact unchanged. Updated README and CHANGELOG.
+- **Results:** Lint, TypeScript, and build passed; exact source comparison permits only the Contact email-row wrapper and the separately requested name line. At 1280px, the invitation is one line, the email row is 23.59px high, and the complete strip is 95.59px high; the desktop screenshot confirms two compact rows. At 320px the strip wraps naturally, the email is 213.59px wide, and the page has no horizontal overflow. Publication is pending.
+- **Decisions & why:** Use two readable desktop rows rather than force all contact content into one overflowing line; retain natural mobile wrapping and the supplied wording. This supersedes the taller Contact spacing in the earlier “Replace future callout” entry without changing its text.
+- **Problems & caveats:** The read-only browser evaluator did not expose a global parseFloat helper; measured line height with numeric coercion instead. No site issue found.
+- **Next steps / handoff:** Publish and verify the final combined release live; all earlier requested content removals, guide position, and single-CV action must remain intact.
+- **Cleanup:** Reused own build/deploy workspace and preview server; stop it and return the workspace to recoverable Trash after final verification. No original material or public asset was deleted.
+
 ### 2026-12-11 — Codex — Single Available Public CV button
 
 - **Request:** Use “Available public CV” rather than the Research action in the profile.
