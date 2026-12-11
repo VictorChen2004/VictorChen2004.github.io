@@ -7,13 +7,15 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: the homepage combines Research interests, all 22 courses in
+Current release: the homepage combines Research interests, all 22 courses in
 their original four groups, Research toolkit, Languages, and Other interests
 in one light, 1120px academic-profile section after the awards. The old
 Coursework and skills bands are removed from Experience; all course-specific
 marks/ranks and all toolkit/language/interest content remain. Lint/build,
-content-equality, export and 1280/1100/901/768/620/320px checks pass; final
-publication verification is pending. The coursework lead-in states
+content-equality, export and 1280/1100/901/768/620/320px checks pass. Published
+on December 11, 2026 (`gh-pages` commit `8ec7b97`); the exact Pages build and
+live desktop/320px checks passed. All 36 public assets are unchanged.
+The coursework lead-in states
 “I earned a 4.0/4.0 in every course listed below.” Course-specific exam results
 and ranks remain attached to their courses; the statement is scoped to the
 listed courses, not the overall cumulative GPA.
