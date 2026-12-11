@@ -7,6 +7,12 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
+Current release: the compact academic layout and simplified paper controls
+were published on December 11, 2026 (`gh-pages` commit `186260d`). Desktop and
+390px mobile layouts were verified. Visitor analytics remains inactive.
+See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
+internal verification and handoff details.
+
 ## Included in the website
 
 - A responsive portrait-led About introduction, followed by Research,
@@ -27,7 +33,7 @@ Google Search signals.
   student media, debate, mentoring, campus leadership, all listed honors and
   awards, two current paper acceptances, selected coursework, and a compact
   skills record. Honors remain
-  visible while the three experience areas open from large color-coded panels;
+  visible while the three experience areas open from compact color-coded panels;
   coursework follows Honors & Awards in a static four-part academic-preparation
   module transcribed from the latest CV, with one course per line and the CV's
   original four-group logic: Economics; Programming & Research Methods; Other
