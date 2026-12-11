@@ -7,23 +7,22 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: desktop Research, Experience, and Materials directories expand
+Current release: desktop Research, Experience, and Materials directories expand
 to 1120px at viewport widths of 1100px and above. Expanded rows retain their
 left alignment with a smaller right inset; paper titles use 24px type and can
 use the full row, while paragraph lengths stay constrained for reading.
 Narrower screens retain the preceding layout and natural title wrapping.
 Lint/build and responsive checks passed. The requested “Who Moves Up?” title
 fits on one line at 1100/1280/1440px; at 1280px all five Working Paper titles
-fit on one line and highlights remain capped at 832px. Publication is pending.
+fit on one line and highlights remain capped at 832px. Published on December
+11, 2026 (`gh-pages` commit `a53793f`); the exact Pages build and live desktop/
+320px checks passed. All 36 public assets retain their previous bytes.
 
-The preceding live release (`1d60665`): Materials shares Research's numbered, thin-rule
+Materials shares Research's numbered, thin-rule
 directory, without category counts or the introductory boilerplate. All 13
 material records, previews, links, and the four-file Code & Data collection
-remain; expanded entries use unboxed reading rows. Build and source-scope
-checks passed; desktop and 320/621/768/901px preview checks passed, including
-all previews and four code links. Published on December 11, 2026 (`gh-pages`
-commit `1d60665`); the exact Pages build and live desktop/320px checks passed.
-All 36 public assets retain their previous bytes.
+remain; expanded entries use unboxed reading rows. Its previews, four code
+links, and synthetic-data restrictions remain unchanged.
 The three Experience categories share Research's
 numbered, thin-rule directory style, without their introductory sentences or
 quantity captions. Expanded records use an unboxed reading list; all wording,
