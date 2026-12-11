@@ -7,10 +7,10 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: Research, Experience, and Materials have independent pages,
-with a linked guide at the end of the homepage. Local desktop and 390px mobile
-checks passed on December 11, 2026; publication verification is pending.
-The preceding live release is `gh-pages` commit `f06688b`.
+Current release: Research, Experience, and Materials have independent pages,
+with a linked guide at the end of the homepage. Published on December 11, 2026
+(`gh-pages` commit `e4290a7`); desktop, 390px mobile, direct page loading, legacy
+bookmarks, and homepage return links were verified.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
