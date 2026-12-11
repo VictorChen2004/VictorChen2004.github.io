@@ -7,15 +7,12 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: Research category count captions have been removed, retaining
-the category names, numbering, and layout. Build checks passed; publication
-verification is pending. The preceding live release is `gh-pages` commit
-`ac1ffca`. Research uses a centered 960px editorial directory with
-larger category headings, fine separators, restrained accents, and unboxed
-paper summaries. Published on December 11, 2026 (`gh-pages` commit `ac1ffca`).
-Local desktop, phone, and tablet checks passed; the live desktop and 390px
-mobile layout, keyboard toggles, contribution bullets, and aligned paper
-actions were verified. Research, Experience, and Materials remain separate pages.
+Current source: the homepage sidebar invitation/email and Contact GitHub button
+have been removed; the three-page guide now appears beneath the acknowledgement
+paragraph. Research quantity captions are also removed. Build and local desktop/
+390px mobile checks passed; publication verification is pending. The preceding
+live release is `gh-pages` commit `ac1ffca`. Research retains its centered 960px
+editorial directory; Research, Experience, and Materials remain separate pages.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
@@ -23,7 +20,8 @@ internal verification and handoff details.
 ## Included in the website
 
 - A responsive portrait-led homepage with personal introduction, research
-  interests, CV, Contact, and a final linked guide to three separate pages:
+  interests, CV, Contact, and a linked guide below the acknowledgement paragraph
+  to three separate pages:
   [Research](https://victorchen2004.github.io/research/),
   [Experience](https://victorchen2004.github.io/experience/), and
   [Materials](https://victorchen2004.github.io/materials/). About moves directly from
@@ -131,8 +129,9 @@ internal verification and handoff details.
   (Research uses a narrower 960px column).
   The introductory portrait is 300px wide on desktop and 150px on phones;
   the red opening heading is slightly larger than other section titles.
-  Profile affiliation, invitation, email, and actions form separate aligned
-  blocks, with the email on one line and both buttons side by side.
+  The profile column keeps the portrait, name, affiliation, and side-by-side
+  research/CV buttons; its former invitation and email block are omitted.
+  The Contact section retains its email button without the GitHub button.
   Research and Experience have no introductory boilerplate paragraphs.
 - Explicit color-matched point markers before every sentence in the expanded
   Research and RA detail lists. Experience and Coursework retain their own
@@ -185,10 +184,11 @@ the public address `https://victorchen2004.github.io`.
 
 ## Updating information
 
-- Homepage and final directory: `app/page.tsx`
+- Homepage shell: `app/page.tsx`
 - Research, Experience, and Materials pages: `app/research/page.tsx`,
   `app/experience/page.tsx`, and `app/materials/page.tsx`
-- Main text, datasets, and reusable content sections: `app/site-sections.tsx`
+- Main text, datasets, reusable content sections, and inline homepage guide:
+  `app/site-sections.tsx`
 - Shared navigation/footer: `app/site-chrome.tsx`; old hash bookmarks:
   `app/legacy-section-redirect.tsx`
 - Colors and layout: `app/globals.css`

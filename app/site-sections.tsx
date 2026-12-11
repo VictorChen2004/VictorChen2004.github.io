@@ -922,16 +922,6 @@ export function HomeIntroduction() {
               <span>School of Management and Economics</span>
               <span>The Chinese University of Hong Kong, Shenzhen</span>
             </p>
-            <p className="profile-invitation">
-              If you have any questions about my work or suggestions for me,
-              I would be delighted to hear from you.
-            </p>
-            <div className="profile-contact">
-              <p>You can reach me via email at:</p>
-              <a className="profile-email" href="mailto:xuchengchen@link.cuhk.edu.cn">
-                xuchengchen@link.cuhk.edu.cn
-              </a>
-            </div>
             <div className="profile-actions">
               <Link className="button button-primary" href="/research/">
                 Explore research
@@ -994,6 +984,14 @@ export function HomeIntroduction() {
               without them.
             </p>
           </div>
+          <nav className="page-directory" aria-label="Explore the website">
+            <p>
+              Please click <Link href="/research/">Research</Link> for papers and RA
+              projects, <Link href="/experience/">Experience</Link> for teaching,
+              leadership, and service, or <Link href="/materials/">Materials</Link>{" "}
+              for presentations, course notes, and code.
+            </p>
+          </nav>
         </div>
       </div>
     </section>
@@ -1423,14 +1421,6 @@ export function ContactSection() {
           href="mailto:xuchengchen@link.cuhk.edu.cn"
         >
           Send me an email
-        </a>
-        <a
-          className="button button-light"
-          href="https://github.com/VictorChen2004"
-          target="_blank"
-          rel="me noreferrer"
-        >
-          GitHub profile ↗
         </a>
       </div>
     </section>

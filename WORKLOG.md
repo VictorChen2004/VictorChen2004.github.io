@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Simplify homepage contact and relocate page guide
+
+- **Request:** Delete screenshot 1's sidebar invitation/email block and screenshot 2's Contact GitHub button; move screenshot 3's three-page guide into screenshot 4's blank area below the acknowledgement paragraph. Also finish the still-pending Research count-caption removal.
+- **Done:** Removed the specified sidebar blocks and Contact GitHub button from `app/site-sections.tsx`; moved the unchanged page-directory JSX from `app/page.tsx` into `HomeIntroduction`, after the acknowledgement paragraph. Adjusted directory spacing for the right-hand column and removed obsolete sidebar-contact desktop/mobile CSS from `app/globals.css`. Preserved Header Contact, bottom email button, portrait, affiliation, CV/research buttons, all About paragraphs, and research/material content. Updated README and CHANGELOG.
+- **Results:** Lint, TypeScript, and static build passed. Exact comparisons show all datasets, Research/Experience/Materials sections, and About paragraphs unchanged. Export assertions confirm the requested removals, exactly one directory below acknowledgements and before Research interests, the retained email action, and zero Research count captions. Local desktop screenshot/DOM checks place the directory in `about-narrative`, 24px below the acknowledgement paragraph; no removed sidebar elements remain and Contact has only the email button. At 390px, no horizontal overflow; the directory's Research link opens the separate Research page with four numbers and all 17 records, without quantity captions. Publication is pending.
+- **Decisions & why:** Interpret “delete this” as deleting the pictured visible sidebar/email block and GitHub button, not removing every contact method or the public GitHub identity from structured metadata. Move the guide, without duplicating or rewriting it, into the specified blank area.
+- **Problems & caveats:** The browser runtime had reset after inactivity; reacquired the existing tab and completed checks. No site defect found. Existing inactive analytics, old public CV, and dependency advisories are unchanged.
+- **Next steps / handoff:** Publish both this homepage change and the preceding count-caption removal in one static release; verify the exact Pages build and live desktop/mobile output, then finalize both task entries.
+- **Cleanup:** Reused own `/tmp/victor-site-academic.Ud41Ff` build/deploy workspace and preview server; stop the server and return the workspace to recoverable Trash after publication. No original material or public asset was removed; agent guides remain identical and unchanged.
+
 ### 2026-12-11 — Codex — Remove Research category counts
 
 - **Request:** Remove the “5 papers / 2 projects / 4 papers / 6 projects” captions shown under the four Research categories.

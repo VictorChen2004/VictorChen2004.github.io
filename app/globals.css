@@ -116,7 +116,8 @@ summary:focus-visible {
 
 .page-directory {
   border-top: 1px solid var(--line);
-  padding: 1.4rem 5vw;
+  margin-top: 1.5rem;
+  padding-top: 1.1rem;
 }
 
 .page-directory p {
@@ -124,8 +125,7 @@ summary:focus-visible {
   font-family: var(--serif);
   font-size: 1rem;
   line-height: 1.75;
-  margin: 0 auto;
-  max-width: 1120px;
+  margin: 0;
 }
 
 .page-directory a {
@@ -238,35 +238,6 @@ summary:focus-visible {
 
 .profile-affiliation span + span {
   margin-top: 0.35rem;
-}
-
-.profile-summary > p.profile-invitation {
-  color: var(--ink);
-  font-size: 1rem;
-  line-height: 1.6;
-  margin: 1rem 0 0;
-}
-
-.profile-contact {
-  margin-top: 1rem;
-}
-
-.profile-contact p {
-  color: var(--muted);
-  font-size: 0.8125rem;
-  line-height: 1.45;
-  margin: 0 0 0.35rem;
-}
-
-.profile-email {
-  border-bottom: 1px solid var(--brown-soft);
-  color: var(--brown-deep);
-  display: inline-block;
-  font-family: var(--sans);
-  font-size: 0.875rem;
-  font-weight: 600;
-  white-space: nowrap;
-  padding-bottom: 0.1rem;
 }
 
 .profile-actions {
@@ -2044,21 +2015,9 @@ footer .footer-links {
     margin: 0;
   }
 
-  .profile-summary > p.profile-invitation {
-    grid-column: 1 / -1;
-    grid-row: 3;
-    margin-top: 0.5rem;
-  }
-
   .profile-actions {
     grid-column: 1 / -1;
     margin-top: 0.25rem;
-  }
-
-  .profile-contact {
-    grid-column: 1 / -1;
-    grid-row: 4;
-    margin-top: 0;
   }
 
   .about-hero h1 {

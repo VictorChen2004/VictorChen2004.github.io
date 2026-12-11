@@ -2,6 +2,10 @@
 
 ## 2026-12-11
 
+- Removed the homepage sidebar invitation/email block and the Contact GitHub
+  button. Moved the unchanged three-page guide from the bottom of the homepage
+  to the space immediately below the acknowledgement paragraph. Kept the
+  header Contact and bottom email action, biography, and research content.
 - Removed the four Research paper/project count captions. Category names,
   numbering, row sizes, content, and links remain unchanged.
 - Restyled Research as a centered, 960px editorial directory. Enlarged the

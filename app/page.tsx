@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ContactSection, HomeIntroduction, structuredData } from "./site-sections";
 import { SiteFooter, SiteHeader } from "./site-chrome";
 import LegacySectionRedirect from "./legacy-section-redirect";
@@ -24,14 +23,6 @@ export default function Home() {
       <main id="top">
         <HomeIntroduction />
         <ContactSection />
-        <nav className="page-directory" aria-label="Explore the website">
-          <p>
-            Please click <Link href="/research/">Research</Link> for papers and RA
-            projects, <Link href="/experience/">Experience</Link> for teaching,
-            leadership, and service, or <Link href="/materials/">Materials</Link>{" "}
-            for presentations, course notes, and code.
-          </p>
-        </nav>
       </main>
       <SiteFooter />
     </>
