@@ -2,6 +2,10 @@
 
 ## 2026-12-11
 
+- Widened desktop Research, Experience, and Materials directories to 1120px
+  at viewport widths of 1100px and above. Reduced the expanded rows' right
+  inset and set paper titles to 24px with full-row width, keeping paragraph
+  measures and all smaller-screen layouts unchanged.
 - Unified Materials with the Research directory: numbered headings, thin
   dividers, plain plus/minus controls, and a 960px reading column. Removed
   category counts and introductory boilerplate; retained every material,

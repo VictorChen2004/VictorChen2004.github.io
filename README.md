@@ -7,7 +7,16 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: Materials now shares Research's 960px numbered, thin-rule
+Current source: desktop Research, Experience, and Materials directories expand
+to 1120px at viewport widths of 1100px and above. Expanded rows retain their
+left alignment with a smaller right inset; paper titles use 24px type and can
+use the full row, while paragraph lengths stay constrained for reading.
+Narrower screens retain the preceding layout and natural title wrapping.
+Lint/build and responsive checks passed. The requested “Who Moves Up?” title
+fits on one line at 1100/1280/1440px; at 1280px all five Working Paper titles
+fit on one line and highlights remain capped at 832px. Publication is pending.
+
+The preceding live release (`1d60665`): Materials shares Research's numbered, thin-rule
 directory, without category counts or the introductory boilerplate. All 13
 material records, previews, links, and the four-file Code & Data collection
 remain; expanded entries use unboxed reading rows. Build and source-scope
@@ -15,7 +24,7 @@ checks passed; desktop and 320/621/768/901px preview checks passed, including
 all previews and four code links. Published on December 11, 2026 (`gh-pages`
 commit `1d60665`); the exact Pages build and live desktop/320px checks passed.
 All 36 public assets retain their previous bytes.
-The three Experience categories share Research's 960px
+The three Experience categories share Research's
 numbered, thin-rule directory style, without their introductory sentences or
 quantity captions. Expanded records use an unboxed reading list; all wording,
 dates, links, 7 experience records, and 18 honors remain unchanged from the
@@ -23,7 +32,7 @@ previously verified `fd5f705` release. Header statistics and year-grouped honors
 retain their previous arrangement.
 The Chinese profile name/pronouns, one public CV action, relocated guide,
 two-row contact strip, and removed Research quantity captions remain unchanged.
-Research retains its centered 960px editorial directory and separate page.
+Research retains its centered editorial directory and separate page.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
@@ -67,7 +76,7 @@ internal verification and handoff details.
   under 2026, 2025, 2024, and their original multi-year date labels; the former
   Recognition description is omitted. The three experience areas open from
   numbered rows sharing Research's larger serif headings, fine dividers,
-  plain plus/minus controls, and 960px column; their introductory sentences
+  plain plus/minus controls, and shared reading column; their introductory sentences
   and count labels are not displayed.
   coursework follows Honors & Awards in a static four-part academic-preparation
   module transcribed from the latest CV, with one course per line and the CV's
@@ -145,7 +154,8 @@ internal verification and handoff details.
   headings, statistics, cards, and material previews, while retaining readable
   wrapping on narrow screens. Desktop section titles are approximately
   32–46px, regular body text is 16px, and content is capped at 1120px
-  (Research, the Experience category directory, and Materials use a narrower 960px column).
+  (Research, the Experience category directory, and Materials use a 1120px
+  desktop column, with the previous 960px cap below a 1100px viewport).
   The introductory portrait is 300px wide on desktop and 150px on phones;
   the red opening heading is slightly larger than other section titles.
   The profile column keeps the portrait, English name with the smaller

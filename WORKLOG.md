@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Wider desktop research and directory layout
+
+- **Request:** Make the computer layout wider and more balanced, ideally fitting “Who Moves Up? Entrepreneurial Risk Preferences and Small-Firm Trajectories” on one line where space permits; prioritize design over forcing a single line.
+- **Done:** Added a desktop-only `min-width: 1100px` block in `app/globals.css`. Research, Experience categories, and Materials share a 1120px cap instead of 960px; expanded rows retain their 3.3rem left alignment but use 1.5rem at right. Paper titles use 24px, no artificial max-width, and natural wrapping. All paragraph measures, content, links, assets, and narrower-screen CSS are unchanged. Updated README/CHANGELOG; AGENTS/CLAUDE remain identical.
+- **Results:** Baseline live 1280px measured a 960px column, 854.41px title area, 24.8px paper type; the requested title occupied two 33.47px lines. Lint, TypeScript, and static build passed. Exact source comparison allows only the new desktop CSS block; all pre-existing CSS and all TSX content/datasets/links are byte-identical. Local 1280px shows a 1120px directory, 1043.20px title area, 24px titles, and 832px highlights; all five Working Paper titles fit one 32.40px line. The requested title also fits one line at 1100px (990px column/913.20px title area) and 1440px. Research 1440/1280/1100/1099/1024/768/320px checks show 17 records and no page/text overflow; Experience and Materials 1280/1100/1099/768/320px checks preserve 7 and 14 records with no overflow, including course links. Below 1100px the original width/type rules still apply. Desktop Research/Materials and phone Research screenshots reviewed. Publication pending.
+- **Decisions & why:** Match the existing 1120px site frame and keep equal desktop margins; preserve restrained heading size and readable paragraph lengths. Do not truncate, force nowrap, shrink whole pages, or change phone typography to satisfy one long desktop title.
+- **Problems & caveats:** None found yet; inactive analytics, the old public CV, and existing dependency advisories remain outside scope.
+- **Next steps / handoff:** Publish source/static output, confirm the exact Pages build, and verify the wider layout and target title live.
+- **Cleanup:** Recovered the owned `/tmp/victor-site-academic.Ud41Ff` isolated build/deploy folder from Trash; return it to recoverable Trash and stop any preview server after checks. No original/public file modified.
+
 ### 2026-12-11 — Codex — Research-style Materials directory
 
 - **Request:** “materials也改掉” — apply the Research/Experience directory treatment to Materials as well.
