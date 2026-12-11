@@ -2,6 +2,12 @@
 
 ## 2026-12-11
 
+- Restyled Research as a centered, 960px editorial directory. Enlarged the
+  four category headings, replaced multicolored filled panels with fine
+  dividers and restrained accents, added numbered rows and automatic counts,
+  and simplified expanded paper/RA records into an unboxed reading list.
+  Research wording, dates, links, contribution bullets, and public files are
+  unchanged; the other pages retain their existing designs.
 - Split Research, Experience, and Materials into independent pages while
   preserving all existing records, expandable details, and public assets.
   Added a final homepage guide, shared page navigation with a current-page

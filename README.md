@@ -7,10 +7,11 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: Research, Experience, and Materials have independent pages,
-with a linked guide at the end of the homepage. Published on December 11, 2026
-(`gh-pages` commit `e4290a7`); desktop, 390px mobile, direct page loading, legacy
-bookmarks, and homepage return links were verified.
+Current source: Research now uses a centered 960px editorial directory with
+larger category headings, fine separators, restrained accents, and unboxed
+paper summaries. Local desktop, phone, and tablet checks passed on December 11,
+2026; publication verification is pending. The preceding live release is
+`gh-pages` commit `e4290a7`. Research, Experience, and Materials remain separate pages.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
 internal verification and handoff details.
@@ -38,8 +39,12 @@ internal verification and handoff details.
 - The Research interests heading and all seven direction labels use bold
   type without changing their compact sizes or grid layout.
 - Research organized by maturity into Working Papers, Work in Progress, and
-  Selected Writing, with RA Experience alongside them in four compact
-  color-coded expandable panels.
+  Selected Writing, with RA Experience alongside them in four larger,
+  numbered expandable rows. Category titles are approximately 33px at a
+  1280px desktop viewport, with automatic paper/project counts, thin dividers,
+  and plain plus/minus controls. All categories start collapsed; expanded
+  records use an aligned, unboxed reading list with the original contribution
+  bullets and same-row paper/detail actions.
 - A CV-backed Experience portfolio covering teaching, academic leadership,
   student media, debate, mentoring, campus leadership, all listed honors and
   awards, two current paper acceptances, selected coursework, and a compact
@@ -112,12 +117,14 @@ internal verification and handoff details.
 - Linked Schema.org `WebSite`, `ProfilePage`, and `Person` data, crawl
   permissions, canonical URL, social-preview metadata, honor data, and an
   image-aware XML sitemap.
-- Mobile research and experience records presented as clearly separated cards,
-  with experience dates shown as compact labels instead of repeated dividers.
+- Mobile research records retain the same unboxed reading-list hierarchy;
+  experience records remain separated cards, with experience dates shown as
+  compact labels instead of repeated dividers.
 - A restrained typography and spacing scale across sections, accordion
   headings, statistics, cards, and material previews, while retaining readable
   wrapping on narrow screens. Desktop section titles are approximately
-  32–42px, regular body text is 16px, and content is capped at 1120px.
+  32–46px, regular body text is 16px, and content is capped at 1120px
+  (Research uses a narrower 960px column).
   The introductory portrait is 300px wide on desktop and 150px on phones;
   the red opening heading is slightly larger than other section titles.
   Profile affiliation, invitation, email, and actions form separate aligned

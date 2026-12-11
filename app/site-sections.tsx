@@ -1025,21 +1025,27 @@ export function ResearchSection() {
         </header>
 
         <div className="research-groups">
-          {researchGroups.map((group) => (
+          {researchGroups.map((group, index) => (
             <details
               className={`research-group research-group-${group.tone}`}
               key={group.title}
             >
               <summary className="research-group-heading">
-                <span className="research-group-title">
+                <h2 className="research-group-title">
+                  <span className="research-group-index" aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
                   <span>{group.title}</span>
-                </span>
+                  <span className="research-group-count">
+                    {group.projects.length} {group.title === "Work in Progress" ? "projects" : "papers"}
+                  </span>
+                </h2>
               </summary>
               <div className="research-list">
                 {group.projects.map((project) => (
                   <article className="research-card paper-card" key={project.title}>
                     <div className="research-card-copy">
-                      <h4>{project.title}</h4>
+                      <h3>{project.title}</h3>
                       <div className="research-meta">
                         <p className="research-role">{project.role}</p>
                         <p className="paper-location">{project.location}</p>
@@ -1087,7 +1093,13 @@ export function ResearchSection() {
           ))}
           <details className="research-group research-group-olive">
             <summary className="research-group-heading">
-              <span className="research-group-title">RA Experience</span>
+              <h2 className="research-group-title">
+                <span className="research-group-index" aria-hidden="true">04</span>
+                <span>RA Experience</span>
+                <span className="research-group-count">
+                  {researchAssistantExperience.length} projects
+                </span>
+              </h2>
             </summary>
             <div className="research-list research-assistant-list">
               <div className="timeline">
