@@ -7,7 +7,7 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: the coursework heading is bold “Selected Coursework & Skills”,
+Current verified release: the coursework heading is bold “Selected Coursework & Skills”,
 without the former Academic preparation eyebrow. The regular-weight line
 directly below reads “I earned a 4.0/4.0 in all major courses.” Research tools
 follow five readable rows, retaining middle-dot separators within each row.
@@ -19,7 +19,8 @@ Lint, TypeScript, static export, content-equality and responsive checks pass.
 The title is weight 700 and the grade line weight 400. Desktop languages each
 occupy one line; 1280/1100/901/768/620/390/320px checks show no page overflow.
 All 22 courses, twelve tools, three languages, four interest facts, and 36
-public assets are preserved. Publication and live verification are pending.
+public assets are preserved. Published on December 11, 2026 (`gh-pages`
+commit `62b9bb6`); the exact Pages build and live desktop/320px checks pass.
 
 The preceding verified release: the homepage combines Research interests, all 22 courses in
 their original four groups, Research toolkit, Languages, and Other interests

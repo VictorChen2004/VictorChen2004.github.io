@@ -7,6 +7,7 @@
   in all major courses.” Arranged all twelve toolkit entries in five readable
   rows; set languages and personal interests in aligned lists, retaining
   middle-dot separators and all original content, including Badminton.
+  Published and verified on desktop and narrow mobile screens.
 - Integrated Research interests, all four coursework groups, research tools,
   languages, and personal interests into one light homepage academic profile.
   Preserved all 22 courses and their existing marks/ranks, with one course per
