@@ -3,7 +3,7 @@ import Link from "next/link";
 type SitePage = "home" | "research" | "experience" | "materials";
 
 const navigation: { page: SitePage; href: string; label: string }[] = [
-  { page: "home", href: "/", label: "About" },
+  { page: "home", href: "/#about", label: "About" },
   { page: "research", href: "/research/", label: "Research" },
   { page: "experience", href: "/experience/", label: "Experience" },
   { page: "materials", href: "/materials/", label: "Materials" },
@@ -12,7 +12,7 @@ const navigation: { page: SitePage; href: string; label: string }[] = [
 export function SiteHeader({ current }: { current: SitePage }) {
   return (
     <header className="site-header">
-      <Link className="wordmark" href="/" aria-label="Victor Xucheng Chen — home">
+      <Link className="wordmark" href="/#top" aria-label="Victor Xucheng Chen — home">
         <span className="wordmark-mark" aria-hidden="true">VC</span>
         <span>Victor Xucheng Chen</span>
       </Link>
