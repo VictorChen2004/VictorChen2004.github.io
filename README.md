@@ -7,13 +7,13 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current source: the three Experience categories now share Research's 960px
+Current release: the three Experience categories share Research's 960px
 numbered, thin-rule directory style, without their introductory sentences or
 quantity captions. Expanded records use an unboxed reading list; all wording,
-dates, links, 7 experience records, and 18 honors remain. Build and local
-desktop/320px/621px/768px/901px checks passed; publication verification is pending.
-The preceding live release is `gh-pages` commit `ba83b9c`. Header statistics and
-year-grouped honors retain that release's arrangement.
+dates, links, 7 experience records, and 18 honors remain. Published on December 11,
+2026 (`gh-pages` commit `fd5f705`). Build, local desktop/320px/621px/768px/901px,
+and live desktop/320px checks passed. Header statistics and year-grouped honors
+retain their previous arrangement.
 The Chinese profile name/pronouns, one public CV action, relocated guide,
 two-row contact strip, and removed Research quantity captions remain unchanged.
 Research retains its centered 960px editorial directory and separate page.
