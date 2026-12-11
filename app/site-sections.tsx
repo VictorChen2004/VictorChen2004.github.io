@@ -785,6 +785,13 @@ const honors = [
   },
 ];
 
+const honorsByYear = [...new Set(honors.map((honor) => honor.year))]
+  .sort((a, b) => Number(b.slice(0, 4)) - Number(a.slice(0, 4)))
+  .map((year) => ({
+    year,
+    items: honors.filter((honor) => honor.year === year),
+  }));
+
 const courseworkGroups = [
   {
     title: "Economics",
@@ -1143,31 +1150,36 @@ export function ExperienceSection() {
             <p className="eyebrow">Teaching · Leadership · Service</p>
             <h1>Experience</h1>
           </div>
+          <div className="experience-stats" aria-label="Experience highlights">
+            <div><strong>110+</strong><span>office hours</span></div>
+            <div><strong>40+</strong><span>tutorials led</span></div>
+            <div><strong>700+</strong><span>pages of teaching slides</span></div>
+            <div><strong>3,000+</strong><span>video-lecture viewers</span></div>
+          </div>
         </header>
-
-        <div className="experience-stats" aria-label="Experience highlights">
-          <div><strong>110+</strong><span>office hours</span></div>
-          <div><strong>40+</strong><span>tutorials led</span></div>
-          <div><strong>700+</strong><span>pages of teaching slides</span></div>
-          <div><strong>3,000+</strong><span>video-lecture viewers</span></div>
-        </div>
 
         <section className="honors-section" aria-labelledby="honors-title">
           <header className="honors-heading">
             <p className="eyebrow">Selected recognition</p>
-            <h3 id="honors-title">Honors & Awards</h3>
-            <p>
-              Recognition across academic performance, research and paper
-              acceptances, debate, modeling, student media, and service.
-            </p>
+            <h2 id="honors-title">Honors & Awards</h2>
           </header>
-          <div className="honors-grid">
-            {honors.map((honor) => (
-              <article className="honor-card" key={`${honor.year}-${honor.title}`}>
-                <p>{honor.year}</p>
-                <h4>{honor.title}</h4>
-                <span>{honor.detail}</span>
-              </article>
+          <div className="honors-years">
+            {honorsByYear.map((group, index) => (
+              <section
+                className="honor-year-group"
+                key={group.year}
+                aria-labelledby={`honor-year-${index}`}
+              >
+                <h3 id={`honor-year-${index}`}>{group.year}:</h3>
+                <ul className="honor-year-list">
+                  {group.items.map((honor) => (
+                    <li className="honor-row" key={honor.title}>
+                      <h4>{honor.title}</h4>
+                      <span> — {honor.detail}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             ))}
           </div>
         </section>

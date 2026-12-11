@@ -7,12 +7,13 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-Current release: the English profile name has “陈绪成（he/him/his）” beneath it.
-The bottom Contact area is a narrow two-row strip on desktop, with the invitation
-above an inline email prompt/link. The single public CV action, relocated guide,
-and removed sidebar/Research quantity captions remain. Published on December 11,
-2026 (`gh-pages` commit `fdd3c82`); build, local desktop/small-screen, and live
-desktop/320px checks passed. All 17 research/RA records and public files remain.
+Current source: Experience statistics sit beside the page title and above its
+divider; all 18 honors are listed individually in descending year groups, with
+original multi-year labels preserved and the Recognition description removed.
+Build and local desktop/320px/768px/901px checks passed; publication verification
+is pending. The preceding live release is `gh-pages` commit `fdd3c82`.
+The Chinese profile name/pronouns, one public CV action, relocated guide,
+two-row contact strip, and removed Research quantity captions remain unchanged.
 Research retains its centered 960px editorial directory and separate page.
 Visitor analytics remains inactive.
 See [CHANGELOG.md](CHANGELOG.md) for changes and [WORKLOG.md](WORKLOG.md) for
@@ -51,8 +52,12 @@ internal verification and handoff details.
 - A CV-backed Experience portfolio covering teaching, academic leadership,
   student media, debate, mentoring, campus leadership, all listed honors and
   awards, two current paper acceptances, selected coursework, and a compact
-  skills record. Honors remain
-  visible while the three experience areas open from compact color-coded panels;
+  skills record. The four unchanged statistics sit to the right of Experience
+  above the header divider on desktop; narrow screens stack them within that
+  same header. Honors remain visible as one unbulleted entry per row, grouped
+  under 2026, 2025, 2024, and their original multi-year date labels; the former
+  Recognition description is omitted. The three experience areas open from
+  compact color-coded panels;
   coursework follows Honors & Awards in a static four-part academic-preparation
   module transcribed from the latest CV, with one course per line and the CV's
   original four-group logic: Economics; Programming & Research Methods; Other

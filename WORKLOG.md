@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-11 — Codex — Experience header statistics and yearly honors
+
+- **Request:** Move the four statistics to the right of Experience, above the horizontal line. Delete “Recognition across academic performance, research and paper acceptances, debate, modeling, student media, and service.” List awards under 2026:, then 2025:, and so on, each entry on its own row.
+- **Done:** In `app/site-sections.tsx`, moved the unchanged statistic markup inside the Experience header, removed exactly the requested paragraph, and derived `honorsByYear` from the unchanged honors array. Group labels sort by descending starting year; multi-year labels and within-group item order are preserved. Rendered one unbulleted award row per item, with title and supporting text inline and natural wrapping. Updated Experience/statistic and Honors-specific CSS in `app/globals.css`: title/stats grid above the divider, compact four-part statistics, full-width awards module, year label plus single list on desktop, and stacked year/list on phones. Updated README and CHANGELOG; agent guides are identical and unchanged.
+- **Results:** Lint, TypeScript, and static build passed. Source comparisons confirm all datasets, Home/Research/Materials/Contact, coursework, and the remaining experience records unchanged. Export and local browser checks confirm 18 awards in 5 groups: 2026 (5), 2025 (9), 2024 (1), 2023–present (2), 2023–2026 (1); zero requested-description text and no list point markers. At 1280px the stats begin at x=438.40, right of the title block's x=406.40 edge, and end at y=204, above the header divider at y=229. At 320px, 768px, and 901px there is no horizontal overflow, and stats remain above the same divider. Publication is pending.
+- **Decisions & why:** Preserve raw award dates instead of assigning recurring/multi-year honors to a new year. Keep all original numbers, labels, award titles, and supporting wording. Let long award entries wrap naturally while keeping one entry per row; phone statistics stack inside the title header rather than move below the divider.
+- **Problems & caveats:** An initial export assertion compared stats against the global site header; corrected the test to scope the Experience header, after which it passed. No website issue found. Inactive analytics, old public CV, and existing dependency advisories remain outside scope.
+- **Next steps / handoff:** Publish source/static export, verify the exact Pages build and live desktop/mobile ordering, then finalize this record and the Life in CUHKSZ cross-project log.
+- **Cleanup:** Reused own `/tmp/victor-site-academic.Ud41Ff` workspace and preview server; stop it and return the workspace to recoverable Trash after publishing. No original input or public asset was removed.
+
 ### 2026-12-11 — Codex — Chinese profile name and pronouns
 
 - **Request:** Add Chinese “陈绪成 (He/his/him)” or similar directly below the English profile name.

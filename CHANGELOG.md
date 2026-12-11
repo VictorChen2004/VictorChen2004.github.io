@@ -2,6 +2,10 @@
 
 ## 2026-12-11
 
+- Moved the four Experience statistics into the title header, to the right of
+  Experience and above its divider on desktop. Removed the requested Recognition
+  description and reorganized all 18 honors into descending year groups, with
+  one unbulleted entry per row and original multi-year dates preserved.
 - Added “陈绪成（he/him/his）” directly below the English profile name.
 - Compressed the bottom Contact area into a two-row desktop strip, keeping the
   invitation on one line and the email prompt/link together on the next.
