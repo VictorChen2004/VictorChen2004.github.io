@@ -1,5 +1,45 @@
 # Internal Work Log
 
+### 2026-12-12 — Codex (gpt-6.2-sol) — Cambridge wording, university qualifier, and Times New Roman
+
+- **Request:** Use “Best Paper in Cambridge Summer Research Programme (for Beyond Patents: R&D, Capital, and the Productivity Puzzle)” without a break; write the university award qualifier as “the university’s highest student award”; switch the awards typography to Times New Roman.
+- **Done:** `app/site-sections.tsx` uses both supplied labels in the list and award metadata. `app/globals.css` scopes Times New Roman, Times, serif to the awards block. The Cambridge row remains one line at viewport widths of 1070px and above and wraps on smaller widths to avoid overflow. Retained its paper underline, other copy, centered 960px frame, and bold year labels.
+- **Results:** Lint and build passed. Export confirms both final labels, 24 awards, same three paper underlines, font and width-specific wrapping rules. Measured the Cambridge line at 818px in Times New Roman and in Times at the standard 16.8px size, against 854px available on a wide screen. All 36 public assets unchanged. Source `a3c1636`/`19493e4` and static `b7c791b`/`32324aee01ea444240370dbe43af1cfa78ac651f` pushed; final Pages run `48985937325`.
+- **Decisions & why:** Scoped the font to the award section under discussion, used the standard award size with the narrower font, and retained natural wrap on phones. The university award qualifier is the owner's explicit wording, not an independently verified rank.
+- **Problems & caveats:** No build errors. System fonts can vary; the font stack includes Times and a serif fallback.
+- **Next steps / handoff:** Pages run `48985937325` succeeded. The live HTML and CSS confirm both exact labels, 24 entries, Times New Roman, and the desktop one-line rule. No required follow-up.
+- **Cleanup:** Returned the reused temporary isolated build/deploy directory to recoverable Trash at `~/.Trash/victor-site-academic.Ud41Ff`. No original or public asset removed; generated paths are recoverable via Git. AGENTS/CLAUDE remain identical and unchanged.
+
+### 2026-12-12 — Codex (gpt-6.2-sol) — Final scholarship and university award wording
+
+- **Request:** Keep English and Chinese for the National Scholarship followed by its English parenthetical, without an underline. Remove “one of” from the University Excellent Student Award qualifier.
+- **Done:** In `app/site-sections.tsx`, displayed “China National Scholarship 国家奖学金 (the highest national scholarship for undergraduates in China)” in regular type without an underline, and changed the university qualifier to “top-tier university honor for students”. Kept all three paper-name underlines and centered layout.
+- **Results:** Lint and builds passed. Static comparisons confirm only the two requested award labels changed across these releases; 24 rows and 36 public assets remain. Source `e82dfaf` then `36118e9`; static `13d4b1b` then `58c56c74828e9217fb926c8e49945b95b2a5cede`. Final Pages run `48985623031`.
+- **Decisions & why:** Used “top-tier” to remove “one of” without claiming the award is uniquely highest. [CUHK-Shenzhen Student Affairs](https://osa.cuhk.edu.cn/zh-hans/article/837) lists this award among university honors and does not specify such a ranking.
+- **Problems & caveats:** No build errors. The official award hierarchy is not independently established beyond the published category.
+- **Next steps / handoff:** Pages run `48985623031` succeeded and the live labels and layout were verified. The university qualifier was superseded by the explicit wording in the entry above; the bilingual scholarship is kept.
+- **Cleanup:** Returned the associated temporary build/deploy folder to recoverable Trash; reused it for the next revision. No original or public asset removed.
+
+### 2026-12-12 — Codex (gpt-6.2-sol) — Centered honors with regular-weight awards
+
+- **Request:** Center the award section with balanced margins, use regular weight for awards, and keep bold for years.
+- **Done:** In `app/globals.css`, capped the centered panel at 960px instead of 1120px and changed award headings from weight 700 to 400. Year labels remain weight 700. Preserved left-aligned text, group gaps, underlines, and all content from the preceding update.
+- **Results:** Lint and static build passed. All 24 award rows and 36 public assets match the preceding release; export confirms the width, automatic side margins, weights, and underlines. Source `ccf8a19` and static `6f6a04ead10eaa9b92b4a5cc93f4e77cb8d487f9` pushed; Pages run `48985399938`.
+- **Decisions & why:** Centered the panel rather than the individual rows so long awards remain easy to scan and wrapped lines align.
+- **Problems & caveats:** Initial stylesheet assertion assumed declaration order; the compiler reordered declarations, so verified by property regardless of order.
+- **Next steps / handoff:** Pages run `48985399938` succeeded. The award wording follow-up above retains this layout.
+- **Cleanup:** Kept the temporary build/deploy folder for the immediate award wording follow-up. No original or public asset removed.
+
+### 2026-12-12 — Codex (gpt-6.2-sol) — Year alignment and award copy
+
+- **Request:** Bring awards closer to the years and leave a little space between years; show underlined 国家奖学金 with an English qualifier, use Top-0.5% for the 2026 SME award only, underline paper titles, note the university-level honor, replace award-separating em dashes with parentheses, put the Open Group wording inline, and omit 2023.
+- **Done:** `app/globals.css` uses a 3.15rem year column, 0.5rem horizontal gap, first-baseline alignment at all widths, and 0.75rem between year groups. In `app/site-sections.tsx`, kept source records, hid 2023 from the displayed groups and award metadata, applied the SME title override to 2026, and updated only award qualifiers and emphasis. Three paper titles and 国家奖学金 share the underline style. Updated README and CHANGELOG.
+- **Results:** Lint and final static build passed. Export verifies 24 entries grouped 2026/2025/2024 as 8/12/4, the correct year-specific percent labels, all four underline spans, no em dash in award labels, and 36 unchanged public assets. Source `6ee8793`/`8a176c3` pushed. Alignment-only static `dbd841f` was superseded by `423d5b65ac3144d74c5df1406ba4eea78322bfab` (Pages run `48985216989`).
+- **Decisions & why:** Used “the highest national scholarship for undergraduates in China” (see [Jiangnan University](https://zzzx.jiangnan.edu.cn/info/1061/4309.htm)). The [CUHK-Shenzhen award description](https://www.cuhk.edu.cn/en/article/2260) lists multiple university honors without ranking Excellent Student Award as uniquely highest, so used “one of the university’s highest student honors.” Kept award title formats and rankings outside the requested changes.
+- **Problems & caveats:** First HTML test expected the year and colon to have no React comment between them; normalized comments and reran successfully.
+- **Next steps / handoff:** Pages run `48985216989` succeeded; superseded by the centered award layout above, preserving all copy and year grouping.
+- **Cleanup:** Kept the temporary build/deploy folder briefly for the immediate typography follow-up above. No original or public asset removed.
+
 ### 2026-12-12 — Codex (gpt-6.2-sol) — Compact honors list
 
 - **Request:** Remove or reduce the vertical space between award rows in the screenshot.

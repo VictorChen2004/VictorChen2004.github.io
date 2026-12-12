@@ -7,10 +7,17 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-The homepage Honors & Awards list uses compact spacing between entries and
-tighter line spacing for long titles. The same 27 unbulleted entries, year
-groups, and ordering are preserved. The update is live on GitHub Pages
-(`gh-pages` commit `5682ec2`).
+The homepage Honors & Awards list shows 24 unbulleted entries for 2024–2026;
+the original 2023 records remain in the source. Year labels sit beside their
+first entries, with compact rows and a small gap between years. Award
+text uses Times New Roman and is left-aligned within a centered 960px panel;
+only the year labels are bold within the list. Qualifiers use parentheses.
+Paper titles are underlined;
+the National Scholarship uses English and Chinese without an underline.
+The SME Academic Performance Scholarship reads Top-0.5% in 2026 and Top-2%
+in 2024 and 2025. The Cambridge Best Paper entry stays on one line on wide
+screens and wraps naturally on narrow screens. The update is live on GitHub
+Pages (`gh-pages` commit `32324ae`).
 
 Current coursework and skills layout: the heading is bold “Selected Coursework & Skills”,
 without the former Academic preparation eyebrow. The regular-weight line
@@ -122,12 +129,12 @@ internal verification and handoff details.
   student media, debate, mentoring, and campus leadership. The four unchanged statistics sit to the right of Experience
   above the header divider on desktop; narrow screens stack them within that
   same header. Homepage Honors & Awards, immediately above Research interests,
-  includes all listed honors and two current paper acceptances as one
+  includes the listed honors and two current paper acceptances as one
   unbulleted entry per row, grouped
-  under 2026, 2025, 2024, and 2023. Ongoing/multi-year awards appear in each
+  under 2026, 2025, and 2024. Ongoing/multi-year awards appear in each visible
   applicable year through the verified 2026 record year. Each row combines
-  the award and its context in one uniform dark text block; there is no gray
-  suffix. Year groups have no separating rules or extra gaps. The former
+  the award and its context in one regular-weight dark text block; there is no gray
+  suffix. Year groups have a small gap but no separating rules. The former
   Recognition description is omitted. The three experience areas open from
   numbered rows sharing Research's larger serif headings, fine dividers,
   plain plus/minus controls, and shared reading column; their introductory sentences

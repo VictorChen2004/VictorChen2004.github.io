@@ -2,6 +2,17 @@
 
 ## 2026-12-12
 
+- Set Honors & Awards in Times New Roman, kept the Cambridge Best Paper
+  entry on one line on wide screens, and updated the Cambridge and University
+  Excellent Student Award labels.
+- Retained the bilingual National Scholarship label without an underline
+  and shortened the University Excellent Student Award qualifier.
+- Centered the awards in a narrower panel, retaining bold for year labels
+  and using regular weight for award text.
+- Aligned year labels with first awards, added a small gap between years, and
+  hid 2023 without removing its records. Used parentheses for award context,
+  underlined paper titles and the Chinese National Scholarship label, and
+  updated the 2026 SME award to Top-0.5%.
 - Tightened spacing between Honors & Awards entries and within wrapped titles,
   without changing award text, year groups, or order.
 
