@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-12 — Codex (gpt-6.2-sol) — Exchange wording and contact font
+
+- **Request:** Replace “through Berkeley Global Access” with “as an exchange student,” replace “pursued,” underline the institutions, and avoid Times New Roman in the pictured contact strip.
+- **Done:** In `app/site-sections.tsx`, used “did summer research” for Cambridge and “as an exchange student” for UC Berkeley. Underlined the institution names in both homepage intro text and sidebar. In `app/globals.css`, used the existing Arial/Helvetica sans-serif stack for the entire Contact strip, without changing its wording, email, spacing, or theme.
+- **Results:** Lint, TypeScript and static export passed. Exact checks confirm seven underlined institution mentions, the two wording replacements, and unchanged contact and award text and all 36 public assets. Source `6645b6f`; static `dd6cee54feab166186b7efc22cd33f35d4b1bdff`, Pages run `48988014549`.
+- **Decisions & why:** Used a decorative underline rather than adding links that were not requested. Scoped the font change to the screenshot's contact strip; Honors & Awards retains Times New Roman.
+- **Problems & caveats:** Restoring the previous temporary folder and cloning the canonical checkout stalled. Stopped those owned wrapper operations, built from a separate staged directory with the cached dependencies using Webpack, and checked the exported styles and assets. No project configuration or dependencies changed.
+- **Next steps / handoff:** Pages run `48988014549` succeeded, and live HTML/CSS confirmed both wording changes, the institution underlines and the sans-serif Contact strip. No required website follow-up.
+- **Cleanup:** The Trash move stalled in the system. Requested termination of the owned processes and left the regenerable build/deploy folder at `/tmp/victor-exchange-release.8Vdsoa` at the last check. Once filesystem operations resume, verify whether the move completed before attempting cleanup again. No original or public asset changed. AGENTS/CLAUDE unchanged.
+
 ### 2026-12-12 — Codex (gpt-6.2-sol) — Homepage opening and profile typography
 
 - **Request:** Remove the personal-note paragraph, identify the current font, enlarge the homepage opening, shorten the visit paragraph and keep it with the intro as paragraph two. Underline Top-0.5% and make the left-column Economics Science label more compact.

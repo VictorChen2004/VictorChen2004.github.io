@@ -2,6 +2,9 @@
 
 ## 2026-12-12
 
+- Underlined the institution names in the homepage introduction and sidebar,
+  simplified the Cambridge and Berkeley wording, and used sans-serif type
+  throughout the Contact strip.
 - Made the homepage opening wider and more readable, shortened the study
   timeline into its second paragraph, and removed the personal-note paragraph.
   Tightened the Economics Science profile label and underlined Top-0.5%
