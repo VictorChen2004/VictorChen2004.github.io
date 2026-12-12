@@ -993,8 +993,8 @@ export function HomeIntroduction() {
           <div className="profile-summary">
             <p className="profile-label">Economics Science</p>
             <p className="profile-affiliation">
-              <span className="about-institution">School of Management and Economics</span>
-              <span className="about-institution">The Chinese University of Hong Kong, Shenzhen</span>
+              <span>School of Management and Economics</span>
+              <span>The Chinese University of Hong Kong, Shenzhen</span>
             </p>
             <div className="profile-actions">
               <a
@@ -1020,16 +1020,18 @@ export function HomeIntroduction() {
               Hi, everyone! My name is <strong>Victor Xucheng Chen</strong>,
               also known as <strong>Victor Chen</strong> ({" "}
               <span lang="zh-Hans">陈绪成</span> in Chinese). I am currently
-              studying <strong>Economics Science</strong> at the{" "}
-              <span className="about-institution">School of Management and Economics</span>{" "}
-              (SME), <span className="about-institution">The Chinese University of Hong Kong, Shenzhen</span>.
+              studying <strong>Economics Science</strong> at the School of
+              Management and Economics (SME), The Chinese University of Hong Kong,
+              Shenzhen.
             </p>
             <p className="about-visits">
-              I also attended <span className="about-institution">LSE</span>{" "}
-              Summer School in 2024, did summer research at{" "}
-              <span className="about-institution">Cambridge</span> in 2025,
-              and spent the spring 2026 semester at{" "}
-              <span className="about-institution">UC Berkeley</span> as an exchange student.
+              I also attended summer school at the{" "}
+              <span className="about-institution">London School of Economics and Political Science</span>{" "}
+              in 2024, did summer research at the{" "}
+              <span className="about-institution">University of Cambridge</span> in 2025,
+              and spent the spring 2026 semester at the{" "}
+              <span className="about-institution">University of California, Berkeley</span>{" "}
+              as an exchange student.
             </p>
           </div>
           <div className="about-body">
