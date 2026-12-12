@@ -1169,6 +1169,11 @@ summary:focus-visible {
   margin: 0;
 }
 
+.honor-award-emphasis {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .coursework-section {
   color: var(--ink);
   margin: 2rem 0 0;

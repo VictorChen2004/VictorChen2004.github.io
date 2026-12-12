@@ -693,14 +693,16 @@ const honors = [
   {
     year: "2026",
     title: "GAAC 2026 Conference Acceptance",
-    displayTitle: "GBA AI Alliance Conference — Paper Acceptance for Robust Trust with Multiple Advisers",
+    displayTitle: "GBA AI Alliance Conference (Paper Acceptance for Robust Trust with Multiple Advisers)",
+    paperTitle: "Robust Trust with Multiple Advisers",
     detail:
       "Robust Trust with Multiple Advisers · GBA AI Alliance Conference",
   },
   {
     year: "2026",
     title: "2nd Chinese Educational Year Seminar Acceptance",
-    displayTitle: "2nd Chinese Educational Year Seminar — Paper Acceptance for Factory Parents, Classroom Outcomes",
+    displayTitle: "2nd Chinese Educational Year Seminar (Paper Acceptance for Factory Parents, Classroom Outcomes)",
+    paperTitle: "Factory Parents, Classroom Outcomes",
     detail:
       "Factory Parents, Classroom Outcomes · 2nd Chinese Educational Year Seminar",
   },
@@ -725,13 +727,17 @@ const honors = [
   {
     year: "2025",
     title: "China National Scholarship",
-    displayTitle: "China National Scholarship",
+    displayTitle: "国家奖学金",
+    highlight: {
+      lang: "zh-Hans",
+      note: "the highest national scholarship for undergraduates in China",
+    },
     detail: "Highest national honor for undergraduates in China",
   },
   {
     year: "2025",
     title: "Excellent Student Award",
-    displayTitle: "University Excellent Student Award",
+    displayTitle: "University Excellent Student Award (one of the university’s highest student honors)",
     detail: "CUHK-Shenzhen · University Honors",
   },
   {
@@ -749,14 +755,15 @@ const honors = [
   {
     year: "2025",
     title: "Best Paper — Cambridge Summer Research Programme",
-    displayTitle: "Cambridge Summer Research Programme — Best Paper for Beyond Patents: R&D, Capital, and the Productivity Puzzle",
+    displayTitle: "Cambridge Summer Research Programme (Best Paper for Beyond Patents: R&D, Capital, and the Productivity Puzzle)",
+    paperTitle: "Beyond Patents: R&D, Capital, and the Productivity Puzzle",
     detail:
       "Awarded for Beyond Patents: R&D, Capital, and the Productivity Puzzle",
   },
   {
     year: "2025",
     title: "4th Best Speaker & Semifinalist in BP Debate",
-    displayTitle: "Greater Bay Area Novice Championship — 4th Best Speaker & Semifinalist (Open Group)",
+    displayTitle: "Greater Bay Area Novice Championship (4th Best Speaker & Semifinalist in the Open Group)",
     detail: "Greater Bay Area Novice Championship · Open Group",
   },
   {
@@ -780,13 +787,17 @@ const honors = [
   {
     year: "2024",
     title: "Second Prize in Mathematical Modeling",
-    displayTitle: "Guangdong Contemporary Undergraduate Mathematical Contest in Modeling — Second Prize",
+    displayTitle: "Guangdong Contemporary Undergraduate Mathematical Contest in Modeling (Second Prize)",
     detail: "Guangdong Contemporary Undergraduate Mathematical Contest in Modeling",
   },
   {
     year: "2023–present",
     title: "SME Top-2% Academic Performance Scholarship",
     displayTitle: "SME Top-2% Academic Performance Scholarship",
+    annualDisplayTitle: {
+      year: "2026",
+      title: "SME Top-0.5% Academic Performance Scholarship",
+    },
     detail: "CUHK-Shenzhen · Awarded every academic year",
   },
   {
@@ -805,6 +816,7 @@ const honors = [
 
 // Bound ongoing entries to the verified record year, not the visitor's date.
 const honorsRecordYear = 2026;
+const firstDisplayedHonorsYear = 2024;
 const yearlyHonors = honors.flatMap((honor) => {
   const [start, end = start] = honor.year.split("–");
   const firstYear = Number(start);
@@ -813,8 +825,12 @@ const yearlyHonors = honors.flatMap((honor) => {
   return Array.from({ length: lastYear - firstYear + 1 }, (_, index) => ({
     ...honor,
     year: String(firstYear + index),
+    displayTitle:
+      honor.annualDisplayTitle?.year === String(firstYear + index)
+        ? honor.annualDisplayTitle.title
+        : honor.displayTitle,
   }));
-});
+}).filter((honor) => Number(honor.year) >= firstDisplayedHonorsYear);
 
 const honorsByYear = [...new Set(yearlyHonors.map((honor) => honor.year))]
   .sort((a, b) => Number(b) - Number(a))
@@ -899,7 +915,22 @@ const personSchema = {
     "Generative AI and Organizations",
     "Machine Learning",
   ],
-  award: honors.map((honor) => `${honor.displayTitle} (${honor.year})`),
+  award: honors.flatMap((honor) => {
+    const [start, end = start] = honor.year.split("–");
+    const lastYear = end === "present" ? honorsRecordYear : Number(end);
+    if (lastYear < firstDisplayedHonorsYear) return [];
+    if (honor.annualDisplayTitle) {
+      return yearlyHonors
+        .filter(({ title }) => title === honor.title)
+        .map(({ displayTitle, year }) => `${displayTitle} (${year})`);
+    }
+    const label = honor.highlight
+      ? `${honor.title} (${honor.displayTitle})`
+      : honor.displayTitle;
+    const visibleStart = Math.max(Number(start), firstDisplayedHonorsYear);
+    const visiblePeriod = visibleStart === Number(start) ? honor.year : `${visibleStart}–${end}`;
+    return `${label} (${visiblePeriod})`;
+  }),
   sameAs: [
     "https://github.com/VictorChen2004",
     "https://sites.google.com/view/xuchengchen/",
@@ -1248,7 +1279,25 @@ export function HonorsSection() {
             <ul className="honor-year-list">
               {group.items.map((honor) => (
                 <li className="honor-row" key={honor.title}>
-                  <h4>{honor.displayTitle}</h4>
+                  <h4>
+                    {honor.highlight ? (
+                      <>
+                        <span className="honor-award-emphasis" lang={honor.highlight.lang}>
+                          {honor.displayTitle}
+                        </span>{" "}
+                        ({honor.highlight.note})
+                      </>
+                    ) : honor.paperTitle ? (
+                      honor.displayTitle.split(honor.paperTitle).flatMap((part, index) =>
+                        index === 0
+                          ? [part]
+                          : [
+                              <span className="honor-award-emphasis" key={index}>{honor.paperTitle}</span>,
+                              part,
+                            ],
+                      )
+                    ) : honor.displayTitle}
+                  </h4>
                 </li>
               ))}
             </ul>
