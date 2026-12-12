@@ -247,6 +247,12 @@ summary:focus-visible {
   margin-top: 0.2rem;
 }
 
+.about-institution {
+  text-decoration: underline;
+  text-decoration-color: var(--brown-soft);
+  text-underline-offset: 0.16em;
+}
+
 .profile-actions {
   align-items: flex-start;
   display: flex;
@@ -1536,12 +1542,12 @@ summary:focus-visible {
 .contact-section {
   background: var(--brown);
   color: var(--white);
+  font-family: var(--sans);
   padding: 1.25rem 5vw;
   text-align: center;
 }
 
 .contact-invitation {
-  font-family: var(--serif);
   font-size: 1rem;
   line-height: 1.6;
   margin: 0 auto;

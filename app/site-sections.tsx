@@ -993,8 +993,8 @@ export function HomeIntroduction() {
           <div className="profile-summary">
             <p className="profile-label">Economics Science</p>
             <p className="profile-affiliation">
-              <span>School of Management and Economics</span>
-              <span>The Chinese University of Hong Kong, Shenzhen</span>
+              <span className="about-institution">School of Management and Economics</span>
+              <span className="about-institution">The Chinese University of Hong Kong, Shenzhen</span>
             </p>
             <div className="profile-actions">
               <a
@@ -1020,14 +1020,16 @@ export function HomeIntroduction() {
               Hi, everyone! My name is <strong>Victor Xucheng Chen</strong>,
               also known as <strong>Victor Chen</strong> ({" "}
               <span lang="zh-Hans">陈绪成</span> in Chinese). I am currently
-              studying <strong>Economics Science</strong> at the School of
-              Management and Economics (SME), The Chinese University of Hong Kong,
-              Shenzhen.
+              studying <strong>Economics Science</strong> at the{" "}
+              <span className="about-institution">School of Management and Economics</span>{" "}
+              (SME), <span className="about-institution">The Chinese University of Hong Kong, Shenzhen</span>.
             </p>
             <p className="about-visits">
-              I also attended LSE Summer School in 2024, pursued summer research
-              at Cambridge in 2025, and spent the spring 2026 semester at UC
-              Berkeley through Berkeley Global Access.
+              I also attended <span className="about-institution">LSE</span>{" "}
+              Summer School in 2024, did summer research at{" "}
+              <span className="about-institution">Cambridge</span> in 2025,
+              and spent the spring 2026 semester at{" "}
+              <span className="about-institution">UC Berkeley</span> as an exchange student.
             </p>
           </div>
           <div className="about-body">
