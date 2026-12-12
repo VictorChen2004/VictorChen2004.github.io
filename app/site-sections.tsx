@@ -727,8 +727,9 @@ const honors = [
   {
     year: "2025",
     title: "China National Scholarship",
-    displayTitle: "国家奖学金",
-    highlight: {
+    displayTitle: "China National Scholarship",
+    translation: {
+      title: "国家奖学金",
       lang: "zh-Hans",
       note: "the highest national scholarship for undergraduates in China",
     },
@@ -924,8 +925,8 @@ const personSchema = {
         .filter(({ title }) => title === honor.title)
         .map(({ displayTitle, year }) => `${displayTitle} (${year})`);
     }
-    const label = honor.highlight
-      ? `${honor.title} (${honor.displayTitle})`
+    const label = honor.translation
+      ? `${honor.displayTitle} ${honor.translation.title}`
       : honor.displayTitle;
     const visibleStart = Math.max(Number(start), firstDisplayedHonorsYear);
     const visiblePeriod = visibleStart === Number(start) ? honor.year : `${visibleStart}–${end}`;
@@ -1280,12 +1281,11 @@ export function HonorsSection() {
               {group.items.map((honor) => (
                 <li className="honor-row" key={honor.title}>
                   <h4>
-                    {honor.highlight ? (
+                    {honor.translation ? (
                       <>
-                        <span className="honor-award-emphasis" lang={honor.highlight.lang}>
-                          {honor.displayTitle}
-                        </span>{" "}
-                        ({honor.highlight.note})
+                        {honor.displayTitle}{" "}
+                        <span lang={honor.translation.lang}>{honor.translation.title}</span>{" "}
+                        ({honor.translation.note})
                       </>
                     ) : honor.paperTitle ? (
                       honor.displayTitle.split(honor.paperTitle).flatMap((part, index) =>
