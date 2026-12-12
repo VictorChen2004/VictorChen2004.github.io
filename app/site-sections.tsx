@@ -1020,10 +1020,17 @@ export function HomeIntroduction() {
             also known as <strong>Victor Chen</strong> ({" "}
             <span lang="zh-Hans">陈绪成</span> in Chinese). I am currently
             studying <strong>Economics Science</strong> at the School of
-            Management and Economics, The Chinese University of Hong Kong,
+            Management and Economics (SME), The Chinese University of Hong Kong,
             Shenzhen.
           </p>
           <div className="about-body">
+            <p>
+              Alongside my studies at CUHK-Shenzhen, I attended the London
+              School of Economics (LSE) Summer School in 2024, participated in a
+              summer research programme at the University of Cambridge in 2025,
+              and spent the spring 2026 semester at UC Berkeley through Berkeley
+              Global Access.
+            </p>
             <p>
               My research interests currently lie in{" "}
               <strong>applied microeconomics</strong> and{" "}
@@ -1263,6 +1270,14 @@ export function ResearchSection() {
   );
 }
 
+function renderHonorText(text: string) {
+  return text.split(/(\bhighest\b)/gi).map((part, index) =>
+    index % 2 === 1
+      ? <span className="honor-award-emphasis" key={index}>{part}</span>
+      : part,
+  );
+}
+
 export function HonorsSection() {
   return (
     <section className="honors-section" id="honors" aria-labelledby="honors-title">
@@ -1289,7 +1304,7 @@ export function HonorsSection() {
                       <>
                         {honor.displayTitle}{" "}
                         <span lang={honor.translation.lang}>{honor.translation.title}</span>{" "}
-                        ({honor.translation.note})
+                        ({renderHonorText(honor.translation.note)})
                       </>
                     ) : honor.paperTitle ? (
                       honor.displayTitle.split(honor.paperTitle).flatMap((part, index) =>
@@ -1300,7 +1315,7 @@ export function HonorsSection() {
                               part,
                             ],
                       )
-                    ) : honor.displayTitle}
+                    ) : renderHonorText(honor.displayTitle)}
                   </h4>
                 </li>
               ))}

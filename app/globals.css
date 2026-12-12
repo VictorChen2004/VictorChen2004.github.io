@@ -1101,7 +1101,7 @@ summary:focus-visible {
 
 .home-honors > .honors-section {
   margin: 0 auto;
-  max-width: 960px;
+  max-width: 1040px;
 }
 
 .honors-section {
@@ -1114,7 +1114,7 @@ summary:focus-visible {
 .honors-heading h2 {
   color: var(--brown-deep);
   font-family: var(--honors-serif);
-  font-size: clamp(1.6rem, 2.3vw, 2rem);
+  font-size: clamp(1.75rem, 2.5vw, 2.2rem);
   font-weight: 400;
   letter-spacing: -0.045em;
   line-height: 1.15;
@@ -1144,7 +1144,7 @@ summary:focus-visible {
 .honor-year-group > h3 {
   color: var(--brown);
   font-family: var(--honors-serif);
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   font-variant-numeric: tabular-nums;
   font-weight: 700;
   line-height: 1.35;
@@ -1165,7 +1165,7 @@ summary:focus-visible {
 .honor-row h4 {
   color: var(--ink);
   font-family: var(--honors-serif);
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   font-weight: 400;
   line-height: 1.4;
   margin: 0;
@@ -1176,7 +1176,7 @@ summary:focus-visible {
   text-underline-offset: 0.18em;
 }
 
-@media (min-width: 1070px) {
+@media (min-width: 1100px) {
   .honor-row-single-line h4 {
     white-space: nowrap;
   }
