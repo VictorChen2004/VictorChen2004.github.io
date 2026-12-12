@@ -982,7 +982,7 @@ export function HomeIntroduction() {
               alt="Portrait of Victor Xucheng Chen"
               width="1200"
               height="1600"
-              sizes="(max-width: 620px) 150px, (max-width: 900px) 200px, 300px"
+              sizes="(max-width: 620px) 150px, (max-width: 900px) 200px, 320px"
               priority
             />
             <p className="profile-name">Victor Xucheng Chen</p>
@@ -1015,22 +1015,22 @@ export function HomeIntroduction() {
             About
           </p>
           <h1 id="hero-title">Nice to meet you here!</h1>
-          <p className="about-intro">
-            Hi, everyone! My name is <strong>Victor Xucheng Chen</strong>,
-            also known as <strong>Victor Chen</strong> ({" "}
-            <span lang="zh-Hans">陈绪成</span> in Chinese). I am currently
-            studying <strong>Economics Science</strong> at the School of
-            Management and Economics (SME), The Chinese University of Hong Kong,
-            Shenzhen.
-          </p>
-          <div className="about-body">
+          <div className="about-intro">
             <p>
-              Alongside my studies at CUHK-Shenzhen, I attended the London
-              School of Economics (LSE) Summer School in 2024, participated in a
-              summer research programme at the University of Cambridge in 2025,
-              and spent the spring 2026 semester at UC Berkeley through Berkeley
-              Global Access.
+              Hi, everyone! My name is <strong>Victor Xucheng Chen</strong>,
+              also known as <strong>Victor Chen</strong> ({" "}
+              <span lang="zh-Hans">陈绪成</span> in Chinese). I am currently
+              studying <strong>Economics Science</strong> at the School of
+              Management and Economics (SME), The Chinese University of Hong Kong,
+              Shenzhen.
             </p>
+            <p className="about-visits">
+              I also attended LSE Summer School in 2024, pursued summer research
+              at Cambridge in 2025, and spent the spring 2026 semester at UC
+              Berkeley through Berkeley Global Access.
+            </p>
+          </div>
+          <div className="about-body">
             <p>
               My research interests currently lie in{" "}
               <strong>applied microeconomics</strong> and{" "}
@@ -1043,14 +1043,6 @@ export function HomeIntroduction() {
               mind — I do not rule out the possibility of pursuing other
               topics, and I am still actively exploring where my long-term
               intellectual home will be.
-            </p>
-            <p>
-              On a more personal note, I identify as a feminist and an
-              existentialist, believing firmly in human rights, individual
-              dignity, and freedom from oppression. Outside of academics, I
-              enjoy English debate, and I love music — especially Charli XCX
-              and Lexie Liu, two artists who have shaped my perspective on
-              creativity, identity, and self-expression.
             </p>
             <p>
               Finally, every scholar, mentor, and collaborator mentioned on
@@ -1271,7 +1263,7 @@ export function ResearchSection() {
 }
 
 function renderHonorText(text: string) {
-  return text.split(/(\bhighest\b)/gi).map((part, index) =>
+  return text.split(/(\bhighest\b|\bTop-0\.5%)/gi).map((part, index) =>
     index % 2 === 1
       ? <span className="honor-award-emphasis" key={index}>{part}</span>
       : part,
