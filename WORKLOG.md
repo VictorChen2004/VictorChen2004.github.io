@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-12 — Codex (gpt-6.2-sol) — Compact honors list
+
+- **Request:** Remove or reduce the vertical space between award rows in the screenshot.
+- **Done:** In `app/globals.css`, reduced awards and year-label vertical padding from 0.65rem to 0.2rem per side. Tightened title line height from 1.65 to 1.4 and year-label line height from 1.5 to 1.35. Kept identical row text, order, year groups and no bullets or dividers. Updated README and CHANGELOG.
+- **Results:** Lint, TypeScript, and static build passed; all 27 exported award rows and 36 public assets are byte-identical to the preceding release. Source `5e1a8a7` and static `5682ec29c9ff966638991e4c74e0aa437c658ded` pushed; Pages run `48984204829` succeeded. Live HTML and stylesheet confirm 27 entries, 0.2rem padding per side, and 1.4 title line height.
+- **Decisions & why:** Reduce padding and wrapped-title leading without changing type size, preserving a little separation for scanning.
+- **Problems & caveats:** Browser measurement timed out; verified the live markup and CSS directly with curl. No separate narrow-screen visual measurement; the responsive grid and wrapping rules were left unchanged.
+- **Next steps / handoff:** Live; no required follow-up.
+- **Cleanup:** Returned the temporary build/deploy folder to recoverable Trash at `~/.Trash/victor-site-academic.Ud41Ff`. No original or public asset changed; obsolete generated paths are recoverable through Git. AGENTS/CLAUDE remain identical and unchanged.
+
 ### 2026-12-11 — Codex (gpt-6.2-sol) — Skills list bullets and alignment
 
 - **Request:** Add leading dots to the pictured toolkit, languages, and other interests; align them with the coursework above and publish promptly without repeated checks.

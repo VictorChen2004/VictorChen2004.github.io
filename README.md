@@ -7,6 +7,11 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
+The homepage Honors & Awards list uses compact spacing between entries and
+tighter line spacing for long titles. The same 27 unbulleted entries, year
+groups, and ordering are preserved. The update is live on GitHub Pages
+(`gh-pages` commit `5682ec2`).
+
 Current coursework and skills layout: the heading is bold “Selected Coursework & Skills”,
 without the former Academic preparation eyebrow. The regular-weight line
 directly below reads “I earned a 4.0/4.0 in all major courses.” Research tools

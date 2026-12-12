@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-12
+
+- Tightened spacing between Honors & Awards entries and within wrapped titles,
+  without changing award text, year groups, or order.
+
 ## 2026-12-11
 
 - Added coursework-style leading bullets to all toolkit, language, and
