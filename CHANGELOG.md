@@ -2,6 +2,8 @@
 
 ## 2026-12-12
 
+- Spelled out the visiting university names and limited the introductory
+  underlines to those names.
 - Underlined the institution names in the homepage introduction and sidebar,
   simplified the Cambridge and Berkeley wording, and used sans-serif type
   throughout the Contact strip.

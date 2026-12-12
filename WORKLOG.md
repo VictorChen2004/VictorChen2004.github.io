@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-12 — Codex (gpt-6.2-sol) — Full visiting university names
+
+- **Request:** Remove the underlines from School of Management and Economics (SME) and The Chinese University of Hong Kong, Shenzhen; spell out and underline the visiting institutions.
+- **Done:** In `app/site-sections.tsx`, restored plain home affiliations in both the introduction and the sidebar. Spelled out London School of Economics and Political Science, University of Cambridge, and University of California, Berkeley, with the existing decorative underlines applied to those three names only. Kept dates and exchange wording.
+- **Results:** Lint, TypeScript and static export passed. Exact export checks confirm the three underlined names, unaltered contact/awards/coursework sections and all 36 unchanged public assets. Source `96830dd`, static `87ed5461ab46f21feb4644398373e7f973fcc8e0`, Pages run `48988555218`.
+- **Decisions & why:** Kept articles and punctuation outside the underlines, and limited scope to the introduction and sidebar to preserve the rest of the site.
+- **Problems & caveats:** File moves remain stalled from the previous work. Reused the existing staged build without attempting another directory move.
+- **Next steps / handoff:** Pages run `48988555218` succeeded. Live HTML and CSS confirmed the three underlined full names and plain home affiliations. No website follow-up required.
+- **Cleanup:** No new temporary directory. Reused `/tmp/victor-exchange-release.8Vdsoa`; leave it in place while the already-issued system move is unresolved, then recheck both paths before cleanup. No original or public assets removed.
+
 ### 2026-12-12 — Codex (gpt-6.2-sol) — Exchange wording and contact font
 
 - **Request:** Replace “through Berkeley Global Access” with “as an exchange student,” replace “pursued,” underline the institutions, and avoid Times New Roman in the pictured contact strip.

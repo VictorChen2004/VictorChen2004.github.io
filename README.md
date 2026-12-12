@@ -8,11 +8,13 @@ Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
 The homepage introduction names the School of Management and Economics (SME).
-Its second paragraph briefly covers LSE Summer School in 2024, Cambridge summer
-research in 2025, and the spring 2026 semester at UC Berkeley as an exchange
-student. School and university names within the introduction and sidebar are
-underlined. The opening uses Georgia, a wider desktop layout, and larger type,
-with a compact mixed-case Economics Science label in the profile column.
+Its second paragraph briefly covers summer school at the London School of
+Economics and Political Science in 2024, summer research at the University of
+Cambridge in 2025, and a spring 2026 exchange semester at the University of
+California, Berkeley. Only the three visiting institution names are underlined;
+the home school and university remain plain. The opening uses Georgia, a wider
+desktop layout, and larger type, with a compact mixed-case Economics Science
+label in the profile column.
 The Contact strip uses Arial/Helvetica for both the invitation and email line.
 
 The homepage Honors & Awards list shows 24 unbulleted entries for 2024–2026;
@@ -24,8 +26,8 @@ Paper titles and the word “highest” are underlined. The National Scholarship
 uses both its English and Chinese names, neither underlined.
 The SME Academic Performance Scholarship reads underlined Top-0.5% in 2026 and
 Top-2% in 2024 and 2025. The Cambridge Best Paper entry stays on one line on wide
-screens and wraps naturally on narrow screens. The homepage update is live on
-GitHub Pages (`gh-pages` commit `dd6cee5`).
+screens and wraps naturally on narrow screens. The latest homepage update is
+live on GitHub Pages (`gh-pages` commit `87ed546`).
 
 Current coursework and skills layout: the heading is bold “Selected Coursework & Skills”,
 without the former Academic preparation eyebrow. The regular-weight line
