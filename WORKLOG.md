@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-12 — Codex (gpt-6.2-sol) — Academic visits and award sizing
+
+- **Request:** Add (SME) after the school name and connect it to LSE in summer 2024, Cambridge in summer 2025, and a spring 2026 semester at Berkeley. Make the awards section a little larger and underline every “highest” in it.
+- **Done:** In `app/site-sections.tsx`, kept the school name intact and added a short paragraph beginning “Alongside my studies at CUHK-Shenzhen”. Used Berkeley Global Access, not a research appointment. Underlined the word “highest” in both existing award descriptions with no wording changes. In `app/globals.css`, increased the centered award panel from 960px to 1040px and slightly increased the title, year, and body sizes; kept Times New Roman, year-only bold and paper underlines.
+- **Results:** Lint and static build passed; export confirms the three visits, exactly two new underline spans, all 24 unchanged award texts, and 36 unchanged public assets. Source `57b2c52`, static `4d76cc0de3fe6fd95f8b9e118a4aa290c6216c35`, Pages run `48986437792`.
+- **Decisions & why:** Kept the visits in a separate short paragraph to preserve the introduction's hierarchy. Set the Cambridge single-line threshold to 1100px to fit the slightly larger text.
+- **Problems & caveats:** No build errors. Verification uses the final export and a live stylesheet check, without a repeated device sweep.
+- **Next steps / handoff:** Pages run `48986437792` succeeded; live HTML confirmed the affiliation, visit dates and both underlines, and the live stylesheet confirmed the centered 1040px panel. No required follow-up.
+- **Cleanup:** Returned the reused temporary build/deploy folder to recoverable Trash at `~/.Trash/victor-site-academic.Ud41Ff`. No original or public asset removed; AGENTS/CLAUDE unchanged.
+
 ### 2026-12-12 — Codex (gpt-6.2-sol) — Cambridge wording, university qualifier, and Times New Roman
 
 - **Request:** Use “Best Paper in Cambridge Summer Research Programme (for Beyond Patents: R&D, Capital, and the Productivity Puzzle)” without a break; write the university award qualifier as “the university’s highest student award”; switch the awards typography to Times New Roman.

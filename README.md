@@ -7,17 +7,21 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
+The homepage introduction names the School of Management and Economics (SME)
+and notes summer study at LSE in 2024, summer research at Cambridge in 2025,
+and a spring 2026 semester at UC Berkeley through Berkeley Global Access.
+
 The homepage Honors & Awards list shows 24 unbulleted entries for 2024–2026;
 the original 2023 records remain in the source. Year labels sit beside their
 first entries, with compact rows and a small gap between years. Award
-text uses Times New Roman and is left-aligned within a centered 960px panel;
+text uses Times New Roman and is left-aligned within a centered 1040px panel;
 only the year labels are bold within the list. Qualifiers use parentheses.
-Paper titles are underlined;
-the National Scholarship uses English and Chinese without an underline.
+Paper titles and the word “highest” are underlined. The National Scholarship
+uses both its English and Chinese names, neither underlined.
 The SME Academic Performance Scholarship reads Top-0.5% in 2026 and Top-2%
 in 2024 and 2025. The Cambridge Best Paper entry stays on one line on wide
 screens and wraps naturally on narrow screens. The update is live on GitHub
-Pages (`gh-pages` commit `32324ae`).
+Pages (`gh-pages` commit `4d76cc0`).
 
 Current coursework and skills layout: the heading is bold “Selected Coursework & Skills”,
 without the former Academic preparation eyebrow. The regular-weight line

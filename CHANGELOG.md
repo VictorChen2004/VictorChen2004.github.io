@@ -2,6 +2,9 @@
 
 ## 2026-12-12
 
+- Added SME and the LSE, Cambridge, and Berkeley study timeline to the homepage
+  introduction. Slightly enlarged Honors & Awards and underlined both instances
+  of “highest”.
 - Set Honors & Awards in Times New Roman, kept the Cambridge Best Paper
   entry on one line on wide screens, and updated the Cambridge and University
   Excellent Student Award labels.
