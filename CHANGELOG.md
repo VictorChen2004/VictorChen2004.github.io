@@ -2,6 +2,10 @@
 
 ## 2026-12-12
 
+- Made the homepage opening wider and more readable, shortened the study
+  timeline into its second paragraph, and removed the personal-note paragraph.
+  Tightened the Economics Science profile label and underlined Top-0.5%
+  in the 2026 award.
 - Added SME and the LSE, Cambridge, and Berkeley study timeline to the homepage
   introduction. Slightly enlarged Honors & Awards and underlined both instances
   of “highest”.

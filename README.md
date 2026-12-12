@@ -7,9 +7,11 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
-The homepage introduction names the School of Management and Economics (SME)
-and notes summer study at LSE in 2024, summer research at Cambridge in 2025,
-and a spring 2026 semester at UC Berkeley through Berkeley Global Access.
+The homepage introduction names the School of Management and Economics (SME).
+Its second paragraph briefly covers LSE Summer School in 2024, Cambridge summer
+research in 2025, and the spring 2026 semester at UC Berkeley through Berkeley
+Global Access. The opening uses Georgia, a wider desktop layout, and larger
+type, with a compact mixed-case Economics Science label in the profile column.
 
 The homepage Honors & Awards list shows 24 unbulleted entries for 2024–2026;
 the original 2023 records remain in the source. Year labels sit beside their
@@ -18,10 +20,10 @@ text uses Times New Roman and is left-aligned within a centered 1040px panel;
 only the year labels are bold within the list. Qualifiers use parentheses.
 Paper titles and the word “highest” are underlined. The National Scholarship
 uses both its English and Chinese names, neither underlined.
-The SME Academic Performance Scholarship reads Top-0.5% in 2026 and Top-2%
-in 2024 and 2025. The Cambridge Best Paper entry stays on one line on wide
-screens and wraps naturally on narrow screens. The update is live on GitHub
-Pages (`gh-pages` commit `4d76cc0`).
+The SME Academic Performance Scholarship reads underlined Top-0.5% in 2026 and
+Top-2% in 2024 and 2025. The Cambridge Best Paper entry stays on one line on wide
+screens and wraps naturally on narrow screens. The latest homepage update is
+live on GitHub Pages (`gh-pages` commit `403967c`).
 
 Current coursework and skills layout: the heading is bold “Selected Coursework & Skills”,
 without the former Academic preparation eyebrow. The regular-weight line
@@ -224,8 +226,8 @@ internal verification and handoff details.
   32–46px, regular body text is 16px, and content is capped at 1120px
   (Research, the Experience category directory, and Materials use a 1120px
   desktop column, with the previous 960px cap below a 1100px viewport).
-  The introductory portrait is 300px wide on desktop and 150px on phones;
-  the red opening heading is slightly larger than other section titles.
+  The introductory portrait is 320px wide on desktop and 150px on phones;
+  the red opening heading is larger than other section titles.
   The profile column keeps the portrait, English name with the smaller
   “陈绪成（he/him/his）” line, affiliation, and one
   “Available Public CV” button with its version beneath it. Its former

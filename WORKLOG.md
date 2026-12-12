@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-12 — Codex (gpt-6.2-sol) — Homepage opening and profile typography
+
+- **Request:** Remove the personal-note paragraph, identify the current font, enlarge the homepage opening, shorten the visit paragraph and keep it with the intro as paragraph two. Underline Top-0.5% and make the left-column Economics Science label more compact.
+- **Done:** In `app/site-sections.tsx`, grouped the first two paragraphs above the same rule, shortened the visits without changing their dates or programmes, removed only the requested paragraph, and reused the award underline for Top-0.5%. In `app/globals.css`, kept Georgia with Times New Roman fallback for the opening, widened the desktop frame to 1180px, set the portrait to 320px on desktop, enlarged the title and narrative text with modest phone sizes, and set the sidebar label in compact mixed-case Georgia with tighter affiliation spacing.
+- **Results:** Lint, TypeScript, and static builds passed. Export checks confirm both introductory paragraphs, absence of the personal note, the sole new underline on the 2026 percentage, preserved other award texts, and all 36 public assets unchanged. Source `e7076e3`/`4610f83`; static `66cd194`/`4d53968` superseded by `403967c12e9faa02a0a62f97fd066b7964562f69`; Pages run `48987100111`.
+- **Decisions & why:** Enlarged the opening specifically, preserving the rest of the site. Used the supplied “second paragraph” instruction and moved its divider below both intro paragraphs. Kept phone photo size unchanged. Typography changes to the left sidebar did not change the right content.
+- **Problems & caveats:** No build errors. Font choice is Georgia where available, with system fallbacks.
+- **Next steps / handoff:** Pages run `48987100111` succeeded. Live HTML/CSS confirms the shorter second paragraph, absence of the personal note, enlarged Georgia opening, compact label and the 2026 percentage underline. No required follow-up.
+- **Cleanup:** Returned the temporary build/deploy folder to recoverable Trash at `~/.Trash/victor-site-academic.Ud41Ff`. No original or public file changed. AGENTS/CLAUDE remain identical and unchanged.
+
 ### 2026-12-12 — Codex (gpt-6.2-sol) — Academic visits and award sizing
 
 - **Request:** Add (SME) after the school name and connect it to LSE in summer 2024, Cambridge in summer 2025, and a spring 2026 semester at Berkeley. Make the awards section a little larger and underline every “highest” in it.
