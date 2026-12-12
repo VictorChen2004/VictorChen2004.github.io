@@ -1129,15 +1129,21 @@ summary:focus-visible {
 }
 
 .honor-year-group {
+  align-items: baseline;
+  column-gap: 0.5rem;
   display: grid;
-  gap: 0 1.5rem;
-  grid-template-columns: 115px minmax(0, 1fr);
+  grid-template-columns: 3.15rem minmax(0, 1fr);
+}
+
+.honor-year-group + .honor-year-group {
+  margin-top: 0.75rem;
 }
 
 .honor-year-group > h3 {
   color: var(--brown);
   font-family: var(--serif);
   font-size: 1.1rem;
+  font-variant-numeric: tabular-nums;
   font-weight: 700;
   line-height: 1.35;
   margin: 0;
@@ -1950,7 +1956,6 @@ footer .footer-links {
   }
 
   .experience-card,
-  .honor-year-group,
   .coursework-grid,
   .skills-band,
   .course-buttons {
@@ -1994,10 +1999,6 @@ footer .footer-links {
 
   .experience-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .honor-year-group {
-    gap: 0;
   }
 
   .course-buttons a {
