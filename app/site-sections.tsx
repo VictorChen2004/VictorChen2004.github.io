@@ -738,7 +738,7 @@ const honors = [
   {
     year: "2025",
     title: "Excellent Student Award",
-    displayTitle: "University Excellent Student Award (one of the university’s highest student honors)",
+    displayTitle: "University Excellent Student Award (top-tier university honor for students)",
     detail: "CUHK-Shenzhen · University Honors",
   },
   {
