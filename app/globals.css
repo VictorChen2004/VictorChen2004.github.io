@@ -1105,6 +1105,7 @@ summary:focus-visible {
 }
 
 .honors-section {
+  --honors-serif: "Times New Roman", Times, serif;
   background: var(--cream);
   margin: 2rem 0;
   padding: 1.5rem;
@@ -1112,7 +1113,7 @@ summary:focus-visible {
 
 .honors-heading h2 {
   color: var(--brown-deep);
-  font-family: var(--serif);
+  font-family: var(--honors-serif);
   font-size: clamp(1.6rem, 2.3vw, 2rem);
   font-weight: 400;
   letter-spacing: -0.045em;
@@ -1121,6 +1122,7 @@ summary:focus-visible {
 }
 
 .honors-heading .eyebrow {
+  font-family: var(--honors-serif);
   margin-bottom: 0.65rem;
 }
 
@@ -1141,7 +1143,7 @@ summary:focus-visible {
 
 .honor-year-group > h3 {
   color: var(--brown);
-  font-family: var(--serif);
+  font-family: var(--honors-serif);
   font-size: 1.1rem;
   font-variant-numeric: tabular-nums;
   font-weight: 700;
@@ -1162,7 +1164,7 @@ summary:focus-visible {
 
 .honor-row h4 {
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--honors-serif);
   font-size: 1.05rem;
   font-weight: 400;
   line-height: 1.4;
@@ -1176,7 +1178,6 @@ summary:focus-visible {
 
 @media (min-width: 1070px) {
   .honor-row-single-line h4 {
-    font-size: 1rem;
     white-space: nowrap;
   }
 }
