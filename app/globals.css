@@ -1139,9 +1139,8 @@ summary:focus-visible {
   font-family: var(--serif);
   font-size: 1.1rem;
   font-weight: 700;
-  line-height: 1.5;
+  line-height: 1.35;
   margin: 0;
-  padding: 0.65rem 0;
 }
 
 .honor-year-list {
@@ -1150,9 +1149,9 @@ summary:focus-visible {
   padding: 0;
 }
 
+.honor-year-group > h3,
 .honor-row {
-  line-height: 1.65;
-  padding: 0.65rem 0;
+  padding: 0.2rem 0;
 }
 
 .honor-row h4 {
@@ -1160,6 +1159,7 @@ summary:focus-visible {
   font-family: var(--serif);
   font-size: 1.05rem;
   font-weight: 700;
+  line-height: 1.4;
   margin: 0;
 }
 
