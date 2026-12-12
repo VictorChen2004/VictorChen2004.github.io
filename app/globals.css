@@ -1174,6 +1174,13 @@ summary:focus-visible {
   text-underline-offset: 0.18em;
 }
 
+@media (min-width: 1070px) {
+  .honor-row-single-line h4 {
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+}
+
 .coursework-section {
   color: var(--ink);
   margin: 2rem 0 0;

@@ -738,7 +738,7 @@ const honors = [
   {
     year: "2025",
     title: "Excellent Student Award",
-    displayTitle: "University Excellent Student Award (top-tier university honor for students)",
+    displayTitle: "University Excellent Student Award (the university’s highest student award)",
     detail: "CUHK-Shenzhen · University Honors",
   },
   {
@@ -756,8 +756,9 @@ const honors = [
   {
     year: "2025",
     title: "Best Paper — Cambridge Summer Research Programme",
-    displayTitle: "Cambridge Summer Research Programme (Best Paper for Beyond Patents: R&D, Capital, and the Productivity Puzzle)",
+    displayTitle: "Best Paper in Cambridge Summer Research Programme (for Beyond Patents: R&D, Capital, and the Productivity Puzzle)",
     paperTitle: "Beyond Patents: R&D, Capital, and the Productivity Puzzle",
+    singleLineOnDesktop: true,
     detail:
       "Awarded for Beyond Patents: R&D, Capital, and the Productivity Puzzle",
   },
@@ -1279,7 +1280,10 @@ export function HonorsSection() {
             <h3 id={`honor-year-${index}`}>{group.year}:</h3>
             <ul className="honor-year-list">
               {group.items.map((honor) => (
-                <li className="honor-row" key={honor.title}>
+                <li
+                  className={honor.singleLineOnDesktop ? "honor-row honor-row-single-line" : "honor-row"}
+                  key={honor.title}
+                >
                   <h4>
                     {honor.translation ? (
                       <>
