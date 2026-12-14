@@ -7,6 +7,14 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
+The Research page labels downloadable files by type. Selected Writing links
+to the full *When Structure Beats Flexibility* paper. Working Papers links
+to a five-page *Factory Parents, Classroom Outcomes* research overview, not
+the full manuscript. Work in Progress links to the presentation slides for
+*The Downside of Digital Progress? Broadband Expansion and Crime in China*.
+The three PDFs are in `public/papers/` and live on GitHub Pages
+(`gh-pages` commit `5a26b41`).
+
 The homepage introduction names the School of Management and Economics (SME).
 Its second paragraph briefly covers summer school at the London School of
 Economics and Political Science in 2024, summer research at the University of

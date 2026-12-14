@@ -1,5 +1,11 @@
 # Change Log
 
+## 2026-12-14
+
+- Added three Research PDF links: Paper, Research Overview, and Slides.
+  Updated the broadband project's entry to match the presentation and used
+  mixed-case resource labels alongside the existing details control.
+
 ## 2026-12-12
 
 - Spelled out the visiting university names and limited the introductory

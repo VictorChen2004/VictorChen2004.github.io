@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-14 — Codex — Three Research PDFs and resource labels
+
+- **Request:** Upload the corrected full paper, a short research overview, and presentation slides to matching website entries, with clean filenames and academic resource indicators. Victor superseded the initial International Power TeX with `When_Structure_Beats_Flexibility.pdf`; the TeX was not used or published.
+- **Done:** Linked `public/papers/when-structure-beats-flexibility-paper.pdf` under Selected Writing, `factory-parents-classroom-outcomes-overview.pdf` under Working Papers, and `the-downside-of-digital-progress-slides.pdf` under Work in Progress. The last entry now uses the title and Broadband China pilot design from the supplied slides rather than the old 4G description. No new authorship claim was inferred from the slide acknowledgments. In `app/globals.css`, used mixed case for research resource labels. Files remain distinct, not merged.
+- **Results:** PDF covers visually checked. Public Bitcoin copy has all 33 pages and only the cover student ID removed from the PDF content, not masked; the rest of the extracted text is unchanged after whitespace normalization. The overview and slide copies match their originals byte for byte (5 and 79 pages). Lint, TypeScript and static export passed. All three card-to-file mappings and 36 existing assets verified; desktop 1280px and mobile 320px show visible links with no overflow. Source `abe36d9`; static `5a26b417a81b680f44ca603ed489891abfab539e`.
+- **Decisions & why:** Short labels by file type, following the distinction between papers and supporting material on [Stefanie Stantcheva’s Research](https://www.stefanie-stantcheva.com/research/) and [Matthew Gentzkow’s Research](https://matthewgentzkow.com/papers/). The CEPS overview covers parental engagement; it is not a replacement manuscript.
+- **Problems & caveats:** Initial remote clones stalled; a local cached deployment clone was fast-forwarded to exact live head `87ed546` before staging. No original inputs or existing public assets removed.
+- **Next steps / handoff:** GitHub Pages run `49250787531` succeeded at the exact static commit. Live Research HTML had all three resource links; each PDF URL returned HTTP 200, application/pdf and the expected content length. Full live transfers were slow and no full live checksum is claimed. No required follow-up.
+- **Cleanup:** Stopped the local preview and moved the owned temporary checkout, build, cover previews, and partial clone to recoverable Trash (`~/.Trash/victor-website-papers.tfOJpE`). AGENTS and CLAUDE unchanged.
+
 ### 2026-12-12 — Codex (gpt-6.2-sol) — Full visiting university names
 
 - **Request:** Remove the underlines from School of Management and Economics (SME) and The Chinese University of Hong Kong, Shenzhen; spell out and underline the visiting institutions.
