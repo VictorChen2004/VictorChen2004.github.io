@@ -53,7 +53,10 @@ const researchProjects: ResearchProject[] = [
       "We study how exposure to classmates from manufacturing and production-worker families affects academic achievement in urban Chinese middle schools. Using the random assignment of students to classrooms within school-grade cohorts in the China Education Panel Survey (CEPS), we find that a ten-percentage-point increase in the share of peers with production-worker parents reduces standardized academic scores by approximately 0.21 standard deviations.",
       "The effect is robust across specifications and appears in mathematics, Chinese, and English. Parent questionnaire data show declines in engagement with children’s friendship networks, inter-family connections, peer-relationship communication, school discussion, confidence in children’s academic futures, and parent-initiated teacher contact.",
       "Parents in classrooms with more working-class families also report lower evaluations of the educational environment. Falsification tests using business and service-sector workers yield null effects, pointing to the role of occupationally shaped social-capital networks in educational inequality.",
+      "The linked five-page overview focuses on school discussions at home and parent-initiated contact with teachers.",
     ],
+    href: "/papers/factory-parents-classroom-outcomes-overview.pdf",
+    linkLabel: "Research Overview",
   },
   {
     category: "Working paper",
@@ -127,18 +130,18 @@ const researchProjects: ResearchProject[] = [
   {
     category: "Work in progress",
     year: "Sep 2026–present",
-    title: "Mobile Internet and Crime: Evidence from China’s 4G Rollout",
-    role: "Working Paper · Undergraduate Author",
-    collaborators: "With Dr. Chenxuan Chen, Peking University",
+    title: "The Downside of Digital Progress? Broadband Expansion and Crime in China",
+    role: "Work in Progress · Research Presentation",
     location: "Shenzhen, China",
     highlight:
-      "The project links China’s staggered 4G rollout to criminal-conviction records to study how mobile internet access changes local crime.",
+      "Using the staggered Broadband China pilots, this study examines how broadband expansion affects recorded crime and how reporting, investigation, and case progression contribute to that measure.",
     details: [
-      "Exploit the staggered rollout of 4G base stations across Chinese cities and counties in a difference-in-differences framework to identify the causal effect of mobile internet access on local crime rates.",
-      "Construct a panel dataset linking 4G infrastructure deployment records with criminal-conviction data from PKU LawSec (北大法宝), a comprehensive repository of Chinese court judgments.",
-      "Document heterogeneous effects across property crimes, violent offenses, and cyber-related criminal activity, alongside the overall relationship between expanded 4G coverage and local crime rates.",
-      "Investigate mechanisms including information diffusion, lower coordination costs among criminal networks, and the reallocation of economic opportunity.",
+      "Uses the timing of Broadband China pilot designation and links city-level data to criminal judgments from China Judgments Online.",
+      "Compares judgment-based crime rates with survey and administrative measures to distinguish changes in offending from changes in how cases enter the records.",
+      "Examines reporting, digital investigation, and court intake. The linked slides include the presentation and its appendix.",
     ],
+    href: "/papers/the-downside-of-digital-progress-slides.pdf",
+    linkLabel: "Slides",
   },
   {
     category: "Selected writing",
@@ -162,7 +165,7 @@ const researchProjects: ResearchProject[] = [
     category: "Selected writing",
     year: "Sep–Dec 2025",
     title:
-      "When Structure Beats Flexibility: A Comparative Study of Forecasting in Bitcoin Markets",
+      "When Structure Beats Flexibility: A Comparative Study of TGARCH and LSTM Forecasting in Bitcoin Markets",
     role: "Undergraduate Independent Research",
     collaborators: "Advisor: Prof. Haichun Ye, CUHK-Shenzhen",
     location: "Shenzhen, China",
@@ -173,6 +176,8 @@ const researchProjects: ResearchProject[] = [
       "Established key cryptocurrency-market stylized facts and implemented an ARMA–(T)GARCH selection and diagnostic pipeline using ADF tests, ARCH–LM tests, BIC-based selection, and post-estimation Q-statistics.",
       "Designed a transparent 500-day out-of-sample framework with identical information sets across models, showing that TGARCH’s predictive edge arises from explicitly structured conditional-variance dynamics, with the largest gains in volatility forecasting.",
     ],
+    href: "/papers/when-structure-beats-flexibility-paper.pdf",
+    linkLabel: "Paper",
   },
   {
     category: "Selected writing",

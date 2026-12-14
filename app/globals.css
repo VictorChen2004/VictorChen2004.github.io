@@ -728,6 +728,10 @@ summary:focus-visible {
   flex: none;
 }
 
+.project-actions .text-link-label {
+  text-transform: none;
+}
+
 .project-actions .project-details-toggle,
 .project-actions .text-link {
   font-size: 0.8125rem;
