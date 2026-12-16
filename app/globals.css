@@ -311,7 +311,7 @@ summary:focus-visible {
   margin: 0;
 }
 
-.about-intro .about-visits {
+.about-intro :is(.about-visits, .about-predoc) {
   font-size: 1.125rem;
   margin-top: 0.75rem;
 }
@@ -1947,7 +1947,7 @@ footer .footer-links {
     font-size: 1.125rem;
   }
 
-  .about-intro .about-visits,
+  .about-intro :is(.about-visits, .about-predoc),
   .about-body {
     font-size: 1.0625rem;
   }

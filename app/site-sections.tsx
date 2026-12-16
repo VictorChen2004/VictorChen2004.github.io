@@ -898,7 +898,7 @@ const personSchema = {
   alternateName: ["Victor Chen", "Xucheng Chen", "Chen Xucheng", "陈绪成"],
   url: SITE_URL,
   mainEntityOfPage: { "@id": `${SITE_URL}/#profile` },
-  image: `${SITE_URL}/xucheng-chen.jpg`,
+  image: `${SITE_URL}/victor-xucheng-chen-portrait-2026-12.jpg`,
   email: "mailto:xuchengchen@link.cuhk.edu.cn",
   jobTitle: "Economics Researcher and Student",
   description:
@@ -972,9 +972,8 @@ export function HomeIntroduction() {
     <p className="opportunity-note">
       <strong>Fall 2027</strong>
       <span>
-        I am preparing for PhD applications and predoctoral opportunities
-        in North America, and I warmly welcome advice, guidance, support,
-        and conversation.
+        I am deciding among predoctoral offers for Fall 2027 and welcome
+        advice and conversation.
       </span>
     </p>
     <section className="about-hero" id="about" aria-labelledby="hero-title">
@@ -983,10 +982,10 @@ export function HomeIntroduction() {
           <div className="profile-portrait">
             <Image
               className="profile-photo"
-              src="/xucheng-chen.jpg"
+              src="/victor-xucheng-chen-portrait-2026-12.jpg"
               alt="Portrait of Victor Xucheng Chen"
-              width="1200"
-              height="1600"
+              width="1168"
+              height="1460"
               sizes="(max-width: 620px) 150px, (max-width: 900px) 200px, 320px"
               priority
             />
@@ -1037,6 +1036,14 @@ export function HomeIntroduction() {
               and spent the spring 2026 semester at the{" "}
               <span className="about-institution">University of California, Berkeley</span>{" "}
               as an exchange student.
+            </p>
+            <p className="about-predoc">
+              I have received offers for predoctoral research positions starting
+              in Fall 2027 from the University of California, Berkeley, the
+              University of Chicago, Stanford University, MIT, and Yale
+              University. I am deciding which opportunity best fits my research
+              interests and would welcome advice and conversation as I make
+              that decision.
             </p>
           </div>
           <div className="about-body">

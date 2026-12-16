@@ -1,5 +1,10 @@
 # Change Log
 
+## 2026-12-16
+
+- Updated the homepage portrait and its search metadata. Added the Fall 2027
+  predoctoral offer update immediately after the visiting-study paragraph.
+
 ## 2026-12-14
 
 - Added three Research PDF links: Paper, Research Overview, and Slides.

@@ -7,6 +7,12 @@ It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
 Google Search signals.
 
+The homepage uses the December 2026 portrait at
+`public/victor-xucheng-chen-portrait-2026-12.jpg`. The profile image and
+sitemap point to it; the portrait frame and social sharing card are unchanged.
+After the visiting-study paragraph, the introduction notes the Fall 2027
+predoctoral offers and that a decision is still pending.
+
 The Research page labels downloadable files by type. Selected Writing links
 to the full *When Structure Beats Flexibility* paper. Working Papers links
 to a five-page *Factory Parents, Classroom Outcomes* research overview, not
