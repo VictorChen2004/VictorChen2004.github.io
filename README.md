@@ -11,7 +11,8 @@ The homepage uses the December 2026 portrait at
 `public/victor-xucheng-chen-portrait-2026-12.jpg`. The profile image and
 sitemap point to it; the portrait frame and social sharing card are unchanged.
 After the visiting-study paragraph, the introduction notes the Fall 2027
-predoctoral offers and that a decision is still pending.
+predoctoral offers and that a decision is still pending. This homepage
+update is live on GitHub Pages (`gh-pages` commit `9553382`).
 
 The Research page labels downloadable files by type. Selected Writing links
 to the full *When Structure Beats Flexibility* paper. Working Papers links

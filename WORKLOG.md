@@ -1,5 +1,15 @@
 # Internal Work Log
 
+### 2026-12-16 — Codex — Homepage portrait and Fall 2027 update
+
+- **Request:** Replace the homepage portrait with the attached photograph. After the visiting-study paragraph, add the five Fall 2027 predoctoral offers, the pending choice based on research interests, and an invitation for advice and conversation.
+- **Done:** Copied the supplied 1168×1460 JPEG without retouching to `public/victor-xucheng-chen-portrait-2026-12.jpg`. Updated the homepage and profile metadata in `app/site-sections.tsx`, the homepage entry in `app/sitemap.ts`, and the new paragraph's spacing in `app/globals.css`. Updated the opening banner to reflect the new status. The offer details are Victor's statement, not an independent verification of offer letters.
+- **Results:** Lint, TypeScript and static export passed. Local desktop (1280px) and mobile (320px) rendered the photo in the unchanged 320×426.7 and 150×200 frames with no horizontal overflow. The offer paragraph follows the visiting-study paragraph. No previous public assets changed. The live homepage and sitemap reference the new photograph, and the live JPEG matched the original bytes.
+- **Decisions & why:** Used a versioned image URL to avoid stale caches and retained the old image for existing direct links. Kept the original photo, social preview card and publications unchanged. No accepted offer or decision date was inferred.
+- **Problems & caveats:** The original dependency path on iCloud was slow; completed lint/build with the existing local dependency cache in an isolated staging directory.
+- **Next steps / handoff:** Source `e1f05c4`, static release `9553382`. GitHub Pages run [49783101391](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/49783101391) completed successfully. Update the paragraph and banner once there is a decision Victor wants to announce.
+- **Cleanup:** Stopped the preview and builders and moved the temporary checkout, build files and previews to recoverable Trash at `~/.Trash/victor-home-portrait.d3WgnW`. Source JPEG, existing assets and project rules were preserved.
+
 ### 2026-12-14 — Codex — Three Research PDFs and resource labels
 
 - **Request:** Upload the corrected full paper, a short research overview, and presentation slides to matching website entries, with clean filenames and academic resource indicators. Victor superseded the initial International Power TeX with `When_Structure_Beats_Flexibility.pdf`; the TeX was not used or published.
