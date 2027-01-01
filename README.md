@@ -2,7 +2,7 @@
 
 Live website: <https://victorchen2004.github.io>
 
-January 2, 2027: [published release](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/53179201642) (`gh-pages` commit `bd95279`).
+January 2, 2027: [published release](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/53181189890) (`gh-pages` commit `1765ece`).
 
 This is the complete source for Xucheng Chen's new academic personal website.
 It preserves the substance and warm brown visual identity of the original
@@ -15,7 +15,9 @@ sitemap point to it; the portrait frame and social sharing card are unchanged.
 The introduction announces the Fall 2027 Harvard predoctoral appointment.
 MIT and the University of Chicago are locations of the supervisor’s project.
 The annual honors list includes the UC Berkeley TSWI Research Grant and
-Ling College Self-Strength Award. The 32nd Undergraduate Research Award is listed under 2026, alongside the 31st, and both are credited to the paper *Who Moves Up?* Political Economy is a research interest.
+Ling College Self-Strength Award. The 32nd Undergraduate Research Award is listed under 2026, alongside the 31st, and both are credited to *Who Moves Up?*
+
+Political Economy is a research interest.
 
 The Research page labels downloadable files by type. Selected Writing links
 to the full *When Structure Beats Flexibility* paper. Working Papers links

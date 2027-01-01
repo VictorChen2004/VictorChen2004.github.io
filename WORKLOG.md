@@ -6,7 +6,8 @@
 - **Changes:** Updated the 2026 list and *Who Moves Up?* funding in `app/site-sections.tsx`. The owner’s existing editable record attributes the 31st and 32nd awards to this paper. Replaced `public/cv/xucheng-chen-cv-public-v2027-01-02.pdf` and versioned the homepage link to refresh the prior two-page download. Updated README and CHANGELOG.
 - **CV:** Both editions keep five pages of the November 27 format. The full edition and Word source remain offline. Checked the public PDF for phone, GPA, course grades, ranks, 12 links and both award references. No original applications or notes changed.
 - **Checks and staging:** Used an isolated npm build. ESLint and TypeScript passed. A fresh Git clone reported an HTTP/2 framing error; reused an isolated copy of the prior Git object store after verifying remote branch tips. No changes to network settings.
-- **Release and cleanup:** Export, live checks and disposition of the temporary checkout are recorded in the follow-up below.
+- **Release:** The webpack export passed at 1280px and 320px (27 honors rows, 32nd under 2026, joint credit, new CV link, all four routes). Fast-forward atomic push: source `c35c65b`, Pages `1765ece`. [Run 53181189890](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/53181189890) succeeded. Homepage, research and public PDF matched the export byte for byte. The actual ?v=ura32 link returned SHA-256 `35dbe81e97cae897968f27bb9945832ffd7ab70ac9874bf05b662ac5c4b97865`. No release pending.
+- **Cleanup:** Stopped loopback preview; build, proofs, scripts and disposable Git copy designated for recoverable Trash under vc-ura32.JrRDvpJS after this record is pushed. Keep the same layout in future updates. Check remote branch tips before publishing again.
 
 ### 2027-01-02 — Codex — Upcoming appointment, research and five IO notes
 
