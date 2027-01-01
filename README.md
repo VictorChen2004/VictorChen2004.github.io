@@ -2,6 +2,8 @@
 
 Live website: <https://victorchen2004.github.io>
 
+January 2, 2027: [published release](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/53179201642) (`gh-pages` commit `bd95279`).
+
 This is the complete source for Xucheng Chen's new academic personal website.
 It preserves the substance and warm brown visual identity of the original
 Google Sites website while introducing a cleaner editorial layout and stronger
