@@ -1,5 +1,14 @@
 # Change Log
 
+## 2027-01-02
+
+- Announced the forthcoming Harvard appointment, added Political Economy,
+  and updated awards and the public CV.
+- Moved the broadband paper to Working Papers, added both coauthors and
+  scholar links, simplified paper entries and updated research assistant dates.
+- Removed the Experience header divider. Replaced IO lectures 1–4 at their
+  existing URLs and added lecture 5 on cartels and tacit collusion.
+
 ## 2026-12-16
 
 - Updated the homepage portrait and its search metadata. Added the Fall 2027

@@ -1,5 +1,14 @@
 # Internal Work Log
 
+### 2027-01-02 — Codex — Upcoming appointment, research and five IO notes
+
+- **Request and scope:** Announce the Fall 2027 Harvard predoc, update projects, links and end dates, remove the Experience divider, publish all five original revised IO notes, and replace the public CV.
+- **Done:** Updated `app/site-sections.tsx`, `app/globals.css` and `app/sitemap.ts`. Named Harvard as the forthcoming appointment and MIT and Chicago as project locations, per the owner. Moved the broadband paper with Zhifan CHEN to Working Papers, kept the AI design with Zhuoxiang (Shawn) Zhou unexpanded and linked faculty and coauthor profiles. Removed paper role labels; added Political Economy. Yang and Weigel end Dec 2026; Wang is current.
+- **Materials:** The owner confirmed unabridged distribution, including the problem sets. Copied Version 2 of each note to `public/materials/advanced-io-lecture-01.pdf` through `-05.pdf`; refreshed the lecture 1 PNG with pdftoppm. Preserved the first four URLs and all originals. Full credentials and private CV materials stay outside the repository.
+- **CV and evidence:** The new two-page public PDF at `public/cv/xucheng-chen-cv-public-v2027-01-02.pdf` supersedes the August 2026 site copy (retained in history). The full editable CV stays offline. Added the owner-confirmed UC Berkeley TSWI grant and documented college Self-Strength Award, translated the education seminar title from its acceptance record, and separated the Curiosity award from the unrelated paper.
+- **Checks:** Verified five PDF copies with cmp, inspected the CV and its seven links, and checked for private contact and academic fields. Ran ESLint, TypeScript and a static export in an isolated dependency directory. Git transport recovered; use clean branch bases for publication.
+- **Status:** Awaiting final export and Pages verification.
+
 ### 2026-12-16 — Codex — Homepage portrait and Fall 2027 update
 
 - **Request:** Replace the homepage portrait with the attached photograph. After the visiting-study paragraph, add the five Fall 2027 predoctoral offers, the pending choice based on research interests, and an invitation for advice and conversation.

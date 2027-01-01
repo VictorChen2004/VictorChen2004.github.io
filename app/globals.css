@@ -645,7 +645,6 @@ summary:focus-visible {
   max-width: 980px;
 }
 
-.research-role,
 .research-collaborators,
 .research-advisor,
 .research-supervisor,
@@ -659,9 +658,16 @@ summary:focus-visible {
   margin-bottom: 1rem;
 }
 
-.research-role {
-  color: #000;
-  font-weight: 700;
+.scholar-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.scholar-link:hover,
+.scholar-link:focus-visible {
+  color: var(--ink);
 }
 
 .research-collaborators {
@@ -880,11 +886,9 @@ summary:focus-visible {
 
 .experience-heading {
   align-items: end;
-  border-bottom: 1px solid var(--brown-soft);
   display: grid;
   gap: 2rem;
   grid-template-columns: minmax(250px, 0.6fr) minmax(0, 1.4fr);
-  padding-bottom: 1.5rem;
 }
 
 .experience-heading .eyebrow {
@@ -954,6 +958,7 @@ summary:focus-visible {
 }
 
 .experience-groups {
+  border-top: 0;
   margin: 2rem auto 0;
   max-width: 960px;
 }

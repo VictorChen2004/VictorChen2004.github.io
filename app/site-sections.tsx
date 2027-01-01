@@ -4,16 +4,42 @@ import Link from "next/link";
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://victorchen2004.github.io";
 
+const scholarPages = {
+  "Bin Liu": "https://sme.cuhk.edu.cn/en/teacher/134",
+  "Emily Zheng": "https://sme.cuhk.edu.cn/en/teacher/158",
+  "Chuan Shi": "https://sds.cuhk.edu.cn/en/teacher/1777",
+  "Shaoshuang Yang": "https://sme.cuhk.edu.cn/en/teacher/2859",
+  "Myungun Kim": "https://www.econ.cam.ac.uk/people/academic/myungun-kim",
+  "Yangbo Song": "https://sme.cuhk.edu.cn/en/teacher/138",
+  "Haichun Ye": "https://sme.cuhk.edu.cn/en/teacher/172",
+  "Shirley Xiao": "https://hss.cuhk.edu.cn/en/teacher/419",
+  "David Y. Yang": "https://www.davidyyang.com/",
+  "Shaoda Wang": "https://harris.uchicago.edu/directory/shaoda-wang",
+  "Jonathan Weigel": "https://jonathanweigel.com/",
+  "Yueyuan Ma": "https://www.yueyuanma.com/",
+  "Jian Wang": "https://sme.cuhk.edu.cn/en/teacher/124",
+  "Jieshuang He": "https://sme.cuhk.edu.cn/en/teacher/151",
+  "Zhongchen Hu": "https://sme.cuhk.edu.cn/en/teacher/1546",
+  "Zhuoxiang (Shawn) Zhou": "https://www.shawn-zhou.com/"
+};
+
+function Scholar({ name }: { name: keyof typeof scholarPages }) {
+  return (
+    <a className="scholar-link" href={scholarPages[name]} target="_blank" rel="noreferrer">
+      {name}
+    </a>
+  );
+}
+
 type ResearchProject = {
   category: "Working paper" | "Work in progress" | "Selected writing";
   year: string;
   title: string;
-  role: string;
-  collaborators?: string;
+  collaborators?: React.ReactNode;
   location: string;
   note?: string;
   highlight: string;
-  details: string[];
+  details?: string[];
   href?: string;
   linkLabel?: string;
 };
@@ -23,8 +49,7 @@ const researchProjects: ResearchProject[] = [
     category: "Working paper",
     year: "Aug 2026–present",
     title: "Robust Trust with Multiple Advisers",
-    role: "Working Paper · Independent Research",
-    collaborators: "Supervised by Prof. Bin Liu, CUHK-Shenzhen",
+    collaborators: <>Supervised by Prof. <Scholar name="Bin Liu" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
     note: "Accepted by GBA AI Alliance Conference (GAAC 2026)",
     highlight:
@@ -42,11 +67,10 @@ const researchProjects: ResearchProject[] = [
     year: "Dec 2025–present",
     title:
       "Factory Parents, Classroom Outcomes: Occupational Networks and Peer Effects in Education",
-    role: "Working Paper · Independent Research",
-    collaborators: "Advisor: Prof. Emily Zheng, CUHK-Shenzhen",
+    collaborators: <>Advisor: Prof. <Scholar name="Emily Zheng" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
     note:
-      "Accepted by the 2nd Chinese Educational Year Seminar\nSupported by the 29th & 30th URA\nCuriosity Research Award",
+      "Accepted by the 2nd China Education Economics Seminar\nSupported by the 29th & 30th URA",
     highlight:
       "Using random classroom assignment, the study finds that a ten-percentage-point increase in peers from production-worker families reduces standardized academic scores by approximately 0.21 standard deviations.",
     details: [
@@ -62,8 +86,7 @@ const researchProjects: ResearchProject[] = [
     category: "Working paper",
     year: "May 2025–present",
     title: "Retail Money Flows and Stock Returns in China",
-    role: "Working Paper · Undergraduate Author",
-    collaborators: "With Prof. Chuan Shi, CUHK-Shenzhen",
+    collaborators: <>With Prof. <Scholar name="Chuan Shi" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
     highlight:
       "Chinese high-frequency data show robust stock-return predictability from small-order net inflows, including significant alpha after controlling for salient behavioral pricing factors.",
@@ -81,8 +104,7 @@ const researchProjects: ResearchProject[] = [
     year: "May 2025–present",
     title:
       "Who Moves Up? Entrepreneurial Risk Preferences and Small-Firm Trajectories",
-    role: "Working Paper · Undergraduate Author",
-    collaborators: "With Prof. Shaoshuang Yang, CUHK-Shenzhen",
+    collaborators: <>With Prof. <Scholar name="Shaoshuang Yang" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
     note: "Sponsored by the 31st Undergraduate Research Award (URA)",
     highlight:
@@ -98,8 +120,7 @@ const researchProjects: ResearchProject[] = [
     year: "Jun–Aug 2025",
     title:
       "Beyond Patents: R&D, Capital, and the Productivity Puzzle in Early-Stage High-Tech Firms",
-    role: "Working Paper · Undergraduate Independent Research",
-    collaborators: "Advisor: Prof. Myungun Kim, University of Cambridge",
+    collaborators: <>Advisor: Prof. <Scholar name="Myungun Kim" />, University of Cambridge</>,
     location: "Cambridge, United Kingdom (Remote)",
     note: "Best Paper · Cambridge Online Summer Research Programme 2025",
     highlight:
@@ -117,21 +138,16 @@ const researchProjects: ResearchProject[] = [
     year: "Aug 2026–present",
     title:
       "Who Gets Cut Out? Generative AI and the Reorganization of Knowledge Work inside Firms",
-    role: "Work in Progress · Undergraduate Author",
+    collaborators: <>With <Scholar name="Zhuoxiang (Shawn) Zhou" /></>,
     location: "Shenzhen, China",
     highlight:
       "A China-first research design asks whether generative AI compresses organizational handoffs and reorganizes front-, middle-, and back-office knowledge work.",
-    details: [
-      "Developing a framework for how generative AI may change task bundles, handoffs, decision rights, and management layers by lowering knowledge-acquisition, execution, and coordination costs.",
-      "Designed an observable-responsibility taxonomy for front/product-facing, middle/intermediary, and back-office work while keeping potential exposure, actual adoption, task change, and labor outcomes analytically distinct.",
-      "Building a zero-new-cost empirical plan around verified adoption events, public listed-firm outcomes, and historical full-text vacancies only where lawful licensed access is confirmed; validation, pre-trend, placebo, and alternative-taxonomy tests are specified before causal claims.",
-    ],
   },
   {
-    category: "Work in progress",
+    category: "Working paper",
     year: "Sep 2026–present",
     title: "The Downside of Digital Progress? Broadband Expansion and Crime in China",
-    role: "Work in Progress · Research Presentation",
+    collaborators: "With Zhifan CHEN, CUHK-Shenzhen",
     location: "Shenzhen, China",
     highlight:
       "Using the staggered Broadband China pilots, this study examines how broadband expansion affects recorded crime and how reporting, investigation, and case progression contribute to that measure.",
@@ -148,8 +164,7 @@ const researchProjects: ResearchProject[] = [
     year: "Sep–Dec 2025",
     title:
       "A Bayesian Game of Online Accusations",
-    role: "ECON3160 Game Theory Course Project",
-    collaborators: "Advisor: Prof. Yangbo Song, CUHK-Shenzhen",
+    collaborators: <>Advisor: Prof. <Scholar name="Yangbo Song" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
     highlight:
       "The model shows how platform amplification and weak reputational penalties can sustain digital witch-hunt equilibria even when guilt is highly uncertain.",
@@ -166,8 +181,7 @@ const researchProjects: ResearchProject[] = [
     year: "Sep–Dec 2025",
     title:
       "When Structure Beats Flexibility: A Comparative Study of TGARCH and LSTM Forecasting in Bitcoin Markets",
-    role: "Undergraduate Independent Research",
-    collaborators: "Advisor: Prof. Haichun Ye, CUHK-Shenzhen",
+    collaborators: <>Advisor: Prof. <Scholar name="Haichun Ye" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
     highlight:
       "In a controlled 500-day out-of-sample comparison, TGARCH’s advantage over LSTM is concentrated in volatility forecasting rather than return prediction.",
@@ -184,8 +198,7 @@ const researchProjects: ResearchProject[] = [
     year: "Sep 2024–Mar 2025",
     title:
       "Sexual Minorities’ Perspectives on Feminism: A Dialogue Between Gender and Sexuality",
-    role: "Undergraduate Independent Research",
-    collaborators: "Advisor: Prof. Shirley Xiao, CUHK-Shenzhen",
+    collaborators: <>Advisor: Prof. <Scholar name="Shirley Xiao" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
     note: "Accepted by the CUHK-Shenzhen Undergraduate Research Conference 2024",
     highlight:
@@ -203,7 +216,6 @@ const researchProjects: ResearchProject[] = [
     year: "Sep 2024",
     title:
       "Research on Production Process Decision-making Based on Defect Rate Optimization",
-    role: "Undergraduate Author",
     location: "Shenzhen, China",
     note:
       "Second Prize · Guangdong Contemporary Undergraduate Mathematical Contest in Modeling",
@@ -244,17 +256,17 @@ const researchGroups = [
 
 const researchAssistantExperience = [
   {
-    dates: "Sep 2026–present",
+    dates: "Sep–Dec 2026",
     title: "International Power",
     role: "Research Assistant",
-    organization: "Supervised by Prof. David Y. Yang, Harvard University",
+    organization: <>Supervised by Prof. <Scholar name="David Y. Yang" />, Harvard University</>,
     location: "Shenzhen, China (Remote)",
     highlight:
-      "Maintain empirical and replication workflows for research on how economic interdependence shapes geopolitical power.",
+      "Maintained empirical and replication workflows for research on how economic interdependence shapes geopolitical power.",
     details: [
-      "Maintain and extend Python and Stata workflows linking bilateral trade, ICEWS events, Gallup and Pew surveys, and input-output data.",
-      "Implement and validate shift-share instruments on complete sectoral support; reconcile 2SLS estimates with Rotemberg decompositions and examine robustness across specifications.",
-      "Reproduce latent geopolitical-preference estimates and pairwise Wasserstein distances using numerical optimization and optimal transport; cross-check tables and figures against the manuscript and prepare documented public and restricted-data replication packages.",
+      "Maintained and extended Python and Stata workflows linking bilateral trade, ICEWS events, Gallup and Pew surveys, and input-output data.",
+      "Implemented and validated shift-share instruments on complete sectoral support; reconciled 2SLS estimates with Rotemberg decompositions and examined robustness across specifications.",
+      "Reproduced latent geopolitical-preference estimates and pairwise Wasserstein distances using numerical optimization and optimal transport; cross-checked tables and figures against the manuscript and prepared documented public and restricted-data replication packages.",
     ],
   },
   {
@@ -263,7 +275,7 @@ const researchAssistantExperience = [
       "Machine Learning for Chinese Court-Video Transcription and Role Attribution",
     role: "Research Assistant",
     organization:
-      "Supervised by Prof. Shaoda Wang, University of Chicago",
+      <>Supervised by Prof. <Scholar name="Shaoda Wang" />, University of Chicago</>,
     location: "Remote",
     highlight:
       "Audited and extended a two-stage pipeline for timestamped, speaker-diarized Chinese court-hearing transcripts and courtroom-role attribution, while keeping accuracy claims tied to a planned gold-set evaluation.",
@@ -274,19 +286,19 @@ const researchAssistantExperience = [
     ],
   },
   {
-    dates: "May 2026–present",
+    dates: "May–Dec 2026",
     title: "Speech Recognition and Treatment-Compliance Analysis in Congo",
     role: "Research Assistant",
     organization:
-      "Supervised by Prof. Jonathan Weigel, University of California, Berkeley",
+      <>Supervised by Prof. <Scholar name="Jonathan Weigel" />, University of California, Berkeley</>,
     location: "Berkeley, United States",
     highlight:
-      "Coordinate field-data quality checks and treatment-compliance preparation for a church-level randomized experiment in Kananga.",
+      "Coordinated field-data quality checks and treatment-compliance preparation for a church-level randomized experiment in Kananga.",
     details: [
-      "Reconcile recruitment, pastor-delivery, sermon-coding, and endline records with treatment assignments, documenting church replacements and field exceptions for the research team.",
-      "Prepare and verify two endline cohorts of 444 eligible property owners across 42 churches using actual treatment-delivery dates and four subsequent Sundays; preserve 1,255 existing records and match 444 respondent photographs to the field case list.",
-      "Audit sermon coverage by church and Sunday against SurveyCTO submissions, Dropbox audio, and independent observation recordings, distinguishing files not found in checked folders from confirmed missing recordings.",
-      "Assess French–Tshiluba speech-recognition limitations using Whisper and Meta MMS, and review a separate sermon-transcription pipeline for methods potentially reusable in treatment-compliance analysis.",
+      "Reconciled recruitment, pastor-delivery, sermon-coding, and endline records with treatment assignments, documenting church replacements and field exceptions for the research team.",
+      "Prepared and verified two endline cohorts of 444 eligible property owners across 42 churches using actual treatment-delivery dates and four subsequent Sundays; preserved 1,255 existing records and matched 444 respondent photographs to the field case list.",
+      "Audited sermon coverage by church and Sunday against SurveyCTO submissions, Dropbox audio, and independent observation recordings, distinguishing files not found in checked folders from confirmed missing recordings.",
+      "Assessed French–Tshiluba speech-recognition limitations using Whisper and Meta MMS, and reviewed a separate sermon-transcription pipeline for methods potentially reusable in treatment-compliance analysis.",
     ],
   },
   {
@@ -294,7 +306,7 @@ const researchAssistantExperience = [
     title: "Technology-Driven Market Concentration through Idea Allocation",
     role: "Research Assistant",
     organization:
-      "Supervised by Prof. Shaoshuang Yang, CUHK-Shenzhen, and Prof. Yueyuan Ma, University of California, Santa Barbara",
+      <>Supervised by Prof. <Scholar name="Shaoshuang Yang" />, CUHK-Shenzhen, and Prof. <Scholar name="Yueyuan Ma" />, University of California, Santa Barbara</>,
     location: "Shenzhen, China",
     highlight:
       "Converted patent-citation and market-concentration methods from the literature into reproducible Stata and graph-analysis workflows.",
@@ -310,7 +322,7 @@ const researchAssistantExperience = [
       "Collaborative Growth and Global Win-Win: An Overview of China’s Key Industry Clusters Going Global",
     role: "Research Assistant · Report Author",
     organization:
-      "Supervised by Prof. Jian Wang and Prof. Jieshuang He, CUHK-Shenzhen · Center for China’s Economic and Outbound Strategy, Shenzhen Finance Institute",
+      <>Supervised by Prof. <Scholar name="Jian Wang" /> and Prof. <Scholar name="Jieshuang He" />, CUHK-Shenzhen · Center for China’s Economic and Outbound Strategy, Shenzhen Finance Institute</>,
     location: "Shenzhen, China",
     highlight:
       "Synthesized more than 300 reports and cases into a strategic account of how China’s pan-cultural industry cluster expands globally.",
@@ -325,7 +337,7 @@ const researchAssistantExperience = [
     title:
       "The Obstacles Faced by Female Entrepreneurs When Attempting to Recruit Talent",
     role: "Research Assistant",
-    organization: "Supervised by Prof. Zhongchen Hu, CUHK-Shenzhen",
+    organization: <>Supervised by Prof. <Scholar name="Zhongchen Hu" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
     highlight:
       "Supported a LinkedIn field experiment comparing employer responses to otherwise identical firms that differed only in the founder’s gender.",
@@ -486,10 +498,10 @@ const materialSections: { title: string; items: Material[] }[] = [
         imageHeight: 675,
       },
       {
-        label: "Advanced Industrial Organization · October 2026",
+        label: "Advanced Industrial Organization · Version 2",
         title: "Advanced IO Study Notes",
         description:
-          "Four separate portrait-format study notes based on Hui Shen’s course lectures: firms and consumers, static imperfect competition, dynamic competition, and product differentiation. Each lecture has its own PDF, with worked derivations and diagrams.",
+          "My notes from Hui Shen’s course cover firms and consumers, static and dynamic competition, product differentiation, and collusion. Each lecture includes worked derivations and diagrams.",
         image: "/materials/advanced-io-lecture-01.png",
         imageAlt: "Cover of the first Advanced Industrial Organization study note",
         href: "/materials/advanced-io-lecture-01.pdf",
@@ -498,8 +510,9 @@ const materialSections: { title: string; items: Material[] }[] = [
           { label: "Lecture 2 · Static competition", href: "/materials/advanced-io-lecture-02.pdf" },
           { label: "Lecture 3 · Dynamic competition", href: "/materials/advanced-io-lecture-03.pdf" },
           { label: "Lecture 4 · Product differentiation", href: "/materials/advanced-io-lecture-04.pdf" },
+          { label: "Lecture 5 · Cartels & tacit collusion", href: "/materials/advanced-io-lecture-05.pdf" },
         ],
-        imageWidth: 850,
+        imageWidth: 849,
         imageHeight: 1200,
       },
       {
@@ -705,11 +718,23 @@ const honors = [
   },
   {
     year: "2026",
-    title: "2nd Chinese Educational Year Seminar Acceptance",
-    displayTitle: "2nd Chinese Educational Year Seminar (Paper Acceptance for Factory Parents, Classroom Outcomes)",
+    title: "2nd China Education Economics Seminar Acceptance",
+    displayTitle: "2nd China Education Economics Seminar (Paper Acceptance for Factory Parents, Classroom Outcomes)",
     paperTitle: "Factory Parents, Classroom Outcomes",
     detail:
-      "Factory Parents, Classroom Outcomes · 2nd Chinese Educational Year Seminar",
+      "Factory Parents, Classroom Outcomes · 2nd China Education Economics Seminar",
+  },
+  {
+    year: "2026",
+    title: "UC Berkeley TSWI Research Grant",
+    displayTitle: "UC Berkeley TSWI Research Grant",
+    detail: "University of California, Berkeley",
+  },
+  {
+    year: "2026",
+    title: "Ling College Self-Strength Award",
+    displayTitle: "Ling College Self-Strength Award",
+    detail: "Ling College, CUHK-Shenzhen",
   },
   {
     year: "2026",
@@ -915,6 +940,7 @@ const personSchema = {
     "Labor Economics",
     "Development Economics",
     "Gender Economics",
+    "Political Economy",
     "Economics of Education",
     "Financial Economics",
     "Decision Theory",
@@ -972,8 +998,7 @@ export function HomeIntroduction() {
     <p className="opportunity-note">
       <strong>Fall 2027</strong>
       <span>
-        I am deciding among predoctoral offers for Fall 2027 and welcome
-        advice and conversation.
+        I will join Harvard University as a predoctoral fellow.
       </span>
     </p>
     <section className="about-hero" id="about" aria-labelledby="hero-title">
@@ -1003,13 +1028,13 @@ export function HomeIntroduction() {
             <div className="profile-actions">
               <a
                 className="button button-primary"
-                href="/cv/xucheng-chen-cv-public-v2026-08-23.pdf"
+                href="/cv/xucheng-chen-cv-public-v2027-01-02.pdf"
                 target="_blank"
                 rel="noreferrer"
               >
                 Available Public CV <span aria-hidden="true">↗</span>
               </a>
-              <span className="cv-version">Public CV · v2026-08-23</span>
+              <span className="cv-version">Public CV · v2027-01-02</span>
             </div>
           </div>
         </aside>
@@ -1038,12 +1063,10 @@ export function HomeIntroduction() {
               as an exchange student.
             </p>
             <p className="about-predoc">
-              I have received offers for predoctoral research positions starting
-              in Fall 2027 from the University of California, Berkeley, the
-              University of Chicago, Stanford University, MIT, and Yale
-              University. I am deciding which opportunity best fits my research
-              interests and would welcome advice and conversation as I make
-              that decision.
+              In fall 2027, I will join <span className="about-institution">Harvard University</span>{" "}
+              as a predoctoral fellow. I will also work on my supervisor’s research
+              project at the <span className="about-institution">Massachusetts Institute of Technology (MIT)</span>{" "}
+              and the <span className="about-institution">University of Chicago</span>.
             </p>
           </div>
           <div className="about-body">
@@ -1054,6 +1077,7 @@ export function HomeIntroduction() {
               curiosity toward <strong>labor economics</strong>,{" "}
               <strong>development economics</strong>,{" "}
               <strong>gender economics</strong>,{" "}
+              <strong>political economy</strong>,{" "}
               <strong>educational economics</strong>, and{" "}
               <strong>financial economics</strong>. However, I keep an open
               mind — I do not rule out the possibility of pursuing other
@@ -1099,6 +1123,7 @@ export function AcademicProfileSection() {
           <li>Labor Economics</li>
           <li>Development Economics</li>
           <li>Gender Economics</li>
+          <li>Political Economy</li>
           <li>Educational Economics</li>
           <li>Financial Economics</li>
         </ul>
@@ -1186,7 +1211,6 @@ export function ResearchSection() {
                     <div className="research-card-copy">
                       <h3>{project.title}</h3>
                       <div className="research-meta">
-                        <p className="research-role">{project.role}</p>
                         <p className="paper-location">{project.location}</p>
                         {project.collaborators && (
                           <p className="research-advisor">
@@ -1198,32 +1222,36 @@ export function ResearchSection() {
                         )}
                       </div>
                       <p className="research-highlight">{project.highlight}</p>
-                      <div className="project-actions">
-                        <details className="project-details">
-                          <summary className="project-details-toggle">
-                            <span className="project-details-icon" aria-hidden="true" />
-                            <span>View details</span>
-                          </summary>
-                          <div className="project-details-content">
-                            <ul>
-                              {project.details.map((detail) => (
-                                <li key={detail}>{detail}</li>
-                              ))}
-                            </ul>
-                          </div>
-                        </details>
-                        {project.href && (
-                          <a
-                            className="text-link"
-                            href={project.href}
-                            target="_blank"
-                            rel="noreferrer"
-                          >
-                            <span className="text-link-icon" aria-hidden="true">+</span>
-                            <span className="text-link-label">{project.linkLabel}</span>
-                          </a>
-                        )}
-                      </div>
+                      {(project.details || project.href) && (
+                        <div className="project-actions">
+                          {project.details && (
+                            <details className="project-details">
+                              <summary className="project-details-toggle">
+                                <span className="project-details-icon" aria-hidden="true" />
+                                <span>View details</span>
+                              </summary>
+                              <div className="project-details-content">
+                                <ul>
+                                  {project.details.map((detail) => (
+                                    <li key={detail}>{detail}</li>
+                                  ))}
+                                </ul>
+                              </div>
+                            </details>
+                          )}
+                          {project.href && (
+                            <a
+                              className="text-link"
+                              href={project.href}
+                              target="_blank"
+                              rel="noreferrer"
+                            >
+                              <span className="text-link-icon" aria-hidden="true">+</span>
+                              <span className="text-link-label">{project.linkLabel}</span>
+                            </a>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </article>
                 ))}

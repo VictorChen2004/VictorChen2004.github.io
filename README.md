@@ -10,29 +10,32 @@ Google Search signals.
 The homepage uses the December 2026 portrait at
 `public/victor-xucheng-chen-portrait-2026-12.jpg`. The profile image and
 sitemap point to it; the portrait frame and social sharing card are unchanged.
-After the visiting-study paragraph, the introduction notes the Fall 2027
-predoctoral offers and that a decision is still pending. This homepage
-update is live on GitHub Pages (`gh-pages` commit `9553382`).
+The introduction announces the Fall 2027 Harvard predoctoral appointment.
+MIT and the University of Chicago are locations of the supervisor’s project.
+The annual honors list includes the UC Berkeley TSWI Research Grant and
+Ling College Self-Strength Award. Political Economy is a research interest.
 
 The Research page labels downloadable files by type. Selected Writing links
 to the full *When Structure Beats Flexibility* paper. Working Papers links
 to a five-page *Factory Parents, Classroom Outcomes* research overview, not
-the full manuscript. Work in Progress links to the presentation slides for
+the full manuscript. Working Papers also includes the slides for
 *The Downside of Digital Progress? Broadband Expansion and Crime in China*.
-The three PDFs are in `public/papers/` and live on GitHub Pages
-(`gh-pages` commit `5a26b41`).
+The broadband paper is joint with Zhifan CHEN. The six working papers
+and four selected writings omit role subtitles. The AI project, with
+Zhuoxiang (Shawn) Zhou, is a brief entry in Work in Progress. Sixteen
+scholar profiles are linked via `scholarPages` in `app/site-sections.tsx`.
 
 The homepage introduction names the School of Management and Economics (SME).
 Its second paragraph briefly covers summer school at the London School of
 Economics and Political Science in 2024, summer research at the University of
 Cambridge in 2025, and a spring 2026 exchange semester at the University of
-California, Berkeley. Only the three visiting institution names are underlined;
+California, Berkeley. The three visiting institution names are underlined;
 the home school and university remain plain. The opening uses Georgia, a wider
 desktop layout, and larger type, with a compact mixed-case Economics Science
 label in the profile column.
 The Contact strip uses Arial/Helvetica for both the invitation and email line.
 
-The homepage Honors & Awards list shows 24 unbulleted entries for 2024–2026;
+The homepage Honors & Awards list shows 26 unbulleted entries for 2024–2026;
 the original 2023 records remain in the source. Year labels sit beside their
 first entries, with compact rows and a small gap between years. Award
 text uses Times New Roman and is left-aligned within a centered 1040px panel;
@@ -130,9 +133,7 @@ internal verification and handoff details.
   [Materials](https://victorchen2004.github.io/materials/). About moves directly from
   the personal introduction to annual honors and research interests; the former aspiration/site
   history and general accuracy/copyright paragraphs are omitted.
-- A restrained Fall 2027 opportunity note at the beginning of the homepage,
-  stating interest in North American PhD and predoctoral opportunities and
-  welcoming advice, guidance, support, and conversation.
+- A Fall 2027 appointment note above the introduction.
 - A two-row mobile header that keeps the full `Victor Xucheng Chen` identity,
   all four page links, and Contact visible on narrow screens. The current page
   is highlighted; old homepage `#research`, `#experience`, and `#materials`
@@ -141,7 +142,7 @@ internal verification and handoff details.
   expandable contribution details, and the original research-interest
   terminology. Paper dates are not displayed; RA and other experience dates
   remain. Paper and detail actions share one row with matching plus icons.
-- The Research interests heading and all seven direction labels use bold
+- The Research interests heading and all eight direction labels use bold
   type without changing their compact sizes or grid layout.
 - Research organized by maturity into Working Papers, Work in Progress, and
   Selected Writing, with RA Experience alongside them in four larger,
@@ -152,7 +153,7 @@ internal verification and handoff details.
   bullets and same-row paper/detail actions.
 - A CV-backed Experience portfolio covering teaching, academic leadership,
   student media, debate, mentoring, and campus leadership. The four unchanged statistics sit to the right of Experience
-  above the header divider on desktop; narrow screens stack them within that
+  without a header divider on desktop; narrow screens stack them within that
   same header. Homepage Honors & Awards, immediately above Research interests,
   includes the listed honors and two current paper acceptances as one
   unbulleted entry per row, grouped
@@ -188,7 +189,7 @@ internal verification and handoff details.
   completed-slide reading edition. The public teaching copies omit the
   personal introduction containing GPA and rank; the original PDFs remain
   unchanged in the course project.
-- Four separate Advanced Industrial Organization study-note PDFs based on
+- Five separate Version 2 Advanced Industrial Organization study-note PDFs based on
   Hui Shen's lectures, grouped under one Materials entry with a link to
   each lecture. The supplied instructor slides are not hosted.
 - A presentation and audience handout for Ernest Liu and David Y. Yang's
@@ -198,9 +199,8 @@ internal verification and handoff details.
 - The owner's 21-page *A Bayesian Game of Online Accusations* course paper,
   linked only from its Selected Writing record, with an unchanged PDF dated
   October 30, 2026. It is not a Materials card.
-- RA Experience aligned with the 2026-10-22 full CV: the David Yang
-  *International Power* project is included, and the Congo project names
-  Jonathan Weigel and describes field-data quality and compliance work.
+- RA Experience: David Y. Yang and Jonathan Weigel projects end December
+  2026. The Shaoda Wang project is ongoing.
 - One Code & Data collection of selected, runnable Stata and Python examples
   adapted from Prof. Ulrike Malmendier's 2026 UC Berkeley Junior/Assistant
   Specialist application data task. The examples are shared for reference
@@ -224,9 +224,7 @@ internal verification and handoff details.
   Management, and Machine Learning materials by email.
 - A web-optimized professional portrait derived from the supplied original;
   the original photograph remains unchanged outside the project.
-- A locally hosted seven-page public CV, clearly labeled as the August 2026
-  version, which omits the cumulative GPA while retaining the major GPA so
-  visitors do not depend on an external Drive link.
+- A two-page January 2027 public CV with links to papers, slides, and notes.
 - A locally hosted version 3.0 of `Robust Trust with Multiple Advisers`, linked
   directly from its Research record.
 - Existing Google Drive paper links preserved, with the verified `Beyond
@@ -327,30 +325,16 @@ and `CHANGELOG.md` so future collaborators can understand what changed.
 The material preview images under `public/materials` include covers from
 the owner's public Google Drive decks and locally hosted PDFs. The ECO2011
 public PDFs are derived teaching-only editions made with
-`scripts/create_public_course_review_pdfs.py`; all four Advanced IO notes
+`scripts/create_public_course_review_pdfs.py`; all five Advanced IO notes
 and both *International Power* presentation documents are hosted as separate
 PDF files. Other locally hosted presentations retain their original PDF
 bytes; some older entries continue to point to their Drive files. If a
 document is replaced, refresh its preview, description, and linked PDF.
 
-The website's RA text uses `CV_Xucheng_Chen_Full_v2026-10-22.docx` and its
-paired PDF in the owner's Basic CV folder. This content update does not
-replace the separately hosted August 2026 public CV, which still requires
-its own redacted regeneration before a newer edition can be published.
-
-The only CV stored in the website's public asset directory is
-`public/cv/xucheng-chen-cv-public-v2026-08-23.pdf`. It was regenerated from the
-verified seven-page DOCX on 23 August 2026, removes only the cumulative-GPA
-line and its adjacent rank note, and retains the major GPA. The complete source
-CV remains outside the website repository in the owner's CV source folder
-because this public edition intentionally removes information. The public copy
-can be regenerated with `scripts/create_cgpa_hidden_cv.py` before running the
-documented render checks.
-
-The owner's CV source folder keeps exactly three current files for this release:
-`CV_Xucheng_Chen_Full_v2026-08-23.docx`,
-`CV_Xucheng_Chen_Full_v2026-08-23.pdf`, and
-`CV_Xucheng_Chen_Public_v2026-08-23.pdf`.
+The current public CV is [January 2027](public/cv/xucheng-chen-cv-public-v2027-01-02.pdf).
+It is a condensed edition without phone number, grade averages or individual
+class rank. The full CV and editable source are kept outside this repository.
+The previous GPA-only editing script does not produce this edition.
 
 CV version rule: for a content-only additive update, replace the previous
 public PDF and keep only the new clearly labeled version. If an update removes
