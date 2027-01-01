@@ -1,5 +1,11 @@
 # Internal Work Log
 
+### 2027-01-02 — Codex — Separate the appointment banner from the offer acknowledgments
+
+- **Request:** One sentence at the top; keep the offer list, thanks and decision after the visiting-study history. No offer count.
+- **Done:** Edited only the two existing paragraphs in `app/site-sections.tsx` and updated README and CHANGELOG. Reused the earlier named institutions from the owner's December text and included Harvard, the accepted position. MIT and Chicago are project locations in the banner. No changes to CSS, the CV, awards or other pages.
+- **Basis:** The owner clarified the digits were placeholders. The list uses named offers, not application or interview records. The previously issued compact banner and the original introduction positions remain intact.
+
 ### 2027-01-02 — Codex — 32nd Undergraduate Research Award and original CV format
 
 - **Request:** The owner confirmed the 32nd URA and requested both CVs in the November layout, plus public release.

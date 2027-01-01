@@ -12,8 +12,10 @@ Google Search signals.
 The homepage uses the December 2026 portrait at
 `public/victor-xucheng-chen-portrait-2026-12.jpg`. The profile image and
 sitemap point to it; the portrait frame and social sharing card are unchanged.
-The introduction announces the Fall 2027 Harvard predoctoral appointment.
-MIT and the University of Chicago are locations of the supervisor’s project.
+The Fall 2027 banner announces the Harvard predoctoral appointment and work
+on the supervisor’s project at MIT and the University of Chicago in one sentence.
+The paragraph after the visiting-study history lists the offers, thanks the
+teams and closes with the decision to join Harvard.
 The annual honors list includes the UC Berkeley TSWI Research Grant and
 Ling College Self-Strength Award. The 32nd Undergraduate Research Award is listed under 2026, alongside the 31st, and both are credited to *Who Moves Up?*
 

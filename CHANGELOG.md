@@ -2,6 +2,10 @@
 
 ## 2027-01-02
 
+- Combined the Harvard appointment and research project locations in the
+  top announcement. Restored the offers and added thanks and the final
+  decision in the introduction after the visiting-study paragraph.
+
 - Listed the 32nd Undergraduate Research Award under 2026 and credited both
   the 31st and 32nd awards to *Who Moves Up?*.
 - Restored the original five-page academic layout for the public CV.

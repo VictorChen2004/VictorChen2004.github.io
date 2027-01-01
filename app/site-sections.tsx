@@ -1004,7 +1004,8 @@ export function HomeIntroduction() {
     <p className="opportunity-note">
       <strong>Fall 2027</strong>
       <span>
-        I will join Harvard University as a predoctoral fellow.
+        I will join Harvard University as a predoctoral fellow and work on my
+        supervisor’s research project at MIT and the University of Chicago.
       </span>
     </p>
     <section className="about-hero" id="about" aria-labelledby="hero-title">
@@ -1069,10 +1070,15 @@ export function HomeIntroduction() {
               as an exchange student.
             </p>
             <p className="about-predoc">
-              In fall 2027, I will join <span className="about-institution">Harvard University</span>{" "}
-              as a predoctoral fellow. I will also work on my supervisor’s research
-              project at the <span className="about-institution">Massachusetts Institute of Technology (MIT)</span>{" "}
-              and the <span className="about-institution">University of Chicago</span>.
+              I received offers for predoctoral research positions from the{" "}
+              <span className="about-institution">University of California, Berkeley</span>, the{" "}
+              <span className="about-institution">University of Chicago</span>,{" "}
+              <span className="about-institution">Stanford University</span>, the{" "}
+              <span className="about-institution">Massachusetts Institute of Technology (MIT)</span>,{" "}
+              <span className="about-institution">Yale University</span>, and{" "}
+              <span className="about-institution">Harvard University</span>.
+              I’m grateful to each team for their time and for the confidence
+              they placed in me. I ultimately chose to join Harvard.
             </p>
           </div>
           <div className="about-body">
