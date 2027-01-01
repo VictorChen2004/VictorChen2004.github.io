@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:I[7121,[],""]
 3:I[4581,[],""]
-4:I[2352,["177","static/chunks/app/layout-e0fa54fc34e03720.js"],"default"]
-:HL["/_next/static/css/b6a16371a247db11.css","style"]
-0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/b6a16371a247db11.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}],["$","$L4",null,{}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"0DcctFiWP8KvBRFiM-KM3"}
+4:I[2352,["177","static/chunks/app/layout-239233cc44bf66c4.js"],"default"]
+:HL["/_next/static/css/0049e55b8351cb84.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0049e55b8351cb84.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}],["$","$L4",null,{}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"uvLqAoq-FL8a0iGhB5zfp"}
