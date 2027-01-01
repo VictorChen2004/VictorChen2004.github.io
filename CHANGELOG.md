@@ -2,6 +2,10 @@
 
 ## 2027-01-02
 
+- Listed the 32nd Undergraduate Research Award under 2026 and credited both
+  the 31st and 32nd awards to *Who Moves Up?*.
+- Restored the original five-page academic layout for the public CV.
+
 - Announced the forthcoming Harvard appointment, added Political Economy,
   and updated awards and the public CV.
 - Moved the broadband paper to Working Papers, added both coauthors and

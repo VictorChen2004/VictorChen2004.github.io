@@ -1,5 +1,13 @@
 # Internal Work Log
 
+### 2027-01-02 — Codex — 32nd Undergraduate Research Award and original CV format
+
+- **Request:** The owner confirmed the 32nd URA and requested both CVs in the November layout, plus public release.
+- **Changes:** Updated the 2026 list and *Who Moves Up?* funding in `app/site-sections.tsx`. The owner’s existing editable record attributes the 31st and 32nd awards to this paper. Replaced `public/cv/xucheng-chen-cv-public-v2027-01-02.pdf` and versioned the homepage link to refresh the prior two-page download. Updated README and CHANGELOG.
+- **CV:** Both editions keep five pages of the November 27 format. The full edition and Word source remain offline. Checked the public PDF for phone, GPA, course grades, ranks, 12 links and both award references. No original applications or notes changed.
+- **Checks and staging:** Used an isolated npm build. ESLint and TypeScript passed. A fresh Git clone reported an HTTP/2 framing error; reused an isolated copy of the prior Git object store after verifying remote branch tips. No changes to network settings.
+- **Release and cleanup:** Export, live checks and disposition of the temporary checkout are recorded in the follow-up below.
+
 ### 2027-01-02 — Codex — Upcoming appointment, research and five IO notes
 
 - **Request and scope:** Announce the Fall 2027 Harvard predoc, update projects, links and end dates, remove the Experience divider, publish all five original revised IO notes, and replace the public CV.

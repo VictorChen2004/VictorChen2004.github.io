@@ -106,7 +106,7 @@ const researchProjects: ResearchProject[] = [
       "Who Moves Up? Entrepreneurial Risk Preferences and Small-Firm Trajectories",
     collaborators: <>With Prof. <Scholar name="Shaoshuang Yang" />, CUHK-Shenzhen</>,
     location: "Shenzhen, China",
-    note: "Sponsored by the 31st Undergraduate Research Award (URA)",
+    note: "Supported by the 31st and 32nd Undergraduate Research Awards (URA)",
     highlight:
       "Across 83,854 baseline merchants, owner risk ratings predict both greater upward sales-rank mobility and more movement in the upper and lower tails; the level relationships are interpreted as conditional rather than causal.",
     details: [
@@ -738,6 +738,12 @@ const honors = [
   },
   {
     year: "2026",
+    title: "32nd Undergraduate Research Award",
+    displayTitle: "32nd Undergraduate Research Award",
+    detail: "CUHK-Shenzhen",
+  },
+  {
+    year: "2026",
     title: "31st Undergraduate Research Award",
     displayTitle: "31st Undergraduate Research Award",
     detail: "CUHK-Shenzhen",
@@ -1028,7 +1034,7 @@ export function HomeIntroduction() {
             <div className="profile-actions">
               <a
                 className="button button-primary"
-                href="/cv/xucheng-chen-cv-public-v2027-01-02.pdf"
+                href="/cv/xucheng-chen-cv-public-v2027-01-02.pdf?v=ura32"
                 target="_blank"
                 rel="noreferrer"
               >
