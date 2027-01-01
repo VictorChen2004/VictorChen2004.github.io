@@ -5,6 +5,8 @@
 - **Request:** One sentence at the top; keep the offer list, thanks and decision after the visiting-study history. No offer count.
 - **Done:** Edited only the two existing paragraphs in `app/site-sections.tsx` and updated README and CHANGELOG. Reused the earlier named institutions from the owner's December text and included Harvard, the accepted position. MIT and Chicago are project locations in the banner. No changes to CSS, the CV, awards or other pages.
 - **Basis:** The owner clarified the digits were placeholders. The list uses named offers, not application or interview records. The previously issued compact banner and the original introduction positions remain intact.
+- **Verification and release:** ESLint, TypeScript and the static webpack build passed. Inspected 1280px and 320px views: banner is one sentence (one line at 1280px); list and acknowledgment follow the visiting paragraph without overflow. No changes to public assets. Atomic push of source `3fdea81` and Pages `9ca0347`; [Pages run 53182193793](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/53182193793). Production HTML matched the local export byte for byte. No remaining content work.
+- **Cleanup:** Stopped local preview. The isolated checkout, dependency and build copies, test script and four screenshots go to recoverable Trash (`vc-offers.xuQvKi41`) after the record push; no original files removed.
 
 ### 2027-01-02 — Codex — 32nd Undergraduate Research Award and original CV format
 
