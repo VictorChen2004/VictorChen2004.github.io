@@ -5,6 +5,9 @@
 - **Request:** Remove standalone city/country and remote labels, make collaborator lines slightly larger, and restore the thin rule under the Experience heading and summary statistics.
 - **Changes:** Updated `app/site-sections.tsx` to remove the location fields, fallback text and redundant containers. In `app/globals.css`, used 1rem for collaborator, advisor and RA supervisor lines; notes remain 0.875rem. Experience now inherits the same directory top border as Research and Materials instead of overriding it. Updated README and CHANGELOG.
 - **Scope:** Retained affiliations, scholar links, RA and experience dates and meaningful geographic references in titles and descriptions. No changes to the homepage, CV, downloadable files or analytics.
+- **Verification:** ESLint, TypeScript and webpack static export passed. Checked all three directories at 1280px and 320px. Each uses the same 1px solid #d9cec5 rule. Confirmed 11 paper entries, six RA dates, seven Experience dates, 16 linked scholar profiles and 16px credits with 14px notes. Compared the source assets with the build copy. Stopped the preview on 8765.
+- **Release:** HTTPS Git push timed out twice. Rechecked remote tips, then used GitHub's Git Data API, comparing trees and commit IDs before non-forced fast-forward updates. Source `710efb4`, Pages `729a608`; [Pages run 53266364147](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/53266364147). Deployment passed; live Research HTML, Experience HTML and their stylesheet matched the local export byte for byte.
+- **Handoff and cleanup:** No pending release work. The staging checkout, builds, dependency copy, preview and publishing scripts and four screenshots go to recoverable Trash under `vc-byline.o8JnZIJD` after recording verification. All originals retained.
 
 ### 2027-01-02 — Codex — Separate the appointment banner from the offer acknowledgments
 

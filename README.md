@@ -2,7 +2,7 @@
 
 Live website: <https://victorchen2004.github.io>
 
-January 2, 2027: [published release](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/53182193793) (`gh-pages` commit `9ca0347`).
+January 2, 2027: [published release](https://github.com/VictorChen2004/VictorChen2004.github.io/actions/runs/53266364147) (`gh-pages` commit `729a608`).
 
 This is the complete source for Xucheng Chen's new academic personal website.
 It preserves the substance and warm brown visual identity of the original
