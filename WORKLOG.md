@@ -1,5 +1,11 @@
 # Internal Work Log
 
+### 2027-01-02 — Codex — Location labels, research credits and Experience divider
+
+- **Request:** Remove standalone city/country and remote labels, make collaborator lines slightly larger, and restore the thin rule under the Experience heading and summary statistics.
+- **Changes:** Updated `app/site-sections.tsx` to remove the location fields, fallback text and redundant containers. In `app/globals.css`, used 1rem for collaborator, advisor and RA supervisor lines; notes remain 0.875rem. Experience now inherits the same directory top border as Research and Materials instead of overriding it. Updated README and CHANGELOG.
+- **Scope:** Retained affiliations, scholar links, RA and experience dates and meaningful geographic references in titles and descriptions. No changes to the homepage, CV, downloadable files or analytics.
+
 ### 2027-01-02 — Codex — Separate the appointment banner from the offer acknowledgments
 
 - **Request:** One sentence at the top; keep the offer list, thanks and decision after the visiting-study history. No offer count.

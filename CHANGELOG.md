@@ -2,6 +2,10 @@
 
 ## 2027-01-02
 
+- Removed stand-alone location labels from Research and Experience, enlarged
+  collaborator and supervisor lines, and restored the thin rule below the
+  Experience heading and statistics.
+
 - Combined the Harvard appointment and research project locations in the
   top announcement. Restored the offers and added thanks and the final
   decision in the introduction after the visiting-study paragraph.

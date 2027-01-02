@@ -30,6 +30,9 @@ The broadband paper is joint with Zhifan CHEN. The six working papers
 and four selected writings omit role subtitles. The AI project, with
 Zhuoxiang (Shawn) Zhou, is a brief entry in Work in Progress. Sixteen
 scholar profiles are linked via `scholarPages` in `app/site-sections.tsx`.
+Paper bylines and RA supervisor lines are 16px at the default text size.
+Research and Experience omit standalone locations and remote-work labels;
+project titles, affiliations and dates are unchanged.
 
 The homepage introduction names the School of Management and Economics (SME).
 Its second paragraph briefly covers summer school at the London School of
@@ -158,8 +161,8 @@ internal verification and handoff details.
   bullets and same-row paper/detail actions.
 - A CV-backed Experience portfolio covering teaching, academic leadership,
   student media, debate, mentoring, and campus leadership. The four unchanged statistics sit to the right of Experience
-  without a header divider on desktop; narrow screens stack them within that
-  same header. Homepage Honors & Awards, immediately above Research interests,
+  on desktop; narrow screens stack them within that same header. A fine
+  rule below the heading and statistics matches Research and Materials. Homepage Honors & Awards, immediately above Research interests,
   includes the listed honors and two current paper acceptances as one
   unbulleted entry per row, grouped
   under 2026, 2025, and 2024. Ongoing/multi-year awards appear in each visible

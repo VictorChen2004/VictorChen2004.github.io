@@ -607,31 +607,14 @@ summary:focus-visible {
   grid-template-columns: minmax(0, 1fr);
 }
 
-.paper-location {
-  color: var(--muted);
-  font-size: 0.875rem;
-  margin: 0.25rem 0;
-}
-
-.research-card-side {
-  padding-top: 0.15rem;
-}
-
 .research-year {
+  padding-top: 0.15rem;
   color: var(--group-color);
   font-family: var(--sans);
   font-size: 0.8125rem;
   font-weight: 700;
   line-height: 1.4;
   margin: 0;
-}
-
-.research-side-location {
-  color: var(--muted);
-  font-size: 0.88rem;
-  line-height: 1.5;
-  margin: 0.5rem 0 0;
-  max-width: 145px;
 }
 
 .research-card h4,
@@ -645,11 +628,11 @@ summary:focus-visible {
   max-width: 980px;
 }
 
-.research-collaborators,
 .research-advisor,
 .research-supervisor,
 .research-note {
-  font-size: 0.875rem;
+  color: var(--group-color);
+  font-size: 1rem;
   line-height: 1.55;
   margin: 0.25rem 0;
 }
@@ -670,24 +653,18 @@ summary:focus-visible {
   color: var(--ink);
 }
 
-.research-collaborators {
-  color: var(--muted);
-}
-
 .research-advisor {
-  color: var(--group-color);
   font-style: italic;
   font-weight: 400;
 }
 
 .research-supervisor {
-  color: var(--group-color);
   font-style: normal;
   font-weight: 700;
 }
 
 .research-note {
-  color: var(--group-color);
+  font-size: 0.875rem;
   font-weight: 700;
   white-space: pre-line;
 }
@@ -958,7 +935,6 @@ summary:focus-visible {
 }
 
 .experience-groups {
-  border-top: 0;
   margin: 2rem auto 0;
   max-width: 960px;
 }
@@ -983,20 +959,13 @@ summary:focus-visible {
   border-bottom: 0;
 }
 
-.experience-card-side p {
+.experience-dates {
   color: var(--experience-color);
   font-family: var(--sans);
   font-size: 0.8125rem;
   font-weight: 700;
   line-height: 1.4;
   margin: 0;
-}
-
-.experience-card-side span {
-  color: var(--muted);
-  display: block;
-  font-size: 0.84rem;
-  margin-top: 0.5rem;
 }
 
 .experience-role {
@@ -1975,23 +1944,8 @@ footer .footer-links {
     margin-bottom: 0;
   }
 
-  .research-card-side {
-    align-items: center;
-    border-bottom: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.55rem 0.8rem;
-    padding: 0;
-  }
-
   .research-year {
-    font-size: 0.8125rem;
-  }
-
-  .research-side-location {
-    font-size: 0.78rem;
-    margin: 0;
-    max-width: none;
+    padding-top: 0;
   }
 
   .research-group-heading {
@@ -2015,24 +1969,6 @@ footer .footer-links {
   .experience-card:last-child {
     border-bottom: 0;
     margin-bottom: 0;
-  }
-
-  .experience-card-side {
-    align-items: center;
-    border-bottom: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.55rem 0.8rem;
-    padding: 0;
-  }
-
-  .experience-card-side p {
-    font-size: 0.8125rem;
-  }
-
-  .experience-card-side span {
-    font-size: 0.78rem;
-    margin: 0;
   }
 
   .experience-stats div {

@@ -36,7 +36,6 @@ type ResearchProject = {
   year: string;
   title: string;
   collaborators?: React.ReactNode;
-  location: string;
   note?: string;
   highlight: string;
   details?: string[];
@@ -50,7 +49,6 @@ const researchProjects: ResearchProject[] = [
     year: "Aug 2026–present",
     title: "Robust Trust with Multiple Advisers",
     collaborators: <>Supervised by Prof. <Scholar name="Bin Liu" />, CUHK-Shenzhen</>,
-    location: "Shenzhen, China",
     note: "Accepted by GBA AI Alliance Conference (GAAC 2026)",
     highlight:
       "A sharp one-half alignment threshold identifies when multiple advisers retain positive worst-case value against coordinated strategic misalignment.",
@@ -68,7 +66,6 @@ const researchProjects: ResearchProject[] = [
     title:
       "Factory Parents, Classroom Outcomes: Occupational Networks and Peer Effects in Education",
     collaborators: <>Advisor: Prof. <Scholar name="Emily Zheng" />, CUHK-Shenzhen</>,
-    location: "Shenzhen, China",
     note:
       "Accepted by the 2nd China Education Economics Seminar\nSupported by the 29th & 30th URA",
     highlight:
@@ -87,7 +84,6 @@ const researchProjects: ResearchProject[] = [
     year: "May 2025–present",
     title: "Retail Money Flows and Stock Returns in China",
     collaborators: <>With Prof. <Scholar name="Chuan Shi" />, CUHK-Shenzhen</>,
-    location: "Shenzhen, China",
     highlight:
       "Chinese high-frequency data show robust stock-return predictability from small-order net inflows, including significant alpha after controlling for salient behavioral pricing factors.",
     details: [
@@ -105,7 +101,6 @@ const researchProjects: ResearchProject[] = [
     title:
       "Who Moves Up? Entrepreneurial Risk Preferences and Small-Firm Trajectories",
     collaborators: <>With Prof. <Scholar name="Shaoshuang Yang" />, CUHK-Shenzhen</>,
-    location: "Shenzhen, China",
     note: "Supported by the 31st and 32nd Undergraduate Research Awards (URA)",
     highlight:
       "Across 83,854 baseline merchants, owner risk ratings predict both greater upward sales-rank mobility and more movement in the upper and lower tails; the level relationships are interpreted as conditional rather than causal.",
@@ -121,7 +116,6 @@ const researchProjects: ResearchProject[] = [
     title:
       "Beyond Patents: R&D, Capital, and the Productivity Puzzle in Early-Stage High-Tech Firms",
     collaborators: <>Advisor: Prof. <Scholar name="Myungun Kim" />, University of Cambridge</>,
-    location: "Cambridge, United Kingdom (Remote)",
     note: "Best Paper · Cambridge Online Summer Research Programme 2025",
     highlight:
       "The study separates the signaling value of patents from the performance effects of R&D spending in early-stage Chinese high-tech firms.",
@@ -139,7 +133,6 @@ const researchProjects: ResearchProject[] = [
     title:
       "Who Gets Cut Out? Generative AI and the Reorganization of Knowledge Work inside Firms",
     collaborators: <>With <Scholar name="Zhuoxiang (Shawn) Zhou" /></>,
-    location: "Shenzhen, China",
     highlight:
       "A China-first research design asks whether generative AI compresses organizational handoffs and reorganizes front-, middle-, and back-office knowledge work.",
   },
@@ -148,7 +141,6 @@ const researchProjects: ResearchProject[] = [
     year: "Sep 2026–present",
     title: "The Downside of Digital Progress? Broadband Expansion and Crime in China",
     collaborators: "With Zhifan CHEN, CUHK-Shenzhen",
-    location: "Shenzhen, China",
     highlight:
       "Using the staggered Broadband China pilots, this study examines how broadband expansion affects recorded crime and how reporting, investigation, and case progression contribute to that measure.",
     details: [
@@ -165,7 +157,6 @@ const researchProjects: ResearchProject[] = [
     title:
       "A Bayesian Game of Online Accusations",
     collaborators: <>Advisor: Prof. <Scholar name="Yangbo Song" />, CUHK-Shenzhen</>,
-    location: "Shenzhen, China",
     highlight:
       "The model shows how platform amplification and weak reputational penalties can sustain digital witch-hunt equilibria even when guilt is highly uncertain.",
     details: [
@@ -182,7 +173,6 @@ const researchProjects: ResearchProject[] = [
     title:
       "When Structure Beats Flexibility: A Comparative Study of TGARCH and LSTM Forecasting in Bitcoin Markets",
     collaborators: <>Advisor: Prof. <Scholar name="Haichun Ye" />, CUHK-Shenzhen</>,
-    location: "Shenzhen, China",
     highlight:
       "In a controlled 500-day out-of-sample comparison, TGARCH’s advantage over LSTM is concentrated in volatility forecasting rather than return prediction.",
     details: [
@@ -199,7 +189,6 @@ const researchProjects: ResearchProject[] = [
     title:
       "Sexual Minorities’ Perspectives on Feminism: A Dialogue Between Gender and Sexuality",
     collaborators: <>Advisor: Prof. <Scholar name="Shirley Xiao" />, CUHK-Shenzhen</>,
-    location: "Shenzhen, China",
     note: "Accepted by the CUHK-Shenzhen Undergraduate Research Conference 2024",
     highlight:
       "Interviews and intersectionality-based analysis examine how overlapping gender and sexual identities shape coalition-building and social preferences.",
@@ -216,7 +205,6 @@ const researchProjects: ResearchProject[] = [
     year: "Sep 2024",
     title:
       "Research on Production Process Decision-making Based on Defect Rate Optimization",
-    location: "Shenzhen, China",
     note:
       "Second Prize · Guangdong Contemporary Undergraduate Mathematical Contest in Modeling",
     highlight:
@@ -260,7 +248,6 @@ const researchAssistantExperience = [
     title: "International Power",
     role: "Research Assistant",
     organization: <>Supervised by Prof. <Scholar name="David Y. Yang" />, Harvard University</>,
-    location: "Shenzhen, China (Remote)",
     highlight:
       "Maintained empirical and replication workflows for research on how economic interdependence shapes geopolitical power.",
     details: [
@@ -276,7 +263,6 @@ const researchAssistantExperience = [
     role: "Research Assistant",
     organization:
       <>Supervised by Prof. <Scholar name="Shaoda Wang" />, University of Chicago</>,
-    location: "Remote",
     highlight:
       "Audited and extended a two-stage pipeline for timestamped, speaker-diarized Chinese court-hearing transcripts and courtroom-role attribution, while keeping accuracy claims tied to a planned gold-set evaluation.",
     details: [
@@ -291,7 +277,6 @@ const researchAssistantExperience = [
     role: "Research Assistant",
     organization:
       <>Supervised by Prof. <Scholar name="Jonathan Weigel" />, University of California, Berkeley</>,
-    location: "Berkeley, United States",
     highlight:
       "Coordinated field-data quality checks and treatment-compliance preparation for a church-level randomized experiment in Kananga.",
     details: [
@@ -307,7 +292,6 @@ const researchAssistantExperience = [
     role: "Research Assistant",
     organization:
       <>Supervised by Prof. <Scholar name="Shaoshuang Yang" />, CUHK-Shenzhen, and Prof. <Scholar name="Yueyuan Ma" />, University of California, Santa Barbara</>,
-    location: "Shenzhen, China",
     highlight:
       "Converted patent-citation and market-concentration methods from the literature into reproducible Stata and graph-analysis workflows.",
     details: [
@@ -323,7 +307,6 @@ const researchAssistantExperience = [
     role: "Research Assistant · Report Author",
     organization:
       <>Supervised by Prof. <Scholar name="Jian Wang" /> and Prof. <Scholar name="Jieshuang He" />, CUHK-Shenzhen · Center for China’s Economic and Outbound Strategy, Shenzhen Finance Institute</>,
-    location: "Shenzhen, China",
     highlight:
       "Synthesized more than 300 reports and cases into a strategic account of how China’s pan-cultural industry cluster expands globally.",
     details: [
@@ -338,7 +321,6 @@ const researchAssistantExperience = [
       "The Obstacles Faced by Female Entrepreneurs When Attempting to Recruit Talent",
     role: "Research Assistant",
     organization: <>Supervised by Prof. <Scholar name="Zhongchen Hu" />, CUHK-Shenzhen</>,
-    location: "Shenzhen, China",
     highlight:
       "Supported a LinkedIn field experiment comparing employer responses to otherwise identical firms that differed only in the founder’s gender.",
     details: [
@@ -564,7 +546,6 @@ type ExperienceItem = {
   title: string;
   role: string;
   organization: string;
-  location?: string;
   materialNote?: string;
   courses?: { name: string; action: string; href: string }[];
   details: string[];
@@ -1223,7 +1204,6 @@ export function ResearchSection() {
                     <div className="research-card-copy">
                       <h3>{project.title}</h3>
                       <div className="research-meta">
-                        <p className="paper-location">{project.location}</p>
                         {project.collaborators && (
                           <p className="research-advisor">
                             {project.collaborators}
@@ -1281,10 +1261,7 @@ export function ResearchSection() {
               <div className="timeline">
                 {researchAssistantExperience.map((item) => (
                   <article className="research-card" key={item.title}>
-                    <div className="research-card-side">
-                      <p className="research-year">{item.dates}</p>
-                      <p className="research-side-location">{item.location}</p>
-                    </div>
+                    <p className="research-year">{item.dates}</p>
                     <div className="research-card-copy">
                       <h3>{item.title}</h3>
                       <div className="research-meta">
@@ -1406,14 +1383,7 @@ export function ExperienceSection() {
               <div className="experience-list">
                 {group.items.map((item) => (
                   <article className="experience-card" key={item.title}>
-                    <div className="experience-card-side">
-                      <p>{item.dates}</p>
-                      <span>
-                        {"location" in item
-                          ? item.location
-                          : "Shenzhen, China"}
-                      </span>
-                    </div>
+                    <p className="experience-dates">{item.dates}</p>
                     <div className="experience-card-copy">
                       <p className="experience-role">{item.role}</p>
                       <h3>{item.title}</h3>
